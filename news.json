@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-16T10:19:44.980838+00:00",
+  "updated_at": "2026-12-16T20:03:55.532052+00:00",
   "stories": [
+    {
+      "cat": "uae",
+      "source": "Khaleej Times",
+      "title": "Etihad Rail transforms passenger train into giant Dune sandworm in Abu Dhabi - Khaleej Times",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNU9fSjZBVmV2U1JRZ0oySFdxS1BlM0ExaWJ2aHdxc1JPcDhaeEJBTFB1MTg4c0FOenV4S0xzV2xUZHRYa24wRkpyNV9KUGw0VkkycTZxRU1yOHhpQ3RfN0xLV1dvLW1oRklzT1RReDlweVpWM2RubnF5OFpORFFWQUZGYU81czZlTkVGdHJrWk5pRTEz0gGcAUFVX3lxTE56eTZNMzE3alhRV21nWVhzZDdVekZaMlFHbFJfSHV2cFA3Qk1rT2lRbTVkUkdGQy1mOXhYb3BQZnA0QlJqaHVVNXA2TVFQTnFkYjVYOGc2b2lnZk5mRHpuWnBTXzNWdzFWdWNOTkJjR2hFS0tKdnBnaklMNHR2dnEzUkgwRlRlZTRlSjAxaTNrSjNjRHVpaC1VZTBtNw?oc=5",
+      "published": "2026-12-16T06:48:08+00:00"
+    },
     {
       "cat": "uae",
       "source": "Khaleej Times",
       "title": "Burj Khalifa views, quiet cabins: Dubai air taxi pilot reveals what ride will feel like - Khaleej Times",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWUpYeENaWU5WYmZBMzdfX1ZyV2JZQ1duTzc5UEE1djBrakxzdzgxd293VElGQ2VaSTItTDFIcndkLVpEUkxqMVBUVzR6OUpVWGZQZXgzWDlmZVl6VDlnN003dl9RUnRrZ1lTY2FzWndSVlRUbXV2LVZxU0t6NW0ybEJiSF9UQnpiY21SWkFxeVNXQdIBmgFBVV95cUxQV01DcmRzQzBJbVZJZjZRZEdSWUw0QW01RUY1bFl2UERRbEdXdEh6U0dJU1FvMk1oZUluRDAwNHlrUVptZExuUU9KcjRKR1FQUzZkUFI2SHhlbU9VNUtMNHJrdWR0ZEJrVHNWVXZiN1JEYWNfZ0JZaFM3c0VnT3ZmYm54M2lTclNFQVhpX0dYT0E4cHFBN3hpQkJ3?oc=5",
       "published": "2026-12-16T02:00:00+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Khaleej Times",
-      "title": "Dubai air taxi fare: How much could DXB-to-Marina flight cost? - Khaleej Times",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd1RCem9mUTB0Um5TWC14cy1yVzEtS3J3RG9ZV2ZObzNDc3JSUTI2U2xPZ2pzQ1ZNRTAxbnhNTHhLMzd4c0xGb09Zb3JMd1dtOVowREJqTnFVYjZsa3dHcjZjU0pIa3lsM2hCdWRYUC1jVWJBQ3ZrdS0tYTNLdTVKQ0xRci0wRWx2S0F2aVpFS2ZsMTNPSkhSRkt1ZTU4OVpBNWN1MDR30gGuAUFVX3lxTE40V2ZsMkdPVHUyczVVd1pfTXlvc1VMY0J3b0Q5dkNaU1BQLXd0SXJTYS1KcDV4ZE1WR2hCNjlCbGRzaXhaOGFCTy1kV1VKdGVhY1VCUzFNdUxXTTNyZUh6YU9femd5YkFJMnJMaFRGeFo4cFRibXZtSVcybzNFcW5pNkxYS1htcThhMW10bm4wR01Vbko0ZWpvUTNQUnlNR0YyeGhQcWNscEdzZm91dw?oc=5",
-      "published": "2026-12-15T02:00:00+00:00"
     },
     {
       "cat": "uae",
@@ -25,65 +25,16 @@
     {
       "cat": "uae",
       "source": "Khaleej Times",
-      "title": "Dubai air taxi flies airport-to-Dubai Marina route in trial flight - Khaleej Times",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTzg5NW1FbEdEeS1xc3FaN0plcjVMay1JOWloNnNWeWYzUVFqQWNfaEpqWkU1ZVBES3dpT2xQV2x0RWc4N0Z4eks3YUVTaURvSVFrUUZwQi1PdnhDOEVSVEVqNFNZXzV2dmtILUFWR0I2eUpkMnN2Znl2VHluWW8zbFZteTRjYzVYRXdMbUVOR1AtaHVVME5DMVhVcnc3ZGFUNzQ5ZWxsQjlGM1dIaXJpatIBuAFBVV95cUxOZGtqQy1nYS1kYnhHSlJWU0JfOV9GaTVjYWxLZG80TXZlemNXVEFleTgyYW1ZUnBUOTFBTmtxZS1DTVdQek8wYUdTaDFtVXgyOHBNaXA0RkhzYURaZ2ZhekIzNXpHWHlfblN0TGxzRWM4SzJwOE16eS1YMEJ5VWdabG1jTHJVRkVMVkwtRkdoRVh4OVk2YzdTbDdybWJmU2o1X19kYlZiWEpCOW9fWjFYbXhGNVVVTFo3?oc=5",
-      "published": "2026-12-14T10:32:40+00:00"
+      "title": "Dubai air taxi fare: How much could DXB-to-Marina flight cost? - Khaleej Times",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd1RCem9mUTB0Um5TWC14cy1yVzEtS3J3RG9ZV2ZObzNDc3JSUTI2U2xPZ2pzQ1ZNRTAxbnhNTHhLMzd4c0xGb09Zb3JMd1dtOVowREJqTnFVYjZsa3dHcjZjU0pIa3lsM2hCdWRYUC1jVWJBQ3ZrdS0tYTNLdTVKQ0xRci0wRWx2S0F2aVpFS2ZsMTNPSkhSRkt1ZTU4OVpBNWN1MDR30gGuAUFVX3lxTE40V2ZsMkdPVHUyczVVd1pfTXlvc1VMY0J3b0Q5dkNaU1BQLXd0SXJTYS1KcDV4ZE1WR2hCNjlCbGRzaXhaOGFCTy1kV1VKdGVhY1VCUzFNdUxXTTNyZUh6YU9femd5YkFJMnJMaFRGeFo4cFRibXZtSVcybzNFcW5pNkxYS1htcThhMW10bm4wR01Vbko0ZWpvUTNQUnlNR0YyeGhQcWNscEdzZm91dw?oc=5",
+      "published": "2026-12-15T02:00:00+00:00"
     },
     {
       "cat": "uae",
       "source": "Khaleej Times",
-      "title": "Dubai begins construction of Dh4.7-billion Mohammed Bin Rashid Endowment District - Khaleej Times",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ2RxYVVkWU5QbjFhc3RpdUZWNl9pV0dzRFVxYXN5RTZBNEpUYWNmazJPdUoydVpITEpLTlpPMVkxdnQ4endCaFRwQlR6aW5mRlFqYTB2Y0pzTjFwWWc0aldOajJZNEw5RS1wdi1mMk54YlFmTU5Qa2p5OU80QTdnbXlYSTFQRkZXbDNtMHZzTXEzWlVX0gGcAUFVX3lxTE00TGhuMXY5UmhuZ1B1endBd3lOWFVQTE5lWkJnZlBGR2hPUUNVVVNnSXRSLXRLTC0xWFg3YU9BLTRzNkZNYUF6eE9RMlNJSVFrblZtQTY4RGxySUhDVzRWdGU1ZHYyd0YtYTV6OUc4Z1EtNjRlNzhhZlBuUFBJSjNoNW51bHR2cDUyRUU3cHl0ZXd1SEt3LXpCNHdTSA?oc=5",
-      "published": "2026-12-14T13:33:40+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "12-year-old Indian expat student in UAE dies of cardiac arrest; Abu Dhabi school pays tribute - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcHRYYl9QQkpGSFJWdXFORFJXcWVoSnM4NHo5elFISzg2NzBVNXlWYUpRT20yWno1VmVOSU4yTHRWdU1lVnN3VlZlSG5HNVJNMHNJLTV5SWNDaFh0amdhOHRyTGVxX0x5RDlvdnEyYTI1dldBZk1OdkRfLVczTk9RcGJTbXc0VEhwVTNMZWlvYmZOTDloMjJQUkRaVEJhaW5iMFJjZUpUQ2ZsdnU0dnV1X1NoME9XWW8wWU9GdHRkQnJjWmlyN0p0dNIB2AFBVV95cUxQVjFBNnN4WXRkMDRJYUg4bVZzVGRtRWRRN1lOVkFwR0pwdFhIRjZoTnZMSmp5T0hKeHZkeTU2SW5zV3EyVW1tTWpIUllLZGJnTFJla0VVd0s0WnFuX0dLblpkajdRREpBelVGRHB1WUdCeEEyOFl1UG5ETlFvTDJXcUlfU1lZSGJYZHRjaXp3eXhLWUxlOVBEbzJ4djA5VVI1a0NCTFRwNVk3SzZiLXA3SnM0bU82NmZ3ZE1WWGVOVVpHS1F6LXJ2VWV0SDRxdmVTbzhIQlNPR3g?oc=5",
-      "published": "2026-12-15T11:21:43+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "Iranian forces ordered to break US blockade in 'first step': Rezaei - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNW0tMUxfNkZxc0NHZTNXWkNlUnN1SHRsaWYtUG5xRS1sd25FYk55NGNfZ0U3MFBOUTU4WVVSVlRtV2hqZkVRcGQzNlhaaXlWbDVUY3VoNDhrMU1CZG1FalpBT1M3QVJ2VTVLdE5HRnlMNUk0ZXJva2FKVUhYcjhhNDZNRnozMXFlLUtxUWZYWnpBWjQyMlkwYUlRVVpTSWF1Zk14WERfMkdMMHlu0gG_AUFVX3lxTE5XUHo5WDU3TUtZalZjczRCaXlCOHdUdkpUc3Z4eS02LTNOc0hPSkI2NEFiMnItc09vU1N0MUJUN1dGNXpCZTRUemQtSUdPcUVwN3FVSld3TTBhZnY3c1hqUjVaaHBKWm9kT0VkSDNsSGJfdDMwQURjOUcweWNUdjBIbXlIckt1b01UR2FsQURSSjg4ZUVzOFZEZjdzYjRYSmhtX1ZZRm8tTHRmTGVkakgxaG9qYUd2Rzkyb0ZWbW5v?oc=5",
-      "published": "2026-12-15T06:01:55+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "Iran war at G20: Where Trump and world leaders stand - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTVNGSG10Q0prNGFZM0RmS1I4YzRiRUdQbTR5UVhiMDEzRFNIaW9LMlNmRXI5N2VYT2JTbl9kbTExMjV3S0g3czFFZFAzNHNkUF9naURYQjZzemNLOGUxUHBNZTlnbjdKTWtwX1pvcXU0Q2k1aV84dVFBQ1hHZUd4YUhjaV9CYk9ITG1HU2xZUDdxNnZRdU5DOFVkSdIBrgFBVV95cUxNQ1hwLU9pRVZUWUZBY0R0RjItMnNfSkhzT1p4TDRJX3J3Z0ktUUlKMV9rOHZ0NU9uUVRWUXdfd3hZMTNmSWNVMy13NHhtUVZLTU85MlRCcDc4dXM1dW9fd3dHeHU4Q0s4clhsNDFTM3VZWXR6a19PTk5EeUIyNFBNZ1FmMExTZE9lemMwdEl6ODQ4cDlwd2NGS3NNVjlQRllQWFJUeHplUmVfRkJOTFE?oc=5",
-      "published": "2026-12-15T18:24:56+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "Trump says Iran's seaborne crude oil exports down to 'zero' - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWHJzSi0xZzNadWgySjgtYlNWTkFBX0lXdUYyMThtTXNJa3gwNk1JZExHWWQ4RUhzVWtIWFBkMzdmeHFHLXdibUc4ZkxVRE9SOWY5eDhVSl9ONEFKejJGaDdIZDI0dmtuU3VkelMyQjhPdEduWmNuVFR4b3RPWk1mTDlOMEFoT1BFdWRtS0EyNXNUb0JheS16SWZIVHRtNUpmSkHSAbQBQVVfeXFMUDh0aWMtdkVXUnRUcmpCcU03Si03Q2hhMEdjQ29HYVhYNGZIVV9rZS1SM0VUaUNrb0lYbVZJSXhKUGVLQlJvbElhcFBwcmU2aWs2eU15TURSck5NdlBjMjlTNko3MzhpNXRoVnFSdTFXRWxkb21YNGFac2VTb1c5S0dJQlZqN3NuNlhvTG12cHVMOWQxN3lJZzNBWnI5cy10MDltSXVkeUdtb19aeENLUFRQeXpK?oc=5",
-      "published": "2026-12-16T01:23:09+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "'All wars must end': Trump insists Iran can't have nuclear weapons - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ2dfeFBMMjVmR2FXTW1pMVBpVWhCYkNPVmtGUHBfRTFLZ2ZOZUpJMDZkZFUxUGRHaThCNmdNWUQzcmgxU1cwMDFMVUVrZFRmUUxoWG1qbGNocUExWGRHU3BTNHlHb0FCb3QybHNaMTVDTzFaVzhrZlJuVnhjOXhsVXg2MXFoZ1JSejVRNkk2X3dYVTg1UTUwN05iZFI3X3pLNXVCUVJjWWNBQdIBvAFBVV95cUxQSGxYaE01UjVVNlk1X2RaSFF3eFYyM3BMNGhmejF1dldBSnc1ZUtxdmkzZHlkYXJIRnozSDJieVdmWkloZDBlZXhLN1ZEM0F4Nl84ZnNpZXFmNi1LclBzY19aME9UTzZ3R3RqbGEyS2pIZTIyM2pLQi13dDZuLTdCZk5qN3RMcEV5WGZuZ3poemQyZGxVV1ZkSkRnTWpxbE1sNUF6aGZTRlQ0WFB6b2JMdHA3QnNwSFRjQWhfUA?oc=5",
-      "published": "2026-12-15T00:22:41+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "Anthropic CEO warns 'we don't know how' AI models work - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONEd1bXA3am1aRFJScm9ncXV0WXRPNFo5akZjWk5VcWduTHdGUGJWOWhKdlkwcVZ6MDRGTjBiZUpnY2R4YlNxdTJ2bG96VWFJQjBiSnRabHU5TEE2TzAzU0FEcFpuaVl3TmhnSlUtUEZfU3cyU2hhcEM0TndlV0xWcmVjUDBQWTl4ZHVZTEZXNUU4UTFtYmxUWVFNRdIBqwFBVV95cUxPTW9kS0lvMWhqQjlqWUxWWHN1N0diTktoVzhBSEVKQzAyb1l4ZUZ1UEdHSnZ4cEQyYVdzb0JJMkFQY1dpbGRSQm9fY2E5SFVodnI1X1Bod2ZkVS1YMmhva0xsb185My1lcGFSS3hZamw4dFgzbjZTZ2xPSUpIRXJjUGxPUEYzUnZFVURQNnJTM2FOREU5YU1MV2FoeEdTVGUwak9QYU0tZDQxNTg?oc=5",
-      "published": "2026-12-14T13:46:02+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "Imran Khan's decade-long comeback: Netflix unveils love triangle with Bhumi Pednekar - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZ0twUlN1UEcyMFRaWjZ2Y2FsaHVxcUJWMnNaeXNxaThnc0Y0N2pvWkx4Tks4YTIwbkpmWUhWQzZwWThRbUVqMTIyZm9SUWJSUzRnMHp2aDJJY1lHdzFWRWJKUVFjX2RjNkhadjdITG9HWGNTNU03QUlFSDRxWmJVTXlHMHhjTFNlRWdhSjByd2t4VHcwdGtjbG5yUmlPNUpiUE44T0QyRU9JYTRGQUx4RC1kb0pESk05aEhaXzhWSDRET3pGVGdhSNIB2AFBVV95cUxPR3c4OVl6NHJYZTNKenhUZ1VaNlhGTkZPenJKQ1hla2l4U0pNaWJUOXN2RXNNVFJDMVpIV2EzWXNGblczTTd3LTBvWDBFc3NzU0xpLVRXOVFHTDh4NVFRVC1JdGFxVTE5MklHTllsc0dQU0M0bzlpMkhIbGRJSW5vS2QwdmoybTNiNmRwZVZzdnpVRVhYY0JhX3ZXVHRsREU2STAwdVNiZG5GT1U3Nm5uaG1tY0R6NGx4UXo0Z1loSXVadzYyOVZLMHBWVGdlcVdSMDVtbEVxeEg?oc=5",
-      "published": "2026-12-14T12:11:51+00:00"
+      "title": "What has led to sudden surge in global cyberattacks in last 3 months? - Khaleej Times",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWWMzOGdzQVhidjdFd2VWLTNNeUVJVVMzQUs1cW5nSmtRbXpVVmFpSXhUNmNDc1ZXOVJlUnZFVUFlMjVvRU9QY2JILWpFb0Z3NzNpSVIxQVRpTmF6VXJsenpvbmVIRGxHdVR2UXVMSEMtaHVEeXRTRkE5Ty1pYjdjdWtPQWRpZVJNWnh3cmZ0WnZDMllrdk82dEc0OUNhTnU0OXfSAaoBQVVfeXFMTWNhejdXanVkb0IyQXU0UUFicnJHM3BiZURvT1J5NHE2Qk5ISkg0M254aFdYNEdSa2c5Ul9BcUlPRGlMSGxBTmFDd2VHLUxuQnRycEMyZEtiR2JpbnAyblAtRVRlNjdBSERicDBVNGo5R2JjQUlrcXFtOFdIVERYcl9RSWVzVnk0N0lZVFl2enpsbVAxSW0xX0JYc2lUcU1xdGNZa0VfT2RZcFE?oc=5",
+      "published": "2026-12-15T08:00:00+00:00"
     },
     {
       "cat": "uae",
@@ -95,9 +46,51 @@
     {
       "cat": "uae",
       "source": "Gulf News",
-      "title": "Trump hosts G20 summit in Florida, with AI, trade and Ukraine on agenda - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcElyTzVUbWFnVUpxdzl6bVlLVWdFcWFObzVaUkhydUVLNjFwTUpsY19JTm82ZU1vWW4xbDB5Mkxlbmk0ZG1sZW9sXzNUM0tZZ01pQlpfZ0JpN0lEWUZhMVRvSTNMSmJJQlVncU5UcEVCX2xDZkVINmVmNG9rMHkwRjBJTHBDUjl2eXFBNG45Zm1hYk1xXzBxQnoxNHNSTmUxNVNJZlBSaElrZ1BSbjZYOHp3ZnJGY0Z60gHLAUFVX3lxTE0xUmxYZ3FEdjB6WW8welJzTWxNZkItX2xXNDdYVlZVSWcwY2FQc2pjNlZPV1FvSmRva2VGVlJRQm1iM01aYllxNzktX3dBUG9PbUo1ZUxHQTU5RTBIbWlvSXV3enJGRDdTQnBUeHN3bUZsdC1PQVhyODgtNV9wdmI1LVVUSXplTUo2emdJZnB2QUNYTjNXV2tuT3Z0QWFER01pcWg5M2RvaFh5d0xLZmtvM3YzaFctdTluOTR6b3FWbVRwVi1Jd0Z2RHRR?oc=5",
-      "published": "2026-12-14T16:00:19+00:00"
+      "title": "Video: Etihad Rail transforms UAE passenger train into giant Dune sandworm in Abu Dhabi - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNDhJNDdTa3BFclRTY0F1NTZWVXJPU3psQjlUUzZpa0tOQk5tSlc4UEkwRDJKdU15c2Zkd3lRd25UeUxFZFFXX0pfSVNBb3FhbXRDUjYwaUpPRjlza0I5RTVicTlmTVlxYXo3Vk5hSDZYeGVUMURZa0JTUzlmd2ZmTXduVmU2bWxnUTBfcjVkUzB3bGpKN3lMbG5wZWxSd1FvLW1BeVNTa1JZT2YyYzVEcUVib0h3N05YeU9IUVVKYUpWS1lUS3fSAdYBQVVfeXFMTVpVXzQyd3F3cWVOcDlxM0RsQjNwcHJ0S0RwVWM4WkUtS2lQUUZjVXYtaDZKSklpb1JrdUdIRHptUnZFSEVvZkFDS09KTGstdV81YjhzQUhOM1lXV0RJZzJkTUtEMGdiaW1hdnN3dVk0VUZSWFg4eTBnSGxYOVZYUVprUUtBS1BKdUtjSElvc3NseGZDbm9YYTZRSzh3bGVFdnRtckk1WmpFNldldzZGLU9lU3ROblZzNktwZkp5RTlsTVVmUFROXzI4UUVUZEtIYXlmYkM0QQ?oc=5",
+      "published": "2026-12-16T06:01:16+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "Iran war at G20: Where Trump and world leaders stand - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTVNGSG10Q0prNGFZM0RmS1I4YzRiRUdQbTR5UVhiMDEzRFNIaW9LMlNmRXI5N2VYT2JTbl9kbTExMjV3S0g3czFFZFAzNHNkUF9naURYQjZzemNLOGUxUHBNZTlnbjdKTWtwX1pvcXU0Q2k1aV84dVFBQ1hHZUd4YUhjaV9CYk9ITG1HU2xZUDdxNnZRdU5DOFVkSdIBrgFBVV95cUxNQ1hwLU9pRVZUWUZBY0R0RjItMnNfSkhzT1p4TDRJX3J3Z0ktUUlKMV9rOHZ0NU9uUVRWUXdfd3hZMTNmSWNVMy13NHhtUVZLTU85MlRCcDc4dXM1dW9fd3dHeHU4Q0s4clhsNDFTM3VZWXR6a19PTk5EeUIyNFBNZ1FmMExTZE9lemMwdEl6ODQ4cDlwd2NGS3NNVjlQRllQWFJUeHplUmVfRkJOTFE?oc=5",
+      "published": "2026-12-15T18:24:56+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "'All wars must end': Trump insists Iran can't have nuclear weapons - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ2dfeFBMMjVmR2FXTW1pMVBpVWhCYkNPVmtGUHBfRTFLZ2ZOZUpJMDZkZFUxUGRHaThCNmdNWUQzcmgxU1cwMDFMVUVrZFRmUUxoWG1qbGNocUExWGRHU3BTNHlHb0FCb3QybHNaMTVDTzFaVzhrZlJuVnhjOXhsVXg2MXFoZ1JSejVRNkk2X3dYVTg1UTUwN05iZFI3X3pLNXVCUVJjWWNBQdIBvAFBVV95cUxQSGxYaE01UjVVNlk1X2RaSFF3eFYyM3BMNGhmejF1dldBSnc1ZUtxdmkzZHlkYXJIRnozSDJieVdmWkloZDBlZXhLN1ZEM0F4Nl84ZnNpZXFmNi1LclBzY19aME9UTzZ3R3RqbGEyS2pIZTIyM2pLQi13dDZuLTdCZk5qN3RMcEV5WGZuZ3poemQyZGxVV1ZkSkRnTWpxbE1sNUF6aGZTRlQ0WFB6b2JMdHA3QnNwSFRjQWhfUA?oc=5",
+      "published": "2026-12-15T00:22:41+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "G20 Summit: Trump rejects global AI safeguards as world leaders raise concerns - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTFhSVmJRb3ZCOVZxQTNYRFBLWlpIRDNtRzRWZUpNc2hoUUxka1BIU2lxUlpVMnN6aVhVdGtZSWxkUnFNZC1lUzBDMThjMC05Z1dNUFRiV0FSV29IcXZLb1FRSFhMaE1Ma3RZa1dkYkRjaXZIaTl3djYyT1VEU2swUTl4UGlqN2VlREF3ZXBrVW9FWVdfVE9oaHVCNUowSGc4LVFqWEFEU0hhU1NsNmE2SURUWE1VYnRCazRiRXFELXZqYWfSAdYBQVVfeXFMTlVjYmEwRUt6ekh5c2lsdzlsOXBCc0s3YVNZUGQ4Zy1xQ2RodE9RWkNnSTEzMGFSdWU4eFl5c0VrZUdINGZpNE9oVGRVZXIxdlpTR05LZGlXVlBoM2ltREppelVocEFQMDBzdjZRWWdSb0ZIX3FyUU9NZmVDZ3BTUUtkV0lBcE5MNkF5X3pWd0IxVktsUHNBTmtJY21kOC1xajlUekxHZ01rcjZrOUxIMHBwRi1yTEw2OTVDYkJ0cUxoZHN1eGQyeGo4VlVZRUwyblg5RmhRQQ?oc=5",
+      "published": "2026-12-15T19:42:29+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "Iranian forces ordered to break US blockade in 'first step': Rezaei - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNW0tMUxfNkZxc0NHZTNXWkNlUnN1SHRsaWYtUG5xRS1sd25FYk55NGNfZ0U3MFBOUTU4WVVSVlRtV2hqZkVRcGQzNlhaaXlWbDVUY3VoNDhrMU1CZG1FalpBT1M3QVJ2VTVLdE5HRnlMNUk0ZXJva2FKVUhYcjhhNDZNRnozMXFlLUtxUWZYWnpBWjQyMlkwYUlRVVpTSWF1Zk14WERfMkdMMHlu0gG_AUFVX3lxTE5XUHo5WDU3TUtZalZjczRCaXlCOHdUdkpUc3Z4eS02LTNOc0hPSkI2NEFiMnItc09vU1N0MUJUN1dGNXpCZTRUemQtSUdPcUVwN3FVSld3TTBhZnY3c1hqUjVaaHBKWm9kT0VkSDNsSGJfdDMwQURjOUcweWNUdjBIbXlIckt1b01UR2FsQURSSjg4ZUVzOFZEZjdzYjRYSmhtX1ZZRm8tTHRmTGVkakgxaG9qYUd2Rzkyb0ZWbW5v?oc=5",
+      "published": "2026-12-15T06:01:55+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "Trump says Iran's seaborne crude oil exports down to 'zero' - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWHJzSi0xZzNadWgySjgtYlNWTkFBX0lXdUYyMThtTXNJa3gwNk1JZExHWWQ4RUhzVWtIWFBkMzdmeHFHLXdibUc4ZkxVRE9SOWY5eDhVSl9ONEFKejJGaDdIZDI0dmtuU3VkelMyQjhPdEduWmNuVFR4b3RPWk1mTDlOMEFoT1BFdWRtS0EyNXNUb0JheS16SWZIVHRtNUpmSkHSAbQBQVVfeXFMUDh0aWMtdkVXUnRUcmpCcU03Si03Q2hhMEdjQ29HYVhYNGZIVV9rZS1SM0VUaUNrb0lYbVZJSXhKUGVLQlJvbElhcFBwcmU2aWs2eU15TURSck5NdlBjMjlTNko3MzhpNXRoVnFSdTFXRWxkb21YNGFac2VTb1c5S0dJQlZqN3NuNlhvTG12cHVMOWQxN3lJZzNBWnI5cy10MDltSXVkeUdtb19aeENLUFRQeXpK?oc=5",
+      "published": "2026-12-16T01:23:09+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "Iran says it seized a third US drone boat in Hormuz — US hasn't confirmed it - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdkxhOE5PQkRudmRlM0hPTkpJR3RBdW5HMXh6TmNYaWtmVkUyN184TE1jT1JPMmt5Q1E0b0ZSS25yUUc4dTcyenhOY3ZGa2dMb21iN1p6THpPcHdwc1RwSE1JV1VDZ1o1VHBCZ1lMMmdpMGh1R3FtbC11VnRhVGNyRUNHUGhlNlEybXItM0lSd3M4YWlLUDlESi0zdWpsaG9MSUs3akNxd1kweGhqM0ZPV1ZiU25uYkJpSEV6dGVnSXpuR1daUEHSAdgBQVVfeXFMTUxZQVBVQlVFNFllV1Y5RGdJWU1VZEFFWW9BUDh4cWpyM2ViUGxVSVBPMEpFR001Z3Jndi02NnQ3REdRZUk5Nzl3d3EtSzFpcXRqZGJmRXFLQ2NZNE85dkdFczlzWDhyLXdRa1hBOWVYNzFKRkY5Y1lneGxDMnl1NGF6TnBOTjFscVZZUHl4amdIQXozQnZTNDMzZEl4aVFhaDhEalJQc0pJUzg2ZlZmWVE5NmtUV01QTG5MbWRWR1VNNGdGelh2NnVydWIyejUxcnhTZEhpTGFR?oc=5",
+      "published": "2026-12-16T05:34:13+00:00"
     },
     {
       "cat": "uae",
@@ -108,17 +101,24 @@
     },
     {
       "cat": "uae",
-      "source": "Gulf News",
-      "title": "Beirut blast probe advances as judge summons 30, including former PM - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORXY5XzlQTFk1MFJfWG9SM3lHQnh6OFlxa3VUVUhyRUdLVDdpS2ktTU1nZmdseDNKWlFpa21rbWw5d3VhU1FFZzlnendnZzJvOHJEOXF6enVRRWRRUzdnWVFXZnAtMlRYUnpEeWhoUVRsa1AyNVVUckt2b0phaDZPdmx5ajFROGZCOGE4WVgwclU1MGVYeklJYWoyY2RuRTVObkJVUkhza29meEI0cG50bdIBwwFBVV95cUxNNTd1SHFjb0NDZ0s1VlRWSDVodjV4WTB2ZF85SXpjT3dfcGJKUV80ZFNfYkdiU2hhT3Vaa0UxSFlMSl9jUEhVY0w5RWpEeTl6bGx1SnlOeDFYT2ROb0J5TVNkTVlRaTBpMGJtam01YmRjR2czemZIZk9IS2VaS1Q3N2hrOTh1RnpCYTBpbkhQUk5yWUlBYnRxLW01OW85U3MxdnNONEVvV1JTN1FHdjdKVzRjaGd0Z2Vsa0Z1bUZvdXRBTVE?oc=5",
-      "published": "2026-12-14T12:13:17+00:00"
+      "source": "Khaleej Times",
+      "title": "'Avengers: Doomsday' review: What are fans saying about Marvel's latest film? - Khaleej Times",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa0lxQUVrR3RZRGhFdFo4aGp5RHVlUzdhUUVEVUhhalZxclNyWTZweXV1dGY0SHQwSmIyOExVTElQajN2MFJlZ3FEbTZlSzVGM0hGZ0NlTDRzamdNd3dKQ3BvUFN6REVGR2s2VXVwUUR5OTNIZUdOQzQ3QklpZlY3dkduaHhaTE82QlRTWFpHWGJNam4yUThoODlGc3dsS0VIWjFkVtIBrAFBVV95cUxNXzVvVDY5bXQzVVJXVGQ4bmR1YXVWd0lnd0M3ZUJyeTlvX0thTmdjOFRtQ1FZdHNWSTcwanJuaXplN1JBWTVBVk82ak43ODhiclB1ZHFIVjVTTVdFR0REMDg0VVNkZGFjR1U4TWJ2VzhIdUQ4V2c1cFV4bnFUb3dBVHJqVXNDbXFhNTdqR2V0TDVTT21NS1FmdkxaS05seXBlYUgzczFjYUdKWjBT?oc=5",
+      "published": "2026-12-16T13:17:52+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Khaleej Times",
+      "title": "Diljit Dosanjh concert in Abu Dhabi postponed to next year; star to now perform in India - Khaleej Times",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWk5NcGhwWkpSNko1eWVISFNNa0xPMloyWGExNnk3VWhRSXhOZ1ZNTDlrWWpMX0MtWmxFaFZIZjFoVHh3S19iU25XbTlmaXBJZHF0dkxIUGZjdzAxUWozeTcteTZkc0d0cThzZEV3dXo5SUZNNjBXTXBVNnBMUUU4RVhzOUtFX1VPNVUxN3VYa3JXbkJNcWFXVVJNWXIxLTlYNG1nOTFn0gGuAUFVX3lxTE5vWlEtVG5JSUFhSXh2NnhsaEFNY3ZoaWd5ZDBsbDBiVDVVMzhBOFNXc1BZMFVEVy03U1JUYU9SbTVqTExuaE1YQlYtU1lxQkhsTkF0dV9FcjJqUUlteEE1SFJVOHJQWXJDV1lxWWw4X25LS2ZWTUJVNzNWSkpWclZhUUxvYVUwTWI0a0FVWFRyUzd4Q1JqWXZRSnY3Rnc5d2ktT055ODQweDVrVWFNQQ?oc=5",
+      "published": "2026-12-15T13:03:00+00:00"
     },
     {
       "cat": "adx",
-      "source": "Forbes Middle East",
-      "title": "AD Ports Group To Delist From ADX On December 16 Following ADQ Buyout - Forbes Middle East",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTGZsYm9nTDhOMjJFZlV0SlJtbzN6QmFOTFJyVktiNGlyTDBuVnlpQ2ZMWFdrUGZBeTcyRTBfa3RJR0p5NEFHZDkzbkxVXzNmcERuMm8xTmJLYTlNWGpWX1k1ZGhUSng3YmNsU29mZjNOVWdueERNOHU0UmFtUWRHbHJCc1IwT2E5dGR1ZjNSWEhfMEQtWlRNZ2tITWJ0Q1hHQkZzdjhTT2xOZjJUSHJtYlFra0xRZTNYSVBMSDJn?oc=5",
-      "published": "2026-12-15T06:45:12+00:00"
+      "source": "Port Technology",
+      "title": "AD Ports Group delists from ADX after ADQ takeover - Port Technology",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBlbWFsYUhXYTVnQ2FVUThDN01CUGw0WFVaMHFLMk80YzlQQ2hYa3pfX2t2OUVGdVVveUFOQmprX0c5ejZGUE92bFQtd1lINGdCZ3Iwbi1FQmF1enljS3VOTHJGdHFFWWl0dk05YVQ5dF9EQ25WNUlmbUoxWms?oc=5",
+      "published": "2026-12-16T14:27:26+00:00"
     },
     {
       "cat": "adx",
@@ -129,13 +129,6 @@
     },
     {
       "cat": "adx",
-      "source": "BeInCrypto",
-      "title": "Abu Dhabi Opens Crypto ETF Market to Grayscale, But Investors Face Familiar Trade-Offs - BeInCrypto",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ORXlZMXAwdTl4cHIyX0s1dnF6ZzRlc2E5SGlaZl9NYkl3NlQ0U2V5SnFXRWh1QmhXWm5paUhRTElmV2dlNWdvanVQd3pCVDIySnlkdERjSFhtUFV1eTZkNlgxUmpmMTZNTVE?oc=5",
-      "published": "2026-12-09T14:04:00+00:00"
-    },
-    {
-      "cat": "adx",
       "source": "Magzter",
       "title": "ADX, TAMM and NAFIS collaborate to boost financial awareness in UAE | Gulf Today - newspaper - Magzter",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTFNrX0FMYWxXOWZycmhBU2RKU3pKZTJ0Q2trQTJDR25tNVcxYW5YU3hvU3pmeVNfdjhiZkJmNWt0Q3NhMjM5R3N4NDdCTk1MYzVacmRUdGR2UzRsWFRDMUFERkVJbURPTS05NEVqRTZ0czlTTXdCQS14RFZmcmhmejR6bHFDZ3pxRExQZF9iOGZCUDhtc0pnV21WUTBmWFU0UjdWSWJJQzR0bGNEcmFIcV9EQ21yU0loRHcw?oc=5",
@@ -143,10 +136,24 @@
     },
     {
       "cat": "adx",
+      "source": "Forbes Middle East",
+      "title": "AD Ports Group To Delist From ADX On December 16 Following ADQ Buyout - Forbes Middle East",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTGZsYm9nTDhOMjJFZlV0SlJtbzN6QmFOTFJyVktiNGlyTDBuVnlpQ2ZMWFdrUGZBeTcyRTBfa3RJR0p5NEFHZDkzbkxVXzNmcERuMm8xTmJLYTlNWGpWX1k1ZGhUSng3YmNsU29mZjNOVWdueERNOHU0UmFtUWRHbHJCc1IwT2E5dGR1ZjNSWEhfMEQtWlRNZ2tITWJ0Q1hHQkZzdjhTT2xOZjJUSHJtYlFra0xRZTNYSVBMSDJn?oc=5",
+      "published": "2026-12-15T06:45:12+00:00"
+    },
+    {
+      "cat": "adx",
       "source": "Gulf Business",
       "title": "AD Ports Group delists from Abu Dhabi Securities Exchange following ADQ acquisition - Gulf Business",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaERyMGQycXlGbTItREVJcnNOTUtQQnF4R2h2dlNsUlZNS0c1MGs1WHFhQWJKUS1BS2lvS0NncEpYcGlnaEJ4c0dvazJCLWpIU0tLdkZQNlZSQVlEOTRCdXZ3TWZNaUZMc0diZDZKdGI2WjZvX1ZKRTJCTzl3Mzd5V1c5bktNcVA1S1JZWmFibG5lWDJvNHBDU1dnNEE2Uk5TdmpBdDliZWI4TjlLY0R2NTU0dWU1dWNFR1diMU5mYw?oc=5",
       "published": "2026-12-16T09:28:31+00:00"
+    },
+    {
+      "cat": "adx",
+      "source": "Zawya",
+      "title": "ADX and Al Ramz Capital announce round 5 winners of Investment and Trading Competition - Zawya",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNUJPZFBuNWpoWFRPWVYzNWE0UFdJNE1SRWJkbTBqYVJVY0lyTVpuY0U1REVTYmk2UGE4Sk9uWHUtUVhoX1pZUlZjWEFpYmtfX01xbXZ3cFFSSUlmT0EtN01saGhOOEpLUE9SNnpRbWVMZWtjdl9oc2txd0RsXzJUeGNqUU5tTnNLQU40d2pPcXFNT2N3LU5abjdkYlcxWmFXMFZ5VEFnMEhiR0hJZnlRTEV4MGFsd3BpaW5tUmQydzBDMk81Y1JEVlNMWG8tVHdobkpYMHFMdlRQSFY5R3JMVndR?oc=5",
+      "published": "2026-12-16T13:43:00+00:00"
     },
     {
       "cat": "adx",
@@ -171,17 +178,17 @@
     },
     {
       "cat": "adx",
+      "source": "Biz Today",
+      "title": "AD Ports Group to Delist from the Abu Dhabi Securities Exchange Following Full Acquisition by L’IMAD - Biz Today",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTGNhMHdZcUxyMEM3eEV2bHpUMW1waVZ1TzdNQm10QUJLQkxsakdWeXR0Zl81dTdidTF3dzhTdTBRa3o3U0pZT256TVY1Qk9idHJLMmVma21NUHl1bGllT3hwT0o5SFlmencwTjhOSUJPQW9uWnpCY1NWMmJPVGZkY29MRkRfdXJFTUdNN2kzU2FqZTl6dDZXRGo3ekdoUjZxWFFBUVhCSFJzZXo5V2x1VW1xWW1XYUE2cUZDckExMXE5a21YNktrWTVpOGJCdVRseWJv?oc=5",
+      "published": "2026-12-16T11:08:27+00:00"
+    },
+    {
+      "cat": "adx",
       "source": "www.wam.ae",
       "title": "ADX, TAMM and NAFIS collaborate to improve access to investment services - www.wam.ae",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORG8tZHd0WVEySXV0emxDSUswc1ZYR2RFWDU0NC1VWE1ndVVxSDZLcVdqN1dUVVBCNmM0V1poaVMyYzl0cWVTVFpfTEFNa0w2Yl9ZSHJkSlhyRkNySkxiTWZZZWttSW83a2lTLVEwTUp6NFMxUU9GTWVCU05JbXdqd2djMU5RRHJZQmNV?oc=5",
       "published": "2026-12-11T07:01:38+00:00"
-    },
-    {
-      "cat": "adx",
-      "source": "Biz Today",
-      "title": "AD Ports Group to Delist from the Abu Dhabi Securities Exchange Following Full Acquisition by L’IMAD - Biz Today",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTGNhMHdZcUxyMEM3eEV2bHpUMW1waVZ1TzdNQm10QUJLQkxsakdWeXR0Zl81dTdidTF3dzhTdTBRa3o3U0pZT256TVY1Qk9idHJLMmVma21NUHl1bGllT3hwT0o5SFlmencwTjhOSUJPQW9uWnpCY1NWMmJPVGZkY29MRkRfdXJFTUdNN2kzU2FqZTl6dDZXRGo3ekdoUjZxWFFBUVhCSFJzZXo5V2x1VW1xWW1XYUE2cUZDckExMXE5a21YNktrWTVpOGJCdVRseWJv?oc=5",
-      "published": "2026-12-16T02:24:49+00:00"
     },
     {
       "cat": "adx",
@@ -199,31 +206,108 @@
     },
     {
       "cat": "adx",
+      "source": "Magzter",
+      "title": "AD Ports board to consider delisting from ADX | Khaleej Times - newspaper - Magzter",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdUI4Q0Fqc2ZsNzJzTG9wQXVnSFB5ZkpxQnR2M0h5ZUhCS25zOXhjdXJ2aFgycFlGRHFFNmFGQTdFbDkyOE1XelhkcGVpRXR1dFpoUFF3X2dENWJ4SWJyeUpSVjQ3VW8waUlRT0NGa0x2TjBaZC1CSF9IX0NQT1lHa1JWQXhrZHNEOUsyNGppU3hyUUFVcVpxM21TTmx1OXhEX2dj?oc=5",
+      "published": "2026-12-13T22:06:43+00:00"
+    },
+    {
+      "cat": "adx",
       "source": "Gulf Daily News (Bahrain)",
       "title": "UAE Business: AD Ports Group to delist from the Abu Dhabi Securities Exchange - Gulf Daily News (Bahrain)",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5UbG9kOTZEQkRfM2xDbmNHUllLS1FMX3drU09yTU1qeXlSWUR1dl96NDk0ZldiNVBkVnNNdlVDa2k4OF9lSWt0NHNDZG5fWWRWZUdN?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcGxPZ294OXBQTVZldkRtZzAyVTRPMVBZUG5LNHBKVmpoV3ZCMzd0VmpjRGFvcnVFOE91Q2RYLUR5T1pzc1VyeUJUVHVUcVNYTlZSNkl4YXhJTGh5LVViT1Z2QUlXZDZ2WHBqd0tXRXlod3BpWVJybzJrZWYyaWlfR0JwUmxrYnhRMlk4VFlFaXczYzVuTDR0UFBPblZJb1hySzR0enZJWEU?oc=5",
       "published": "2026-12-16T05:08:39+00:00"
     },
     {
       "cat": "adx",
-      "source": "www.wam.ae",
-      "title": "ADX, Grayscale launch Abu Dhabi’s first Bitcoin, Ethereum exchange-traded funds | Emirates News Agency - www.wam.ae",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSFdlT0NHZ3FMZGdOR082Y2JQRk1xWW4yOHhocmUzdko0MER1UzdsMkw0bjJuVUZ1eHJ6RUo2cW1zaW9CWjdrZ0xGRDJCVGVZUUQ3ckJ1MGNmTzRXa0ZSZUNyaTJ1VTFmY1VzLWYzc2cwb0xGN2NtNEpxblhJWkhmeTVQaG5LOVFvZGpITjN0cGtnUmdRQnlV?oc=5",
-      "published": "2026-12-09T13:22:45+00:00"
+      "source": "Data Portuaria",
+      "title": "AD Ports Group Delists from Abu Dhabi Securities Exchange Following Acquisition by ADQ - Data Portuaria",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPckpkaVYzdk4xNV9fb2V1eDA3RWM3R3ZoRk9kWVV4Q2hQRVoyUi11LWwwUXJYUlVyYjBIbEljMDJuY0NyckN1cTFWeXZlRWJnTzFlN0ZKd2lWM2pyV1JxeldpRm1HMlBSYVhWSGQ3VU9hTXRqbFFRZ1dnSlp2Zk52YWc0REQtdVpJOVhvQk5KSjZpN0s2dXBuTzV4MG83VkhaSkRSWUJGVnJidmNHR3lNaER0T185cFVKVnZoeGNUblFuRmNGbEZMTzhrM0pHQQ?oc=5",
+      "published": "2026-12-16T16:15:24+00:00"
     },
     {
-      "cat": "adx",
-      "source": "Khaleej Times",
-      "title": "AD Ports board to consider delisting from ADX next week - Khaleej Times",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLU03bTlrTjEzbk5RS0JZRkdTTW1uUzZXSGNGU2ZWaXY1THZFVXMtTVJ2QzViOE95NVZFbHJOdkxSQTZlOTF5X0RMcmNPUDFXNWdqR3dKWUJkRVROTUR4NzloTWJOTERwdkVXLTlJZWxSN2pTZkpjOUdGN1Y1NlRuWTc3SGlPMU1uaDdxb1V4ejRWeE56bVpNWNIBoAFBVV95cUxOT2EyMVJ1MnJHbVpLZGMxVDFwaklSWFJrTmN0dU5NWHpYMDgzZm1Pby1fRDYtZDlUbWVHZGxjcmpqOGNwRkNWWjlPbnM4UlVwczMzNVJSQ1lXVkF3dTQzNDNYQVFGSXM5ZFdmN2JpYXduclp1d2tkbmdHSWQ0Yml3RE9VMUk0eWhyUWk4NkhNS0lRSnI3V0pXNlJpSlJ5clVt?oc=5",
-      "published": "2026-12-11T06:42:00+00:00"
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Three UN peacekeepers killed by Israeli artillery in southern Syria, Nepal says",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T19:24:43+00:00"
     },
     {
-      "cat": "adx",
-      "source": "Khaleej Times",
-      "title": "ADX lists Abu Dhabi’s first Bitcoin and Ethereum ETFs - Khaleej Times",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOGxVS2haTnktazM0aTZxbHBwdFRvS1c1QlRNbktzYjB2ZndDYlJldThFS0FBaHdXdWJtTHEwSXRvTm45QjFoWkwzd2cwSE9WOGZ3aTBrdjAyZkNobHU4Wm9HaldqRlFDMTF3Yjl2Ykh5Y0VRdWZydVhUN2tpTnFkOUtYQms1Mk1JcW54SEgtWGQzZWM20gGcAUFVX3lxTFByTW5KTHFITUcxVVRNVTRPZW9JNlNlaUYwM1AxXzdUQjJFUkFibUR3QmtsUVVLRThobUZ5UDFwUWxjWndtMEJTeHUwWFFqQnVXblZOVFpXUXRtYkFwRkdIRmp4RHVCaVM3U25LZHNRNUdtcTJBbXpTMkVZOE8zaG9Id0JiVF9XYkhSV3pXQ3NsaTd3eGNmWXJ1bnFOSQ?oc=5",
-      "published": "2026-12-09T11:53:48+00:00"
+      "cat": "world",
+      "source": "BBC News",
+      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T14:22:58+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T16:54:50+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
+      "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T14:21:56+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+      "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T19:26:16+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T17:45:34+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Florida couple charged after pet raccoon kills baby at nursery",
+      "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T17:46:06+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
+      "url": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T13:27:46+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
+      "url": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T05:41:11+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
+      "url": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T18:10:29+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
+      "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T16:02:12+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
+      "url": "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T15:46:04+00:00"
     },
     {
       "cat": "world",
@@ -235,142 +319,58 @@
     {
       "cat": "world",
       "source": "BBC News",
+      "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T07:38:40+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "US immigration agent charged with murder over Alex Pretti shooting",
+      "url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T00:07:01+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
       "title": "G20 exposes rifts between Trump and allies on Russia",
       "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-16T01:44:27+00:00"
     },
     {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T21:32:38+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-      "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T18:02:43+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "AfD premier plans office to organise 'remigration' from eastern German state",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T17:02:38+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
-      "url": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T19:32:53+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-      "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T18:22:58+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Israel and EU's top diplomats promise to repair strained relations",
-      "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T14:46:47+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Oklahoma town reels after police force quits following violent traffic stop",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T11:00:17+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Europe votes for programme to send astronauts to space without Nasa or SpaceX",
-      "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T16:49:01+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Belgium confirms raids on houses linked to DR Congo president",
-      "url": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T16:49:17+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
-      "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T11:32:52+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Three people injured after planes clip tails at JFK airport in New York",
-      "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T12:51:18+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "UN decries Haiti raids that killed nearly 300 people",
-      "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T17:32:27+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Top court asks for Air India crash report to be submitted confidentially",
-      "url": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T11:29:12+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Venezuela pardons more than 1,000 people detained over political protests",
-      "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T11:21:45+00:00"
-    },
-    {
       "cat": "business",
       "source": "BBC News",
-      "title": "UK inflation rate remains at 3.6%",
+      "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
       "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-16T09:11:30+00:00"
     },
     {
       "cat": "business",
       "source": "BBC News",
-      "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
-      "url": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-16T10:05:00+00:00"
+      "title": "What is happening to UK prices?",
+      "url": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T12:28:25+00:00"
     },
     {
       "cat": "business",
       "source": "BBC News",
-      "title": "Government to propose £150 fee on all households to fund BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-16T09:09:25+00:00"
+      "title": "New BBC licence fee plan for every household set out by culture secretary",
+      "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T20:02:05+00:00"
     },
     {
       "cat": "business",
       "source": "BBC News",
-      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-16T05:55:59+00:00"
+      "title": "Travelodge criticised for ending bookings for rough sleepers",
+      "url": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T14:12:01+00:00"
     },
     {
       "cat": "business",
       "source": "BBC News",
-      "title": "Tesco plans grocery deliveries by drone",
-      "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-16T07:44:32+00:00"
+      "title": "Two arrested in fraud investigation at Evri",
+      "url": "https://www.bbc.co.uk/news/articles/ck782pyp35jeo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T16:53:13+00:00"
     },
     {
       "cat": "business",
@@ -378,6 +378,41 @@
       "title": "Will the Nvidia scandal help rival chip makers?",
       "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-15T00:03:13+00:00"
+    },
+    {
+      "cat": "business",
+      "source": "BBC News",
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T19:05:16+00:00"
+    },
+    {
+      "cat": "business",
+      "source": "BBC News",
+      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T14:30:12+00:00"
+    },
+    {
+      "cat": "business",
+      "source": "BBC News",
+      "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
+      "url": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T12:01:59+00:00"
+    },
+    {
+      "cat": "business",
+      "source": "BBC News",
+      "title": "Why cyber hacking is helping revive technology many thought obsolete",
+      "url": "https://www.bbc.co.uk/news/articles/c8vg2xz9lwz0o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T12:39:36+00:00"
+    },
+    {
+      "cat": "business",
+      "source": "BBC News",
+      "title": "Tesco plans grocery deliveries by drone",
+      "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T07:44:32+00:00"
     },
     {
       "cat": "business",
@@ -415,39 +450,11 @@
       "published": "2026-12-15T15:14:24+00:00"
     },
     {
-      "cat": "business",
+      "cat": "tech",
       "source": "BBC News",
-      "title": "Tesla's self-driving system approved for whole of EU",
-      "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T14:06:38+00:00"
-    },
-    {
-      "cat": "business",
-      "source": "BBC News",
-      "title": "Water firms to cut bills by £209m over poor performance, Ofwat says",
-      "url": "https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T13:46:54+00:00"
-    },
-    {
-      "cat": "business",
-      "source": "BBC News",
-      "title": "Car finance compensation scheme axed - how does it affect you?",
-      "url": "https://www.bbc.co.uk/news/articles/c2l9vvj097lo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T14:30:22+00:00"
-    },
-    {
-      "cat": "business",
-      "source": "BBC News",
-      "title": "UK electric vehicle sales target to be cut by government",
-      "url": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T13:31:51+00:00"
-    },
-    {
-      "cat": "business",
-      "source": "BBC News",
-      "title": "Billionaire Warren Buffett leaves millions for longtime employees",
-      "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T15:06:25+00:00"
+      "title": "Meta launches changes for teens in US following $18bn settlement",
+      "url": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T13:31:55+00:00"
     },
     {
       "cat": "tech",
@@ -469,6 +476,20 @@
       "title": "Watch: Trying out South Korea's free official AI chatbot",
       "url": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-15T23:08:57+00:00"
+    },
+    {
+      "cat": "tech",
+      "source": "BBC News",
+      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+      "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-15T18:02:43+00:00"
+    },
+    {
+      "cat": "tech",
+      "source": "BBC News",
+      "title": "Tesla's self-driving system approved for whole of EU",
+      "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-15T14:06:38+00:00"
     },
     {
       "cat": "tech",
@@ -497,20 +518,6 @@
       "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
       "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-14T12:53:07+00:00"
-    },
-    {
-      "cat": "tech",
-      "source": "BBC News",
-      "title": "Anthropic boss says 'we don't know how' AI models work",
-      "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-14T04:45:19+00:00"
-    },
-    {
-      "cat": "tech",
-      "source": "BBC News",
-      "title": "Should India's bank customers be worried about their money?",
-      "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-13T23:34:11+00:00"
     },
     {
       "cat": "tech",
