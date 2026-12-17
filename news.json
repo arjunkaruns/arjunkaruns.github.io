@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T19:46:41.789175+00:00",
+  "updated_at": "2026-12-17T23:09:35.912784+00:00",
   "stories": [
     {
       "cat": "uae",
@@ -18,13 +18,6 @@
     {
       "cat": "uae",
       "source": "Khaleej Times",
-      "title": "Etihad Rail transforms passenger train into giant Dune sandworm in Abu Dhabi - Khaleej Times",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNU9fSjZBVmV2U1JRZ0oySFdxS1BlM0ExaWJ2aHdxc1JPcDhaeEJBTFB1MTg4c0FOenV4S0xzV2xUZHRYa24wRkpyNV9KUGw0VkkycTZxRU1yOHhpQ3RfN0xLV1dvLW1oRklzT1RReDlweVpWM2RubnF5OFpORFFWQUZGYU81czZlTkVGdHJrWk5pRTEz0gGcAUFVX3lxTE56eTZNMzE3alhRV21nWVhzZDdVekZaMlFHbFJfSHV2cFA3Qk1rT2lRbTVkUkdGQy1mOXhYb3BQZnA0QlJqaHVVNXA2TVFQTnFkYjVYOGc2b2lnZk5mRHpuWnBTXzNWdzFWdWNOTkJjR2hFS0tKdnBnaklMNHR2dnEzUkgwRlRlZTRlSjAxaTNrSjNjRHVpaC1VZTBtNw?oc=5",
-      "published": "2026-12-16T06:48:08+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Khaleej Times",
       "title": "'Jo Bachay Hain Sang Samait Lo' is the kind of series I want to teach' - Khaleej Times",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcGRmWk9MbnFrVVVKTUV0RmlDaEtBNWJBZ1ZRNmcxS1NIaWxwSEVROF9vTXVBaHU4RXNPdWFUY0NwZ3B2eGhvR1l1ODFxbmxjbHYtanRqUXNrRWg5Y0ZkSWc5RFFqNmo3YV83VWRnNzJDUVloQWp0bDAteEdZdUdTNkxxMjBZbnJQVHhuR2hrbmw1U2ZXeTJ5UkFiZFE5a1BuN2s1WWFVcXlZcU0xTUlN0gG3AUFVX3lxTFBjZHhFMlRKV0Nmem45Z2lJbWNSYUM4Nzc2cTBiYnVkVDdFY1JyZTRIRi1Zc0VXWmJ2VUN0TDlBbUdwUWRndjZaTC1qR3Z3SGtlcV9pRGNLRUxqdmp3UjQybm5Ib0kzbk80Y0Z0S0FFMERnY0tvZnQ1eVF1Sm13eEl0RVYzWU1qU0xmZ3RXT1plVnp1YUJSQ3NZYWhYWXEtbnJqWkV0MmJpSHgtQWF5a09QdXJYTmEzOA?oc=5",
       "published": "2026-12-16T15:30:25+00:00"
@@ -32,9 +25,23 @@
     {
       "cat": "uae",
       "source": "Khaleej Times",
-      "title": "UAE radio presenter, first to announce formation of the Union, dies - Khaleej Times",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMGw4MzhxSnM1Q2dGa3Q1STFVbzJnaW5JMTY2YUVNUzE0azZyQTBKNmp1Ulh1bkRac3gwYVQyZzRxVV9mNzIzZ09FTDlOdTZyU2dmOEozMExjaFN2X0Zwb3JDVXFMWWdvVF9pMUN1R0RoZ0pWQlJRVGR0X3pzZmh4WExxaERFRGUyVWhGcXhlN3dzNWlVZzJydjFkWkdXVG1rZmdyZzFEZWdsZGxzVmVZWXVzUFDSAbwBQVVfeXFMTm9nQS1iS0hyWldyMml2b1lxSk12bmhDWE1aajdTYnp4TVdMcFljVDNDSlZUSmRLc3NaaXd6bE1KbjU2dGhvaDlLLTdkSmlaYU9KXzk0S2RpYmlRTkw3bEMxUmZGYXFjNXI2cEZDWHFsNUhFV2w3cTJBZXFBZjJ5czY5WlV2U1dFUEdYTFVKemVGUWgxd1YxdzZva0RuWjBQamY5UlBpXzV4ZFFMdEJFbExvaGNudHlUVUc1YW8?oc=5",
-      "published": "2026-12-16T15:14:45+00:00"
+      "title": "Etihad Rail transforms passenger train into giant Dune sandworm in Abu Dhabi - Khaleej Times",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNU9fSjZBVmV2U1JRZ0oySFdxS1BlM0ExaWJ2aHdxc1JPcDhaeEJBTFB1MTg4c0FOenV4S0xzV2xUZHRYa24wRkpyNV9KUGw0VkkycTZxRU1yOHhpQ3RfN0xLV1dvLW1oRklzT1RReDlweVpWM2RubnF5OFpORFFWQUZGYU81czZlTkVGdHJrWk5pRTEz0gGcAUFVX3lxTE56eTZNMzE3alhRV21nWVhzZDdVekZaMlFHbFJfSHV2cFA3Qk1rT2lRbTVkUkdGQy1mOXhYb3BQZnA0QlJqaHVVNXA2TVFQTnFkYjVYOGc2b2lnZk5mRHpuWnBTXzNWdzFWdWNOTkJjR2hFS0tKdnBnaklMNHR2dnEzUkgwRlRlZTRlSjAxaTNrSjNjRHVpaC1VZTBtNw?oc=5",
+      "published": "2026-12-16T06:48:08+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Khaleej Times",
+      "title": "UAE amends laws to strengthen worker rights, will fine fake firms up to Dh1 million - Khaleej Times",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPY2E1TFJWZW91OXZUajJnRUEzSGJKVEdXNTB4TFhxTjdOT1RtWW1TUzluc1ZhV2o4WHo0NldFNmcwQlNrWXlRNFdDaFRxMUtlbGZWQ2pSMksxYmwzTWk2R0sydXNDbVc1dTFaak80V01qS2xmbVMzVE1vS3paNEF5Tk1KWjNPZlBGREszZ3dhazI0TG5LV2VNRWVPaDFFN1BNX0NKOEZkcFkxclFPU0xkNEU2d0Y2M0pxUmg2WldhMUtsWTg0ZGfSAc4BQVVfeXFMUE1WOHNYMFZTUlh5UzBOMjdicmJXUmg0Q0VOWHZxM2dpR09JZVZINU9DaHMyVlRQblMxS0RGSmNIMDBBbmludE0yekQ3Ykg5YVFCRFJQdlRHMnowWjlRZmF5ZUgxd1RxdDU5bXNIdHEweFk1eGJtTFBnQTQtREVJc1JpMmRNSGZJT0FOcnBnVXhnQnhfTTg2WGowcV9VWmlpbDk0UlVsZnE4YTdndWpSNGVJdkZxblZkYjFKVE9kZ0szUkw5enZ1OF9xSGxSQUE?oc=5",
+      "published": "2026-12-17T08:01:00+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "Gulf News: Latest UAE news, Dubai news, Business, travel news, Dubai Gold rate, prayer time, cinema - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMiOEFVX3lxTE5Lc1F0Q1VaTlVZb3JmVHI4R0RPRWRhdy1FSHBoT0o2MzdnRjUxZFptYzFTdGVrMDFK?oc=5",
+      "published": "2006-05-05T08:11:53+00:00"
     },
     {
       "cat": "uae",
@@ -46,13 +53,6 @@
     {
       "cat": "uae",
       "source": "Gulf News",
-      "title": "Egyptian man stabbed to death by wife after dispute over Umrah trip with mother - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdmlCdWpJdm1RdHFfUzV0TnlabmpJNFhvYnZkYUdickp3a1JGMGhFYzJyUnMwQnpNblhxYkJHZHpma0hwbmpvQmMxZXVwVjdaUFRwY1NnRjJxUFp2VlFSUm5qRmtuTmdKMGM1UmJ0NFoxSlAtalY0MW13SDU1MU1wd3F5MVZRUjFTRWZIWTRFMXRYNDFiZ2U5NHRvQ0pNZkNRLXByaGZtNjZzcW5uOGFYX0Y4SUp3UE9rWVdyLUR1TFnSAdMBQVVfeXFMT1dNSjRhSGZXMEpQX2wzdU1fZnNpS0V6QU5GZHQwb0liSDhJSGtCM0JtcjlyTmJNNTdtTUR4UlZ3dWNkNE1qX3doS3UxTUI2dFZWZEtwVnRKN0hpdExXV3JZYS1IUzRXcnRnem85WGZ6aUtla0FJVDU1Mm1tMU5aM2RiSFVQVWI0UDZ4WG83eHBpSVcwZkxMdVVWS1hYVjNLYy1kR1FpdHBWOWxxd29VYll3RkpWVmtaeHR3MUtTVmlYTUtEb1Y0TUVLZ3JpSVNNcmVUSQ?oc=5",
-      "published": "2026-12-16T04:00:43+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
       "title": "Video: Etihad Rail transforms UAE passenger train into giant Dune sandworm in Abu Dhabi - Gulf News",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNDhJNDdTa3BFclRTY0F1NTZWVXJPU3psQjlUUzZpa0tOQk5tSlc4UEkwRDJKdU15c2Zkd3lRd25UeUxFZFFXX0pfSVNBb3FhbXRDUjYwaUpPRjlza0I5RTVicTlmTVlxYXo3Vk5hSDZYeGVUMURZa0JTUzlmd2ZmTXduVmU2bWxnUTBfcjVkUzB3bGpKN3lMbG5wZWxSd1FvLW1BeVNTa1JZT2YyYzVEcUVib0h3N05YeU9IUVVKYUpWS1lUS3fSAdYBQVVfeXFMTVpVXzQyd3F3cWVOcDlxM0RsQjNwcHJ0S0RwVWM4WkUtS2lQUUZjVXYtaDZKSklpb1JrdUdIRHptUnZFSEVvZkFDS09KTGstdV81YjhzQUhOM1lXV0RJZzJkTUtEMGdiaW1hdnN3dVk0VUZSWFg4eTBnSGxYOVZYUVprUUtBS1BKdUtjSElvc3NseGZDbm9YYTZRSzh3bGVFdnRtckk1WmpFNldldzZGLU9lU3ROblZzNktwZkp5RTlsTVVmUFROXzI4UUVUZEtIYXlmYkM0QQ?oc=5",
       "published": "2026-12-16T06:01:16+00:00"
@@ -60,9 +60,9 @@
     {
       "cat": "uae",
       "source": "Gulf News",
-      "title": "Doom O'Clock: Robert Downey Jr.wears a one-of-a-kind watch to the Avengers premiere - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaDV6UDh1VTlxd2hTa2JhMWFvWXg3SjVjb3hycHJDTFNEaGhPTUE2Zmp1LTJyVDFRODltSTZwWm1VeHVnWlEtOWVzRFo4RGVNWlJYUmg1RUVGNWdsSFdZVng1Y2JhX3FjM0tvRThaMkxJcUZFWWhDTnFYdVdNUnRSVWZ1bXhOQ2xmQi1PM0l3dTRqU200N212T29ZQ3pkX21Zc1d4WlBDMXJCSjNPb2Qwcl96T2hHSDBrQUdQemNyM0xUb1lCQUHSAdYBQVVfeXFMTnkwQjRTMmtNYTVWWFJ5X3hQZDF0NlBOR3A2WVlXbG9kM2dtVGtzY1NaUVNXWkpfZUVON2JDTGt1Y3E1THFBNk5EVXpvQ1hvZUdiWTdaaTAxR1dxa29rWXlYU1ZtRTZIbmV3Wk5OWVVLVEtrd2YtOU1SNzhRZjhvajd6MDU3NTRXOGYzNS16b1dxVTU5XzZZNEJRQ0J2Y2FYLWc3NU04TUpOcGk0UXZDQlpheGVhNzNZWnRubzdYQ1U3N29vRHY0WUtWWXlLZnV2eExDYlI4dw?oc=5",
-      "published": "2026-12-16T05:28:24+00:00"
+      "title": "Andy Burnham: UK will abolish unelected House of Lords before 2030 - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZmdOdTh0R3hjdzdCa2R5TTRsM2F0cTV6SklWT1E0Nlg1WjRfN1VsTUFXSmowQ2M1aU5sRnE4SFlwSGF6QVRZdlNMR1R5R1FsQkxmcG1ZaVVJOTF5blJpb3FoNVpmeklmbzFEOGE5NXBaNlZ1cWtmV3VGRExLalNNWXFmM1VWQkRBcUZtYXBNSXk5eExNVjNsaVFTdGNIcWllbVBuWkdjUEZPc3pZRDJPY9IBwwFBVV95cUxQUjRzUTdRNFB3RV82bEM2dERtQkl6MjhTdXNyR1U0QjdoaEN3eXhuMjFjY2F3SkxsTnRVbzZUVUIzRVk3dlN1MGpfY1pONEQ5ZkFERU5JWDdxeGc1aWpLN3JvanViVXdURnBkbERIZXNaSE5vVzdfWm9UOE1UbkUxQnQxaWZ6aEpFZ2xHN01XU2lHdENUNmlsR2ZQQThTaHBsMmdITU9qQ1I4VFRVRmRnM1ZUeUhGQldZYlZCRXE1VW90T28?oc=5",
+      "published": "2026-12-17T13:03:17+00:00"
     },
     {
       "cat": "uae",
@@ -70,6 +70,27 @@
       "title": "UAE reduces prices of 97 pharmaceutical products by up to 67 per cent - Gulf News",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQR29jd0pfM1RnZHJTNEVySU9PUGRTMElXcHI5eE9EbFlQQVJfTnpXUmhmSW5FYndEZ0t6ZGZDNXJvUXlPRXdhVmtIdG1sV0ZHWjhmQXlvdEZjU1hXVE1hX0J4VWVWMUZYbFFMbENIQXVkLUlUV2NOaFlOVVdOVXhqVWRKX0FfbzFvTi11ZXkwZzhnNno5X2t4SEJ6c0ZYeDFYeEtuVFBsREZnNzhaclVnMmF1b9IBxgFBVV95cUxQbU1sNlM4bkNjZFRlM21vS1pocm1IbEh4TW10XzB0bWhjYm43ZUlGb1dlRHJpcFFNT3NBbER3bzlpS1NteDBrMDU3WUFLcDAwZW5wcmJXcVkyUEl6MUhhTDhSNnRnTzBWblQ4aEdSbG9ET2FjOWNnNFFXM0tWVnJiVkcyVkxlSUxBc3daZmx3MFR3YXNZc3pDRVdEcGVVdWtKNVNwY3dFOXY5NGNCREpjWElyLVVMWENtR19uVElKdGtDUG1MTGc?oc=5",
       "published": "2026-12-16T13:13:23+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "Voice of the Union: Veteran UAE broadcaster Khalil Eilabouni dies - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPN3ZQN0tONGF4SHltSjZHb2JVLUlHVW04ektiNXhLWU9rRndSNmVuUFI5TERBTFFjalZJOXZpT2tfejNyejNBRnJJbkI3d1UzcVVmU2ZQTFZ6V25nUDBuSEdGMXZnTFJtbTZfbExkVTVxcmxXN3F4QlR1OV9XMlhKN1o2c3B6bnNtQko4cDIxT3lnVGhoc2V3TFowSTRCaDZITVdLOGFNY2JiSlhiV1p0UDV30gHEAUFVX3lxTE1YT2ZfMzVyYVBDdkltQ3FIVGs3RVNKTnNVY3Rta0x6NUJZZlFyM25NbktfUUs1X25nNVFfbkprVGRrNkkwaDVxYmxhNXYzZUhlWXdsdkFJbUdKUnNBdm9vMTdNM29yV0VRY0kxR0N1TllJRmFuczV3N0RTemNua3JhN2xTazlmekhsRno5c3lLcWc4TGVrVExMcXF2US00bms1c0R2aDkwYlkxc1hrX3duRkFnRW1OMUtrT0lIZzFEcUlMcTE?oc=5",
+      "published": "2026-12-16T15:49:04+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "Egyptian man stabbed to death by wife after dispute over Umrah trip with mother - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdmlCdWpJdm1RdHFfUzV0TnlabmpJNFhvYnZkYUdickp3a1JGMGhFYzJyUnMwQnpNblhxYkJHZHpma0hwbmpvQmMxZXVwVjdaUFRwY1NnRjJxUFp2VlFSUm5qRmtuTmdKMGM1UmJ0NFoxSlAtalY0MW13SDU1MU1wd3F5MVZRUjFTRWZIWTRFMXRYNDFiZ2U5NHRvQ0pNZkNRLXByaGZtNjZzcW5uOGFYX0Y4SUp3UE9rWVdyLUR1TFnSAdMBQVVfeXFMT1dNSjRhSGZXMEpQX2wzdU1fZnNpS0V6QU5GZHQwb0liSDhJSGtCM0JtcjlyTmJNNTdtTUR4UlZ3dWNkNE1qX3doS3UxTUI2dFZWZEtwVnRKN0hpdExXV3JZYS1IUzRXcnRnem85WGZ6aUtla0FJVDU1Mm1tMU5aM2RiSFVQVWI0UDZ4WG83eHBpSVcwZkxMdVVWS1hYVjNLYy1kR1FpdHBWOWxxd29VYll3RkpWVmtaeHR3MUtTVmlYTUtEb1Y0TUVLZ3JpSVNNcmVUSQ?oc=5",
+      "published": "2026-12-16T04:00:43+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "House votes 415-5 to override Trump veto on Epstein files bill - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQzBEazVjSVpFT3NyUi1nV1h6dUthTVFLZUdLSE1vbHNWN0hUNXZ5Szd6RVdrMGwtejNqSy1iM09hVER4QkhPbFdBN3NteEQyN0ltYmhSMGl1V2luYVJWZmxFZ1FBclNWTkYxS0cwanEwME1oajBObmtIZ3RGZ3lnd21OdnZjajNIblQ0MnVlZHotb2l3aG1iNmxLLTdjLUU5cXBVVGltRVNlVEZ4UVpn0gHCAUFVX3lxTE9XRzFPU241Y1dwLXVHQWJqTDBaT3V4YmRUZnRvb1Fjcm1GS2xMRFZKMWJLNEJVdjVuajJCVmEyWkprMVVrblJNYWpXVTFzVFhsRkVMUWkwM2R6dzl4RlpKZnhtSVd2SHQ4dEFETjZvX0ZPRndhR3kzUzhmdnJtcjZRRTM1Wnl1V015ak1Kd1RFOEJUXzVqMFo3ZWRSTENIQlBZRmJDSmszbVRYa2VPcFh5VDhxVlNPVEZzR01QM2g1NV9n?oc=5",
+      "published": "2026-12-17T16:27:52+00:00"
     },
     {
       "cat": "uae",
@@ -88,30 +109,16 @@
     {
       "cat": "uae",
       "source": "Gulf News",
-      "title": "Voice of the Union: Veteran UAE broadcaster Khalil Eilabouni dies - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPN3ZQN0tONGF4SHltSjZHb2JVLUlHVW04ektiNXhLWU9rRndSNmVuUFI5TERBTFFjalZJOXZpT2tfejNyejNBRnJJbkI3d1UzcVVmU2ZQTFZ6V25nUDBuSEdGMXZnTFJtbTZfbExkVTVxcmxXN3F4QlR1OV9XMlhKN1o2c3B6bnNtQko4cDIxT3lnVGhoc2V3TFowSTRCaDZITVdLOGFNY2JiSlhiV1p0UDV30gHEAUFVX3lxTE1YT2ZfMzVyYVBDdkltQ3FIVGs3RVNKTnNVY3Rta0x6NUJZZlFyM25NbktfUUs1X25nNVFfbkprVGRrNkkwaDVxYmxhNXYzZUhlWXdsdkFJbUdKUnNBdm9vMTdNM29yV0VRY0kxR0N1TllJRmFuczV3N0RTemNua3JhN2xTazlmekhsRno5c3lLcWc4TGVrVExMcXF2US00bms1c0R2aDkwYlkxc1hrX3duRkFnRW1OMUtrT0lIZzFEcUlMcTE?oc=5",
-      "published": "2026-12-16T15:49:04+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "Andy Burnham: UK will abolish unelected House of Lords before 2030 - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZmdOdTh0R3hjdzdCa2R5TTRsM2F0cTV6SklWT1E0Nlg1WjRfN1VsTUFXSmowQ2M1aU5sRnE4SFlwSGF6QVRZdlNMR1R5R1FsQkxmcG1ZaVVJOTF5blJpb3FoNVpmeklmbzFEOGE5NXBaNlZ1cWtmV3VGRExLalNNWXFmM1VWQkRBcUZtYXBNSXk5eExNVjNsaVFTdGNIcWllbVBuWkdjUEZPc3pZRDJPY9IBwwFBVV95cUxQUjRzUTdRNFB3RV82bEM2dERtQkl6MjhTdXNyR1U0QjdoaEN3eXhuMjFjY2F3SkxsTnRVbzZUVUIzRVk3dlN1MGpfY1pONEQ5ZkFERU5JWDdxeGc1aWpLN3JvanViVXdURnBkbERIZXNaSE5vVzdfWm9UOE1UbkUxQnQxaWZ6aEpFZ2xHN01XU2lHdENUNmlsR2ZQQThTaHBsMmdITU9qQ1I4VFRVRmRnM1ZUeUhGQldZYlZCRXE1VW90T28?oc=5",
-      "published": "2026-12-17T13:03:17+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
       "title": "Dubai to scrap 20kmph speed limit buffer from March 1 - Gulf News",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQjkxRTZEWGhWY0lmUGlOV0Z4WXk1X1ctSjlHdWk5NUszUDM2eU94TGtEaHVMVUlyRjZCQ2c4SW95SXJDUGYwUWpRc0dWTnFyZ3BqLTF0aVBBOXRiR0FJS2c1eVhhTVJCZ292MURCVi1rN0NQMkV2SFZFbmxPNnJuM2V3OGtmbXk2Q0ZES1hZd3BVSjVuUjN3blZsQ0Z6OGJaQWfSAbQBQVVfeXFMUDIwSFRheUJzWFFJYTlNS1E3Qm1hRWdMU2hrYTRFWGhtY0d6YkJic2ZfamRHMEE3ZnBEcFlWa0xjMTlKUWd0WFpXM1E5ZW9KSnlBOHlkNkdTSk1pSGtCZ3RNdUNDbU1yaEVWVnptd1c2d3ptTHFPNDFGZ0diR3lMVEkwQl9tNy1sNmlVMzZFaHR4Q1hxQ2FhMTR3dFdPZThRem9xeVNUVndqY1ZHOGhEX09VaUYw?oc=5",
       "published": "2026-12-17T08:50:54+00:00"
     },
     {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "Andrea Bocelli stuns world leaders with unforgettable G20 performance - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNS2lOcmw3X0dnOGdBaEVlZ3NRaEd6OVptR0V3T3RQZWJQRjQ4UGlQdFRtUC1zTkRsaldBVll6blhkTGo4dlNZenE0MVo1RzROR3V2LUtBbkg3N2t2dE9Wa2xqV0xicTB5RVBMamZGX1BHdGdfX3RuekJ5amlUaUVaNUktS0ZXeHlkZC1Qd1NIT05LZ0lGamh2bmJlZnVCY0xxaWJ2S0w0M3BnamFEQ29ITTJBQ1RldWVT0gHLAUFVX3lxTE16ZUROeVN2WWRFenhjd0hUTUVyS0NydXJIRGhlUnhkOFVuSTU5N3BjVnhrY014SmtfeGFRdFFBM2Z5RXNVVmF3MXlwWDNZZkgwaG1wd1FubjVRTTJTLUt4VURxU19Vc1dzeUJkcE50X09PZXU5dll4UUw0NnFLSkRJNXNBbm9fRkJNeExiS2p1Q0JWTUkyZE1MazBVQjVsSDF3UEY4NHVTV0RQYTBCZ3daUGk0dTRqeFo1ZFZOYWVTOUk0Vmd5cms1V1lJ?oc=5",
-      "published": "2026-12-16T00:38:27+00:00"
+      "cat": "adx",
+      "source": "Container Management",
+      "title": "AD Ports Group delists from ADX as ADQ completes 100% buyout at AED6.25 a share - Container Management",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVmc3eE5aa2VxT2h1SWxQRThyOVJvMzBWUmpnOXlfUG9fZW00emF1TWJUWmE0VFVITm8wSjMyT0lRUnA4cDZyOEpuTm5od2dIUmdMWmRPbDRUZHQ4cktNd0hZZVNMV2szM2w1U3lSZ29zYWhfbEI4dmI0ajlDbW8wNzA0RldHYWRyNTlyNGNkM2xLZ2lMM2dvTDREUGpObjdKMjM0TnNB?oc=5",
+      "published": "2026-12-17T16:19:37+00:00"
     },
     {
       "cat": "adx",
@@ -131,8 +138,8 @@
       "cat": "adx",
       "source": "Forbes Middle East",
       "title": "AD Ports Group To Delist From ADX On December 16 Following ADQ Buyout - Forbes Middle East",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORnRNdVplVE9XdWhuMVBlMmpyeThibzRuVEtQWlUtd3BzZlc1b2Yyb3B5SExoM3dXWmVTamRlMUtNNGxkSmgtVTh6UE51cW5TTTA2S3hOaE8xVEFpZ1pqZ0V3UENDN1VDTzVHZHo5X25jUzJCUWlidUZocjNHdUdnWXhfMVAzZl9vZ2drcGZNNzZVeFhFR1NNNTBRMjhLUnJrSzZzSy1HOTVYdDhNNWhMVXFQTVJHbXJ0?oc=5",
-      "published": "2026-12-15T06:46:08+00:00"
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTGZsYm9nTDhOMjJFZlV0SlJtbzN6QmFOTFJyVktiNGlyTDBuVnlpQ2ZMWFdrUGZBeTcyRTBfa3RJR0p5NEFHZDkzbkxVXzNmcERuMm8xTmJLYTlNWGpWX1k1ZGhUSng3YmNsU29mZjNOVWdueERNOHU0UmFtUWRHbHJCc1IwT2E5dGR1ZjNSWEhfMEQtWlRNZ2tITWJ0Q1hHQkZzdjhTT2xOZjJUSHJtYlFra0xRZTNYSVBMSDJn?oc=5",
+      "published": "2026-12-15T06:45:12+00:00"
     },
     {
       "cat": "adx",
@@ -157,17 +164,17 @@
     },
     {
       "cat": "adx",
-      "source": "www.wam.ae",
-      "title": "ADX, TAMM and NAFIS collaborate to improve access to investment services - www.wam.ae",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORG8tZHd0WVEySXV0emxDSUswc1ZYR2RFWDU0NC1VWE1ndVVxSDZLcVdqN1dUVVBCNmM0V1poaVMyYzl0cWVTVFpfTEFNa0w2Yl9ZSHJkSlhyRkNySkxiTWZZZWttSW83a2lTLVEwTUp6NFMxUU9GTWVCU05JbXdqd2djMU5RRHJZQmNV?oc=5",
-      "published": "2026-12-11T07:01:38+00:00"
-    },
-    {
-      "cat": "adx",
       "source": "Biz Today",
       "title": "AD Ports Group to Delist from the Abu Dhabi Securities Exchange Following Full Acquisition by L’IMAD - Biz Today",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTGNhMHdZcUxyMEM3eEV2bHpUMW1waVZ1TzdNQm10QUJLQkxsakdWeXR0Zl81dTdidTF3dzhTdTBRa3o3U0pZT256TVY1Qk9idHJLMmVma21NUHl1bGllT3hwT0o5SFlmencwTjhOSUJPQW9uWnpCY1NWMmJPVGZkY29MRkRfdXJFTUdNN2kzU2FqZTl6dDZXRGo3ekdoUjZxWFFBUVhCSFJzZXo5V2x1VW1xWW1XYUE2cUZDckExMXE5a21YNktrWTVpOGJCdVRseWJv?oc=5",
       "published": "2026-12-16T11:08:27+00:00"
+    },
+    {
+      "cat": "adx",
+      "source": "www.wam.ae",
+      "title": "ADX, TAMM and NAFIS collaborate to improve access to investment services - www.wam.ae",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORG8tZHd0WVEySXV0emxDSUswc1ZYR2RFWDU0NC1VWE1ndVVxSDZLcVdqN1dUVVBCNmM0V1poaVMyYzl0cWVTVFpfTEFNa0w2Yl9ZSHJkSlhyRkNySkxiTWZZZWttSW83a2lTLVEwTUp6NFMxUU9GTWVCU05JbXdqd2djMU5RRHJZQmNV?oc=5",
+      "published": "2026-12-11T07:01:38+00:00"
     },
     {
       "cat": "adx",
@@ -178,9 +185,16 @@
     },
     {
       "cat": "adx",
+      "source": "برق الإمارات",
+      "title": "ADIB’s new shares to begin trading on ADX on 18th December - برق الإمارات",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTkg5TG9mVXVVT3piVWpvMmI1ME80STd6QlFkd3hSVGc1ZWxkNkVYT2piY1VZVjNnSHd2dnkyZmZ2ZEtudXhLSkRTYlRkUDhkenpsd1ZvVVBZTHJjSDUtZ2dnMnpmcjFQX2lsMTBPbjVQc21jNmx1WXNWWmVuNDNKblh4Zk9SR3BDWjVoVnAyb3IzQkJhTGk1UjVpdw?oc=5",
+      "published": "2026-12-17T17:34:20+00:00"
+    },
+    {
+      "cat": "adx",
       "source": "Gulf Daily News (Bahrain)",
       "title": "UAE Business: AD Ports Group to delist from the Abu Dhabi Securities Exchange - Gulf Daily News (Bahrain)",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5UbG9kOTZEQkRfM2xDbmNHUllLS1FMX3drU09yTU1qeXlSWUR1dl96NDk0ZldiNVBkVnNNdlVDa2k4OF9lSWt0NHNDZG5fWWRWZUdN?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcGxPZ294OXBQTVZldkRtZzAyVTRPMVBZUG5LNHBKVmpoV3ZCMzd0VmpjRGFvcnVFOE91Q2RYLUR5T1pzc1VyeUJUVHVUcVNYTlZSNkl4YXhJTGh5LVViT1Z2QUlXZDZ2WHBqd0tXRXlod3BpWVJybzJrZWYyaWlfR0JwUmxrYnhRMlk4VFlFaXczYzVuTDR0UFBPblZJb1hySzR0enZJWEU?oc=5",
       "published": "2026-12-16T05:08:39+00:00"
     },
     {
@@ -212,18 +226,11 @@
       "published": "2026-12-15T08:20:13+00:00"
     },
     {
-      "cat": "adx",
-      "source": "Big News Network.com",
-      "title": "ADIB's new shares to begin trading on ADX on 18th December - Big News Network.com",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNXd5T3JPamtvbzk1Y3ZpS1JNZW00QTk0R1FrM0VhcUVWQ2hIcHBvNC15elJnWTZ0NklwT2dnZnhiN1NsOEJENTNuS184UWJ6LUVxeFlXbjd0cktEWmNRUi16OXA1ZENQZVltYnVockFPZGk2RHBZOGVGYmhDUi1uN3lPcHZjQkUwZ3MzUUk2ZjFOYk41U2h0NHhHeWNOM2lkSEY0Sw?oc=5",
-      "published": "2026-12-17T14:15:00+00:00"
-    },
-    {
-      "cat": "adx",
-      "source": "Big News Network.com",
-      "title": "ADX, Al Ramz Capital announce fifth-round winners of investment and trading competition - Big News Network.com",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYjVqUWQ2S3RPUkFkWFRQQ3JUVXZ2Y2xEcGd5c25nRm1OejhZWWZhZkJMZktTRVdkeDk1Tk5BWTFsYjJUTFJXYjUwLWo4LUI3ZndrVDVJNXlfbnp2SHBIQXZIRU4zLVdaZ1c4eV9NTDdRWDhVTXpUSXVxaWU1UmpJS2d2V00xTnozazB1cW10NDJIMzVDek9ZY3ZHVGtxWkRSdkhSbHNmX3o0a21KZHJIclJIanluS2FHbnh4RTdOREZ4YWk1VlJkS182LW0?oc=5",
-      "published": "2026-12-16T13:44:00+00:00"
+      "cat": "world",
+      "source": "BBC News",
+      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T22:21:37+00:00"
     },
     {
       "cat": "world",
@@ -242,16 +249,30 @@
     {
       "cat": "world",
       "source": "BBC News",
-      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T19:29:17+00:00"
+      "title": "Five countries first to receive cash from UN loss and damage climate fund",
+      "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T16:38:34+00:00"
     },
     {
       "cat": "world",
       "source": "BBC News",
-      "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T14:55:05+00:00"
+      "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T21:20:29+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T22:13:02+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "At least 13 killed by mudslide in Peruvian Andes",
+      "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T20:51:07+00:00"
     },
     {
       "cat": "world",
@@ -263,9 +284,9 @@
     {
       "cat": "world",
       "source": "BBC News",
-      "title": "Five countries first to receive cash from UN loss and damage climate fund",
-      "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T16:38:34+00:00"
+      "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T14:55:05+00:00"
     },
     {
       "cat": "world",
@@ -317,32 +338,18 @@
       "published": "2026-12-17T06:05:08+00:00"
     },
     {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
-      "url": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T07:58:48+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Former Bachelor Australia star pleads guilty to strangling wife",
-      "url": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T02:00:49+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-      "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T06:22:05+00:00"
-    },
-    {
       "cat": "business",
       "source": "BBC News",
       "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
       "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-17T15:34:08+00:00"
+    },
+    {
+      "cat": "business",
+      "source": "BBC News",
+      "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+      "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T20:47:12+00:00"
     },
     {
       "cat": "business",
@@ -396,6 +403,13 @@
     {
       "cat": "business",
       "source": "BBC News",
+      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+      "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T06:22:05+00:00"
+    },
+    {
+      "cat": "business",
+      "source": "BBC News",
       "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
       "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-17T03:28:01+00:00"
@@ -422,13 +436,6 @@
       "published": "2026-12-16T21:27:42+00:00"
     },
     {
-      "cat": "business",
-      "source": "BBC News",
-      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T01:19:32+00:00"
-    },
-    {
       "cat": "tech",
       "source": "BBC News",
       "title": "England's esports team crowned champions of Europe",
@@ -441,6 +448,13 @@
       "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
       "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-17T02:23:09+00:00"
+    },
+    {
+      "cat": "tech",
+      "source": "BBC News",
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T01:19:32+00:00"
     },
     {
       "cat": "tech",
