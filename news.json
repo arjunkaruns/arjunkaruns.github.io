@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T23:55:52.312936+00:00",
+  "updated_at": "2026-12-19T05:22:42.980924+00:00",
   "stories": [
     {
       "cat": "uae",
@@ -7,6 +7,13 @@
       "title": "UAE busts international drug, money laundering network of 39 people - Khaleej Times",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbFpUeFZ3ZWVQVTFLOHpqT0tWR2RCLUpzaVB6b0UzY280TU5Qc1otWjJXaGJaUV9rSm0tMmtPQU1rTVpCZXN6dnJEaEZSZzVXTFBOTWJFdS1HT1lfWVhnWU93STl6VXMwd2kya0hxZHVaOFNLNkpMUy1JenFLbDNmbmZOVTdxYVpIWWt3NjhwUmhxVFpHNEVOcUcwSkJZNWI30gGoAUFVX3lxTE5QWHV5LUtpZHM2WDdXUmQ0cndFTF9zU0tNam1pQzlrdmdDTGpqUm4wR0RoRHJsNW1rVnE5MDRfMUhENnpQQWNTdThDREQyYkgyTWFveF9fTk5KeEM3Yi1OYnVlQlp1d2xOOWtqRFoyZURVbkI2TzlkMFAwZkNtYzVzLXJPamJIdENUSFkxLUdXeTkzTi1QM0lqc25yVlVMR1phaFV6VVhkRw?oc=5",
       "published": "2026-12-18T08:28:53+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Khaleej Times",
+      "title": "Dubai clarifies change in water's colour at Creek 'natural phenomenon' - Khaleej Times",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQM2EzZ1FpcEc3dXdGaEhRVmRBdTBOdUt0b3pyQUNMTXpWN0xPR0pUN2VCeVNCWEhKQ3c2Mm1ma1QwOGdudjU4UTVLenpvWHlXTGtDWFROOW5IY1EyZWRfcW5qOW1pX2J6ckZpdHppbjdCUDZkamU5RzBoeWk5bUk2cWp0ZzUtV2Y2UWs4YjI1S2s5TnpKazhWQ3R1UndYd9IBpgFBVV95cUxPNk5CRFJXb25vaml5RENOVkU2NXczREFOMVRpSDBtYks0dVFVSnQzMTI2LVZDb0ZaY1U4Ujh5NUpkNFNrZ2hPaGNXZHdfT043eG5ZNzZPQ2RpSUFwc2VEM3RNQ05hU3J4X2VZU09ibmlDelVscXcwN0RVamlRSTA2RFkwMkh2am03YlFtQVFkWDRNZVdEaklZbVRBa0YyWnVtOWFBZzJ3?oc=5",
+      "published": "2026-12-18T09:33:59+00:00"
     },
     {
       "cat": "uae",
@@ -25,30 +32,16 @@
     {
       "cat": "uae",
       "source": "Khaleej Times",
-      "title": "UAE foreign minister meets Israeli counterpart, voices support for Trump's Gaza plan - Khaleej Times",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWkdoV2N3VE40V1ppaVNIWUV6OGhTNUZKVWpBQ2p2QndxekxlUWp1UGx0ZmJ4NEt1TEtKdnlfRWYwaHZPR2E2NDZKcjZsQklsRW5tWGx5UWxBLTJjeDJoSEllMmVDbkcydzItQVZDM1Y1STVfS2lSdjhqZlhmSzVJZ3RGZEJmQjA0ZmxKUmVKZkRzRXNU0gGcAUFVX3lxTE5lZS1MM2w0d0tIbmd0TEdCdV9waXNGakZUdXJTSUJlTVB5ZXQ1SHdTektselc1VzJwZlV4RWhJMDFXN2dyUno3dVRLVlRxRWtvREMzeVFKbXFPcW1nM2p4WFVza0NEcHpEZTRJc0lxcnEzYmpvN3dOX2UzalVKdExDcVJMQUt1TmZ3MGwyRl9XVnF1anpIczBhVTl5Mg?oc=5",
-      "published": "2026-12-17T17:52:11+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Khaleej Times",
-      "title": "Dubai to scrap 20kmph speed limit buffer on roads from March 1, 2027 - Khaleej Times",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOFJobVJ1aF9teThqVzN6Ti1yWW1QWV9BUGNUcjFTMnl6LUo3VGhnYVhZVzd4Si1FRXctMFBwaE8taElteVRzWDhQbzhIcmhlbGxYd0FtOEFzY2pCcFZyYTRRVVJ1UjRLbXhEMUdSdTJmTXl5MkVsdHJLdU5WWlphU0dYTk1TRGpBNXgyeUxTOVplSlF2bzY00gGfAUFVX3lxTE5NYUY2RHJCeU9ubzNFU2NsR3BQeS1MeWdFZm1KWWpOYVRjUlEwR2JoT2h0djJWby1vUEN1ZGtJLWdfMXhXU0JHN0VqSlowbmdSZF9mcXV0aUV3NkEtWlRRSjZWOHVUeUhOM3dkdThBcDZpbXBDZk9QSnQyU0gzcEdQNmVLVGJjWVp1ZWhUVXZUZ0JpSldiLUczWWhYSDdfRQ?oc=5",
-      "published": "2026-12-17T08:34:44+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Khaleej Times",
-      "title": "200,000 crystals, lake turned into stage in Dubai: Glimpses into Emaar's NYE 2027 show - Khaleej Times",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZUh4N3ZpMFJoYV9MUXVoLVF0djVuX3Q3bW1SdVpuSTEyb3JsREVmdWRJQ0ZKNHFVR25DNDlNVllYbjRQYlpicVFqTTItWXRkUksxSWVwWFhUVWhKMTFUb21lYkxGZmdyMHdEX0ZHYW9DS2liMktrNnhYVGNscERLOHhwaUR4MFlza3NFQnppUG0xOFlqaDhXUXVRczdQcnfSAacBQVVfeXFMUG9EY2xNWS1vcVNLcUtFQkpSejlIR01fRGVROTVRRWdfRDdLdzlFT2RGc3czUEU0WlJnbko0d1JkbjlvRjBYSzlhWE1udG9LQkpGd3pzckNTQktxSWd5eVRrVlc3QjRpVUp1QlVKRFlmd0g5bjNjNzFueGM4VmRVM1M3V2FLSGpBOFp5Wkg5Zl95RTZ1TlJBTTUtSTNaaWlPQUxfdnBhRms?oc=5",
-      "published": "2026-12-17T17:23:44+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Khaleej Times",
       "title": "No more buffers: Dubai revises speed limits on 20 roads from March 1; check full list - Khaleej Times",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxON2kxNzlsV2NyQzU2YWlwcThGcV85UjdKUjROYnF4Ymh2aC11OGlEcHc3TlFqYTNwN3kyaGJvZWwtczNURmQyeVhmbXBKZ1djajJ0am9CSGZxbXVjNHVHQUpvSFcwa3BwRzY5OGlEM3RfMGx3bEUycWVJTDM2cHdhUXlCbUVVV0E1TDBWTE02Z2LSAZgBQVVfeXFMT2VwOVEyMVZIcVFldXA4SjRYMmhvU1BoT0tnWUhLVkF6VDRvampiS3A2OHNaSXd0aFltNjFYRUduSHdLZ1lWTmFJT0VLOWZJWmhmVWZaeDI5OVI2MHZNQjlHX2tsbjQ0dkRaRmJ4RWdPVkRkNzZ1N0ptZzZvODAxOGpTNmY1c3JfUkQzdjNLU1pDM1NudzlmYTA?oc=5",
       "published": "2026-12-17T09:17:27+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "Starbucks EmpowerME programme expands opportunities for more than 60,000 young people - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPN2sxMWVMM2ZPZ0xULTlWdjR3NVdJVG8wWThVTlU4V0FSNXAtWWY3eUh3MzNvbXlOckJZRnJpWUszcFpUdHBTbnlhNXFlRW1oMG5sTkI0V0dLUkt0TXphRHBQRThNV2VHTlR3WkxzU1UzRXVvMjJBTkFKRFhZMTNmZ1BSb25nTHJNM0k1NXJQYWZmZnFGMGVCeGd2cGJZdTB6NmppNzFSS2o4ZERFS3pBaEQ1bVYyWFdWR0VBTjhwdUw4VndWWFpn0gHaAUFVX3lxTE5mTnFqZkFOSVBUY21WTVpocldUX0g2VlE3WVlzb2xTYU5KMEpGblZYWjNaaVJubE5FZzJmN3p2YXd5cm5NWTNnZGt6ZDRGRjRkeHhQU2tIazdrdHFyWE5Ec2M4elFtME5tVlFKYUJsNDBLRFJNcjNUQjhjajVXdGJQV0FuVmlCNUUyMDNSV1hCd3ctaTFUSktEQWRjWldYSjVXeS0tZVhiSTI1UFd3bGVEd2lDVkg5dENXYlBFNjRRLWFrME0wQ3FVamxCcktFLTRVMzFIbDFRSF9n?oc=5",
+      "published": "2026-12-18T07:03:08+00:00"
     },
     {
       "cat": "uae",
@@ -74,20 +67,6 @@
     {
       "cat": "uae",
       "source": "Gulf News",
-      "title": "Starbucks EmpowerME programme expands opportunities for more than 60,000 young people - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPN2sxMWVMM2ZPZ0xULTlWdjR3NVdJVG8wWThVTlU4V0FSNXAtWWY3eUh3MzNvbXlOckJZRnJpWUszcFpUdHBTbnlhNXFlRW1oMG5sTkI0V0dLUkt0TXphRHBQRThNV2VHTlR3WkxzU1UzRXVvMjJBTkFKRFhZMTNmZ1BSb25nTHJNM0k1NXJQYWZmZnFGMGVCeGd2cGJZdTB6NmppNzFSS2o4ZERFS3pBaEQ1bVYyWFdWR0VBTjhwdUw4VndWWFpn0gHaAUFVX3lxTE5mTnFqZkFOSVBUY21WTVpocldUX0g2VlE3WVlzb2xTYU5KMEpGblZYWjNaaVJubE5FZzJmN3p2YXd5cm5NWTNnZGt6ZDRGRjRkeHhQU2tIazdrdHFyWE5Ec2M4elFtME5tVlFKYUJsNDBLRFJNcjNUQjhjajVXdGJQV0FuVmlCNUUyMDNSV1hCd3ctaTFUSktEQWRjWldYSjVXeS0tZVhiSTI1UFd3bGVEd2lDVkg5dENXYlBFNjRRLWFrME0wQ3FVamxCcktFLTRVMzFIbDFRSF9n?oc=5",
-      "published": "2026-12-18T07:03:08+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "Dubai scraps 20km/h speed buffer: Which roads will have higher speed limits in 2027? - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNYWVYQ01odVNoYm5fUVJZbGlTSy1TUHI4dDFKcUVrSHRnQXNDVDk3UlluVmFQQURyc3VWdnNiaWJpTXI1M0hhWXRHOWtSYXkxdWhWdVptcU1wYUQ5Q1k1OGcyZExrdERwSmswRFhHRlFiYXlabWM4d3hfTjRfQjJEcDN6V25jVXBKbGZVQkM2XzMwc0pkQnE1Nmh1QXBqN3E2NlRNN3Zmc0RoVmg2MXZWd3VIbnl6UGhYVU1pMkcxeGdBNTRkNnd0cWwxRFdwRGtsQmZhSdIB5wFBVV95cUxOWnQwTWVNZ2ZiVmZyQUhzdE4xZ0x2RjRuMHRMMjRlYUF4LU92TF93ak1SZXJObkdLX2JaQXo4eXdhcE5sbjdzNTFCS3ZJTC03bzhfbzdHV1V5VWlTSmJnZmVUaHYxTDVpTG1oMkdwMndZaFpnZjI4ZF9hYjdGQ2p3eFhzYURvbzdPckRJUkYtUkZsbWpiVlJRaW9MTDJXakVVSUJTMU1hcGlKTkJjeXlJaEJGdldQdXhkc0NvMjlBOFIyOHRFRDRQdHYwYjlWY0c1RU4tdnpiX2RRVGdINThQTWQ2LWRjU2s?oc=5",
-      "published": "2026-12-17T11:56:39+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
       "title": "Tony Stark returns as a variant in Avengers: Doomsday's shocking finale - Gulf News",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaEdXVFJMdEhVMlJrQ042Wnp3dm9VNXp1WHkwSzNIZFZuV1V4S2NBOXpjVXRlWE53akppTzlPaHVwd09mOUlxMzNtcWktNjNacVBtU0FVbE5oRXJoR2pOY0lLSnktR1BINUlEY3EzcmtnT0hjRnh3bldlc2djTkIzMml6d3ZWNy1jWE9EQkE0dE9ObEJMNVVERVV5TGVraEh6bFI2QlBWNE13ck01ZnlHN3NXYWJYZFHSAccBQVVfeXFMT25HMGJldnE5Ni1TblZnNjdONFY2elVwbDMwZE5qVGNEdEJQaHNOOExyeVR4R19JN1lnVE80eEVMQUdSX3g2bzlCOWpvcHJ6NVRCelRKN0FjVXpHVmYxWEoyeTVFc3dJMnNtNExYMTdCcnJZQ00zdlpKdnFsTkdGXzNBWGtUNU9GMVZzOU5QdXRZYThraWZVUHNrVFJyY1RGSDV0alFCNm9WSmkwTzFPYlJpS04yQlRwMjd0R0l0LWlqNjdXT0toYw?oc=5",
       "published": "2026-12-17T05:43:22+00:00"
@@ -102,6 +81,13 @@
     {
       "cat": "uae",
       "source": "Gulf News",
+      "title": "Iraq moves to rein in powerful pro-Iran armed groups - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOVBUZ2c4QlpoanU4OEFUeXJTN2ZNdGFPQnk4V2ZYa0JLM2VHaUkzY3Q2RE83d2w5YXQtSE1FNDY4MmpHQTFtQm9UbXhtSXJSTmYtRmcwTjEwVXBTY1pjcUpKTEQxY1ZPdzlQVS0xTktQQVREY3h2RnJyZmllX2tnQmMwaTJEWHFUN2ZZSENFZE16YlJCTXZma0pzUlrSAa8BQVVfeXFMT2xCZ1VJaW1QbDNLRGVQaHZWM2Q2TWhkZlNGLWg4UDN4aDV4UXZlaGp2eWh1WGkxMHA2X3JqeFN6RFVUNTRTa05Eemt5TnhKQTZOSnQ0clUyNmt6aXZ1b1ZwVS1mSEIzQXFLTTF6SHlqMFQ1aGM3YjBvMzBxcUR3SkVfM2NoYlNub1BMcGVfaXhNRTBDYVE5LVhDRkVKVFlLalRsNTFjb2RQSjVubDcyUQ?oc=5",
+      "published": "2026-12-18T17:13:22+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Gulf News",
       "title": "Iran's Khatami faces calls for prosecution over 'attempted coup', 'conspiracy' - Gulf News",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSUNTLUExdGxsb2JNVThrV3Bwd2lUbFloX0JyY0Y3S25iMGFhVks1Z1B6aXk1WkF0bENFUmxkd3lCV2J4eDlUT01rXzhvOXAwMTRYQ0MtZzRzMmhpOUpBUGxIeVcycUZhdEpBOENwNzgycV9zX3RGS3dBbDFyOC04Zy1VVEgyREp1bWxTU3FXZTVfSnlackFLblVzX1hGckR1TWRLcEJrT3nSAbsBQVVfeXFMUE5ETHVkQXZGSWVWQ2JFSUh6ck5uSXpMcDE5LVpKdU5FMkYybFExUzhFU05sa2p5alpTZURuM1JlSEVUQURnMkp1SWhzbUplVXFDb3dQRW1kQk9nbE5rWHNLSkxQNHZnSGoyNnl6NzBrVHhEOHFPanNpRXN2bjZhY1VEYm81ZjVtaW1FME1qX2ZNTkNfU3ZkckRoUGlveVkzMmJKR1FDdnRFY2RpNVROYVM3ZUJWN2xURlU5dw?oc=5",
       "published": "2026-12-18T00:59:48+00:00"
@@ -109,9 +95,23 @@
     {
       "cat": "uae",
       "source": "Gulf News",
-      "title": "Pezeshkian: Tehran 'open' to dialogue with Washington, but would not submit to US - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWHZkdnVmRFp2cE1sRHJsM0FMWDVoc1l0SlNWWWg2YVhiRENsZ0lOOERocDBEY2MtOHlPVVRKa1VVOEp5SjM2dUJhUkx4YmtHU0Z1Z3R3bXdLdko3S0o1bnRVVFVvUmJCTUdpTmo1aW1ZVFVRNFJDNjE0emxEQldSeTFQNEx6Smk0UVRtVzJMOV93NG5tMThHdnUtMWpkQlpsM1dkMGxJeFNoRGZsTFpBbVFwcm5Cekg2cEhTcklR0gHQAUFVX3lxTE41Q1lGUS11RmlZc04tV2dLb0JBaWdPdDNXM2xtVHZBS3dUenQ5MVMwM0RNNFlHTFAyd283bXloX0NIYnExZGZxUFFDTF93akdSQUhiX2F2cXNmN0FaV0JQQWpOUU1zdEl2akRtYkhYVEwwc1RqSlZYYmxjdE9FUzc3SjJZNzBtNW51UGNsWlNXWTVqLVBtT1k4RVBCUURLdHd6TElVZTBZUnRfaFF3bnBDNkdsd052ZmlxRm5QR2E5bFlWMmFOSWVkVFpxYllHVVE?oc=5",
-      "published": "2026-12-17T00:38:32+00:00"
+      "title": "Epstein files: Trump dealt major blow as Congress overrides veto - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRFlOV2JLUkFjZlRFLUxSZml6M0NGMjNQZGJibXp5Ym80Nm8yNmpDVGtpaU54VDVWTkdfWmJoN1JTOXlFNVJrSVpzejhwbzUxUWI0Q3R4NkdPQUFmTnQ3eThCcm5USTdEcXZ4ZHRrWkZqMW0yVktVOHJYU3haZF93SjcwRTF3SG9Wczg3cUpGS3JvTVo1ZWZTSW8xYzlnaFNaaHhyTWNyX0JSWjNuN1MzR9IBwwFBVV95cUxNcVgzSlNXbnpINnlfa01MSnllcGdiSmlTa2tpMXVpeTZDRk5HaWNiblBhVlEtSXg0Q24yWnphTkd0S0J0R3hlYXBINloxeDhIakp5cG1QU3N1MTN0d3BqTGdpdU1HZHdKdnVNend1dFh4WHlUQWNPeGpaeGlCb3FuQWNiS2M2VkhsM2tmZ2MyR0w3SUU2YW5HamlMdTdvUmYxLVhEQmowZEFEaFdSVXVfY0ZFTFJmOW1iNW1vODE1d0NJeDA?oc=5",
+      "published": "2026-12-18T03:33:16+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Khaleej Times",
+      "title": "New Year 2027 in UAE: Your guide to best spots for fireworks, drones, desert countdowns - Khaleej Times",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcEVkM3gzYkUwZDJUNWZXbV9UNjhtWGJrNHRKR0dtTHAtV1p2a3NiLTlQdi1TQTFLUFExLWc1VFZyTWs2Y2FEVjZHTzhsYTViSXoxQTRzR09aV1JEY05weG11R0RxQnZDYTZHbVAyUWgzanc0Mmc3ZVd2MjlPaktwMDBqdUhMWld0REJuaE12Y1Q1Mjdjd2ZYU3F2QngyZE4tMzJGcNIBrAFBVV95cUxQb3RKVVJJazJ1a095OHgwMjh3T045UXU3MDgtWE8xeXJyYnVuQndBSzFtTUxQT2Z4TDBlSU84eVV5Z3BRSVhYS3NYUXhkWnBYLXpaejU3Q0p3cEFqeXV3R25FZEFXaWJGUDZIN09IWXd6dTBnQjAxLVVfUER4ZXVSQy14dndveEROMjNkTm5xaDBSOG04aTExekZsTmFVZUZ1N2JaYnB2eVp2SXg1?oc=5",
+      "published": "2026-12-18T05:31:00+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Khaleej Times",
+      "title": "Dubai property discounts settle at 4.5-9 per cent as buyers return - Khaleej Times",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbi1wUkNKX2Q0Z0ZYV3Bnbjhybnh1c1BEaEZGLUNwTk9DcUF3VHdSQllqUmYtaS1Xd1htWlNEbFkwdENJOVVhLS02YXQ0eGpzLTFRdmVRejUwS0hqMkpyZmtRa29GRFRxcnA2QTVhcmRTWU9MQ1pLNWVGWWJ6ajVJMGVQWmp3SjktNWZvOGhMX0RCdXp2TU11T1VMSkJYM2hrc0djRmdB0gGuAUFVX3lxTFBEM2RIRmw4THM2QTRiQVVkRmdUUTdPWjB5SG96UEdoRGlYOVMyVDhGU09WSmlvWHBkbXVKU2taZE1GSUFmeTFpd0FQOGpsVHRnNzhfUUoyWENFemJFeFJTYVZvSU0wcExVZE05NXB2VUhzRFVwdHY5aTlMWnc2RVQwODhyWDVTRnhQeFdzenltWmJzTlB6YU1GZ01tamNyN0Z3RElJYWtQQWNSQTgwQQ?oc=5",
+      "published": "2026-12-17T06:21:23+00:00"
     },
     {
       "cat": "adx",
@@ -150,10 +150,17 @@
     },
     {
       "cat": "adx",
+      "source": "Data Portuaria",
+      "title": "AD Ports Group to delist from ADX after L'IMAD full acquisition - Data Portuaria",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNckhyLXRSMUtPejhZbklrZ2NPNGVDQXRZdnFTejVTdDRMRjBLNklxa0hWUUoxUHVhUi0yRFZGMTNMcE4xMXZDOGhpTWZhWWNRM2NkSTFiNzNuaEJDRmdtWUxQbmxZcUpMSU1iMjBiTjBLNXFjUTNRa21oMGVwbGlUaHNlcFBCV0l3QVJweXJOeTdoc0pwZ0p0Q29oajFqUGVncnNaRUhUQy1lMXVuVXlNcDJIbG14WGU5NVJn?oc=5",
+      "published": "2026-12-15T18:12:17+00:00"
+    },
+    {
+      "cat": "adx",
       "source": "Biz Today",
       "title": "AD Ports Group to Delist from the Abu Dhabi Securities Exchange Following Full Acquisition by L’IMAD - Biz Today",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTGNhMHdZcUxyMEM3eEV2bHpUMW1waVZ1TzdNQm10QUJLQkxsakdWeXR0Zl81dTdidTF3dzhTdTBRa3o3U0pZT256TVY1Qk9idHJLMmVma21NUHl1bGllT3hwT0o5SFlmencwTjhOSUJPQW9uWnpCY1NWMmJPVGZkY29MRkRfdXJFTUdNN2kzU2FqZTl6dDZXRGo3ekdoUjZxWFFBUVhCSFJzZXo5V2x1VW1xWW1XYUE2cUZDckExMXE5a21YNktrWTVpOGJCdVRseWJv?oc=5",
-      "published": "2026-12-16T11:08:27+00:00"
+      "published": "2026-12-16T02:09:56+00:00"
     },
     {
       "cat": "adx",
@@ -161,13 +168,6 @@
       "title": "AD Ports to delist from Abu Dhabi Securities Exchange on December 16 - Khaleej Times",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWkRZOXVWdjZhTlhES3FaT0JMekxZU1RINlEwM0pQcUhIVVRZbGRMb2ZKOThxUWFYZnpkUldpVzlYOVR1ZlVpWXhOdzRYSzNTOUxVdG1rNjFXTEg5ZWl4ektTODRGRUZCeWltTGpiMFFrV0d0Qk5ZQnUzMi0wVl9pSWY5S3F1WTItRWszWDlaWDVIVGFxWl8tanBaejlRZ2k0QVlIQldZbExaUdIBsgFBVV95cUxNMXJUY0M1eC1aa3czd3NaQURJZ3YxSDNPQXBWSmtvbmdVZVU3OXZBVVhmYWhaa29XVkRDZUh3U2NYRWw5TWhMUmlvLVF0NkpXLVRFUndiY2R1TEtvVlpmV0xHTEJBTXBGMUh3YV9fYWxka25yMHo3RUVlWkVvTWl5T0RISEtiWXBnbVJNdWN1ZnVCUlhjeG9SOVgtVmtraVN2VV9ucWhWaHpDaml1aU1QNmpB?oc=5",
       "published": "2026-12-15T08:20:13+00:00"
-    },
-    {
-      "cat": "adx",
-      "source": "Big News Network.com",
-      "title": "ADIB's new shares to begin trading on ADX on 18th December - Big News Network.com",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNXd5T3JPamtvbzk1Y3ZpS1JNZW00QTk0R1FrM0VhcUVWQ2hIcHBvNC15elJnWTZ0NklwT2dnZnhiN1NsOEJENTNuS184UWJ6LUVxeFlXbjd0cktEWmNRUi16OXA1ZENQZVltYnVockFPZGk2RHBZOGVGYmhDUi1uN3lPcHZjQkUwZ3MzUUk2ZjFOYk41U2h0NHhHeWNOM2lkSEY0Sw?oc=5",
-      "published": "2026-12-17T14:15:00+00:00"
     },
     {
       "cat": "adx",
@@ -195,14 +195,21 @@
       "source": "BBC News",
       "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
       "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T23:17:49+00:00"
+      "published": "2026-12-19T00:12:39+00:00"
     },
     {
       "cat": "world",
       "source": "BBC News",
       "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
       "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T21:45:15+00:00"
+      "published": "2026-12-19T05:13:33+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+      "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T03:33:24+00:00"
     },
     {
       "cat": "world",
@@ -216,7 +223,7 @@
       "source": "BBC News",
       "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
       "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T23:55:21+00:00"
+      "published": "2026-12-19T00:33:50+00:00"
     },
     {
       "cat": "world",
@@ -224,6 +231,20 @@
       "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
       "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-18T21:18:24+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+      "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T03:10:23+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+      "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T04:47:47+00:00"
     },
     {
       "cat": "world",
@@ -249,23 +270,9 @@
     {
       "cat": "world",
       "source": "BBC News",
-      "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
-      "url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T19:09:26+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
-      "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T16:24:32+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "US man who faced nine execution dates told by judge he can walk free from court",
-      "url": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T14:43:54+00:00"
+      "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+      "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T00:16:22+00:00"
     },
     {
       "cat": "world",
@@ -287,13 +294,6 @@
       "title": "Watch: Why is the US population growing at its lowest rate in history?",
       "url": "https://www.bbc.co.uk/news/videos/c6zxvv75501po?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-17T22:41:04+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Two catchy songs, one familiar tune and a $10m dispute",
-      "url": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T01:51:07+00:00"
     },
     {
       "cat": "business",
