@@ -1,6 +1,27 @@
 {
-  "updated_at": "2026-12-21T09:10:39.646305+00:00",
+  "updated_at": "2026-12-21T19:07:11.661329+00:00",
   "stories": [
+    {
+      "cat": "uae",
+      "source": "Khaleej Times",
+      "title": "12 dead, 31 injured in Sharjah truck-bus collision on Emirates Road - Khaleej Times",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcGltV21uNUV3V1lSRnlscHZvU3Y2bXpZenhKd05XYW5xS213X2pBVmxlRFZNcEwxdllKRFUxZ1pCNlRTbG1FRlJxT1F3RTQtb0phWjY3S0o2MWM3b3M4U3dEUzEwczMtTHBlOTh4X21sc05XUmxzUm0xaC15THltWlVURk5tQ21OLWxTY0pwSXhRenhsWWxDQllwX0lYUUY20gGoAUFVX3lxTE5GdS0wM1J1OV9kUk9qTFAyNmpncmNSWWV4TkdiNVF1Z2N5SHQzWmE4eDlraXJ0YWc4ZmZDWW1ScmJJdEFjSGV0ZkxiX0ladlR1Q0xSUXBOOXNjUk5sWFU2aW1SbXFKamc2VmZrYzhVT2hXSFh2cWl6bUpkVExaSVZRcWpDRE93U2dGRlRhWVN0aFNfUDBRdDA3WDVXNUtqcUNTRWhZWmJVOA?oc=5",
+      "published": "2026-12-21T07:25:04+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Khaleej Times",
+      "title": "Inside Dubai's first air taxi vertiport: 'Mini airport' with lounge, cafe, rooftop pads - Khaleej Times",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSUNLdlhWeVZWSktpOGZsTmsyMWc2ZHFIRFp0RzBWcEw5M1dVZWRtaHFnVWdNUEtRQ3FZWWRWV2pyeXgzcDdRRFpRRDE1VUFjOFZUZnZ2X1hHQXQwQkxnZ0NEU1ZzcVdwdXNnVGFWU0hZeHhIWW5tVjRWYU90RGx6TWZwTlY0RlB1ZkhtR0NiYTJCejdTNGJrX19rTEVxSm_SAacBQVVfeXFMUDZlNG85SWdkRXo4ay1SV29IN1pmN1RNbzRRN1pHREdNRkt3ZThNcG9ibDE3MTJUNC01dWJXU2ZuTWZTSjVZWENQQU03WVExRlNGbnBIZHM0U1lKMWlFd0ZVYktBNUxMRkY4ZllvNnN4dmZ0bGhOQzJ5Q0c5Vi1fdjFvTGlSQm1pYUtkRXE3SUU5TVNqRU52QmswVkFtUVdFVHFfLVJ3YXc?oc=5",
+      "published": "2026-12-21T02:00:00+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Khaleej Times",
+      "title": "Sharjah Police warns motorists of accident on Emirates Road - Khaleej Times",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWGRkdDBmay1ORHlFdmd4cWtsVUJnY1U3ZVVndnVHNTZRakJuNE9nbWtVNXZUR0l4OWx4Mkh1VTJhS3pmNDlKYTh0R0RoTkZOcDZuOXhMTG5VSDd2MThROER2RHhKVldrMHM1NV8zTDliaWFnc3FReGNlS1hlWDVJZFMtTWd3SThkSURudmNR0gGWAUFVX3lxTE9tZjR6UHFSaVlvREd4R005UTNTdDZMblBJYmt1NDlhM1ZZdE1XZV8tZUQwbUdnWGF3NUlGMjhDLXc2VGNTZEJ1V3NOM2lqeE1BQkZTTW5kOVl2bDJ4WTB5d2lkMHRJRnZ6R1dYMWVPX2FhZy1LQlZaTkhEUmk4T0xWQnkzNmpWRVI4bXdyY0poOWJRVmxDZw?oc=5",
+      "published": "2026-12-21T03:57:23+00:00"
+    },
     {
       "cat": "uae",
       "source": "Khaleej Times",
@@ -25,9 +46,9 @@
     {
       "cat": "uae",
       "source": "Khaleej Times",
-      "title": "UAE flight updates: Which airlines and routes are affected by delays, cancellations? - Khaleej Times",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQkkxWGFrNG5HcFVCOFg0LWY3MmduSWlKZUprdnBabnZKQWhIN3ZVdk4wVjVielRzTDJLNnVrcklkS2ktMlMybUswWml2Q045NWpzVDhxcjhfc0xuWWVGUzMyZjZKT1YwZEs2S1ZjNUQ3czNybUVERjBtSjRRaGI2S1lEWnpKZXpuM1pORlIwbkFKRTl0ZldXOGx3TmI2cDBOSEF4SVNkazdvdk9DM1A4VVlnZTZWSlBMVlJRVdIBxAFBVV95cUxPMy1QVUxFOHN6RzBXYlRCVjhJd3E4dnR4M1g5WWR5MUtQQ1RLYmd6ak55UDJWcVdWT281dTVQdXlqaVFuUlhiNlktMXhIemNHLXZ2d3k0bUJ1ZGFtQ2lwNDA1OS1EdEc4azhISWhyYUptNmlmaDhaYVR4YXl3eDRaVDV5bnRJdF9jcUVyb1RYcHpnM3FidFYtempMXy05ZmVTbF8tQUJLSzhram4zU1dfb0gwQlBiS1RUNU5NSDFtc3BTVFRY?oc=5",
-      "published": "2026-12-20T07:46:59+00:00"
+      "title": "Dubai Customs returns over 200,000 riyals left behind at airport in less than 5 hours - Khaleej Times",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOWxNY1QwVnNFRjlhOUV4eXdtYUxiaWhLQ0xMUVpiTWtYck82bDNkdVV4ckxfRnNveXVFQy1IVTVqdkZaQS1yU25tUF9OMG92dVNrN0VDTS1MOFlGTldNMmZ5M2hLS29pekdVb2dUWWFkdVVkYnJFNVpyYTlHb2VFR2NSaEJiYTdQZHfSAZIBQVVfeXFMTThtZVBTSHpMMGpySTItM3Z3alJpajR4bXpZX3VsRzZlZzQ5RFVpcjhmcmp5Q0tQWEFBcWtGN2h0S1dvd3NTRjdoN1BEaGo1OS1OcGhqODZZTWZrdGdoelZ1bUUzcUpKNXlmaFNQeVZkcms0MEx2ZGJGaW5fWEllUUJYYTQ3T0RndE04R3hNQkVMU3c?oc=5",
+      "published": "2026-12-20T16:05:53+00:00"
     },
     {
       "cat": "uae",
@@ -39,16 +60,9 @@
     {
       "cat": "uae",
       "source": "Khaleej Times",
-      "title": "Khaleej Times - Dubai News, UAE News, Gulf, News, Latest news, Arab news, Gulf News, Dubai Labour News - Khaleej Times",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5fYk8tWjBWRG9iZzVYQWtsRTQxaXpwVDY4OHVmV3ZDd055V2ptWVQzcURXVlN0WGFyUE4xdlFBYWxBcTQ?oc=5",
-      "published": "2026-12-21T02:56:36+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "How much damage can hackers do with your passport? UAE experts explain the risks - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSkYxSTNFWmx5dlpnRFpUQ2JhOWgtZ2F6T1Bha1NTTlhldW42NWxGSEVFZnN6ajF1QWhvdS1keC01Y19ZbXdWeFUyR2VHNjczLWFJQ2J5cjVDOHRTcE1rbkhaaDB5ZklQclFMMGM1U3N1OEx4emJycmxvYVJfLWhiQUhFUzBBTnY2YUxVRUszMW5oUUpkX1JtNWUyTE1zMUNUTE44ME5hRzExNHhFMWc3VWVnSkdzbDlqa05Jbnl2dGszTHN3VmIwWFo5TFk2Z9IB4AFBVV95cUxQSk5oRmNfM2hoZWRiRTgtZDY2amhFMWtGUGZmWlZsRmd5N2FDWmw0OHZSXzJGWGgzcmVXWlpST1Y1NGdDZmdRLWtPd0xEeUpyNGx6ZmJUUG9tV3Q4LUR0WWNSVE1ZUUcwTkYwbFU1bTJOSXI3N19kZExQR3gtZVhpQmlLSS1wVUFxeUhlS0JGVFEtUUJzalVzOWN4MTlLUHEyNHVzNFdYcVotWnA2MkJwMlp2VkFSbmk1QUZadDI1MHgtTGw2VTd6ZUF6OXdieVdCNEdhYXRBX1FTUWpqZlRkMA?oc=5",
-      "published": "2026-12-20T12:13:06+00:00"
+      "title": "UAE flight updates: Which airlines and routes are affected by delays, cancellations? - Khaleej Times",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQkkxWGFrNG5HcFVCOFg0LWY3MmduSWlKZUprdnBabnZKQWhIN3ZVdk4wVjVielRzTDJLNnVrcklkS2ktMlMybUswWml2Q045NWpzVDhxcjhfc0xuWWVGUzMyZjZKT1YwZEs2S1ZjNUQ3czNybUVERjBtSjRRaGI2S1lEWnpKZXpuM1pORlIwbkFKRTl0ZldXOGx3TmI2cDBOSEF4SVNkazdvdk9DM1A4VVlnZTZWSlBMVlJRVdIBxAFBVV95cUxPMy1QVUxFOHN6RzBXYlRCVjhJd3E4dnR4M1g5WWR5MUtQQ1RLYmd6ak55UDJWcVdWT281dTVQdXlqaVFuUlhiNlktMXhIemNHLXZ2d3k0bUJ1ZGFtQ2lwNDA1OS1EdEc4azhISWhyYUptNmlmaDhaYVR4YXl3eDRaVDV5bnRJdF9jcUVyb1RYcHpnM3FidFYtempMXy05ZmVTbF8tQUJLSzhram4zU1dfb0gwQlBiS1RUNU5NSDFtc3BTVFRY?oc=5",
+      "published": "2026-12-20T07:46:59+00:00"
     },
     {
       "cat": "uae",
@@ -67,9 +81,23 @@
     {
       "cat": "uae",
       "source": "Gulf News",
-      "title": "29-year old Dubai-based flight attendant reportedly dies after flying unwell - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUmVsdXBDakI5RFJ3NHQ2WkZMaVEwaDlmc1VnWGVkUHM0MXJwVFN6UjJWckREcWZkQmI5RkNIeWRqTGU5Z2kxdmI2RFNOcEU2RUpCVFlzVTRqOExGcHRwRmRJTVJXTHdWZWV6ck11cmpUTzVuNURVLWZmQVgxM096ZERPSTk5aDdpVmlaaXQtUngtWGFiYzNwMklxLVdyXzRoQjJPRHYzSXdROE5mUGc2U0VOZUNaRFNQYzJMY1EzZjNOaW5XWnfSAdgBQVVfeXFMTnhLT1BDYUUyZHRKMEdZTTcyNWtLYjE2THBNQkI0bG9IQjZVeWh6SU9NUmRBQTV5eUhxUFl4NGZaMHRqbFZHMFRSUEFPQjQ5cnllaXRjbnNSX0RKWE5ZV2VxcEFkQTN4aUItVzRGaVpVa1R5dTFjMDFMQjhXbm1nTHZRMjR1Rk5XY1ZGX1ZMYWQ0TU1DZEtHeS1La1Z1NTN3RkxqUkNsSFk3Tm94ekJSaGJKTm9KZWpLZVJrc01CY1FTSFktTHpQcTV5WWpwcjJFSENnamRpcEZM?oc=5",
-      "published": "2026-12-19T11:40:05+00:00"
+      "title": "How much damage can hackers do with your passport? UAE experts explain the risks - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSkYxSTNFWmx5dlpnRFpUQ2JhOWgtZ2F6T1Bha1NTTlhldW42NWxGSEVFZnN6ajF1QWhvdS1keC01Y19ZbXdWeFUyR2VHNjczLWFJQ2J5cjVDOHRTcE1rbkhaaDB5ZklQclFMMGM1U3N1OEx4emJycmxvYVJfLWhiQUhFUzBBTnY2YUxVRUszMW5oUUpkX1JtNWUyTE1zMUNUTE44ME5hRzExNHhFMWc3VWVnSkdzbDlqa05Jbnl2dGszTHN3VmIwWFo5TFk2Z9IB4AFBVV95cUxQSk5oRmNfM2hoZWRiRTgtZDY2amhFMWtGUGZmWlZsRmd5N2FDWmw0OHZSXzJGWGgzcmVXWlpST1Y1NGdDZmdRLWtPd0xEeUpyNGx6ZmJUUG9tV3Q4LUR0WWNSVE1ZUUcwTkYwbFU1bTJOSXI3N19kZExQR3gtZVhpQmlLSS1wVUFxeUhlS0JGVFEtUUJzalVzOWN4MTlLUHEyNHVzNFdYcVotWnA2MkJwMlp2VkFSbmk1QUZadDI1MHgtTGw2VTd6ZUF6OXdieVdCNEdhYXRBX1FTUWpqZlRkMA?oc=5",
+      "published": "2026-12-20T12:13:06+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "Shah Rukh Khan brings his charm to Dubai Hills Mall as 'King' fever takes over - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNazF3Y3FzSWxaQmFsMVExTjlBc0NvZkFzVkZuUTJqMGJTVHFFVU9hNmVSbjkyTGRtRGVialR2eTFHUzJXY1pXWEN2RFU3Rmk5TUdpOGtwWFhoS1lGbXBVS0c2RlFpZGt6dXdKYjNmZVRMVDZtdDY5eHB4aGlRUFNwRUhkTlNaUGtZR0ZTd3RwcXhJdXRLcDJRSG1QLWpaRTdJd01NbUZSZFN5cDRjRHdCTGNzOUs4YnpLRFVJT0drUEVtNEpQRTZCbGxYdjlsQdIB4AFBVV95cUxPclNPM2RTQWdtRGlTak9nM3VhRTluM0xZUzVabGdVWE45YVM4b25HS2paWC1PMUNvLXlxSmtVTWlVZkpaV2hmTU9RMGs1SlF3Q1RldS0wazVkMXprQWRRTkFKS0RxUDgtQXFURWRUamdocjh2TkVIR2VLMHpRSnJLNTE2VHRsVmt5NjNvblhHYk5iUVl6dEh5dUZMOGVVTlRJVnUtWVhjWDdveGh4d0ZzcU8wR2NGbTc0QUlwOVJQc3JKUWl6ZVJvTEUtNFEwdmZhTXJyS1hiZEZkcFN3b2g4bw?oc=5",
+      "published": "2026-12-20T16:58:09+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "12 dead, 31 injured in Sharjah bus-truck collision on Emirates Road - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOY1Y4Z3BSUWlqS2M4Q2t5WlYzSFJYa1dmejhGYmJkM0YtcGFmTXptNFlXdXpzUm5fTnhNYm00Yk11VTdZYXRkZDI2NzdJSjhNTkhwZEZGVnBXd0hHakFWSGsxdzEzMUFiNVpudDE4dmhqejNkQjU1Vk1NUUxZdEEzQkhGTF9rcWhXMjBsMzdSemJmZG1uYW1lY0FB0gGsAUFVX3lxTE5XM2M2dGpWNTdrcmhUUk91UURXdS1uS0VFWmZ3cG1wN2J4SExtX0YwMG9qYTdGZ1FNb1UtMHlydmV6cFpkSnA2TlZYaGdRYWlPQjdhdVVDZV91MzkwQ0NCSnhBc1ZlTnN4ZTNtdTVldEZXT2t5U2ZNc0l0bmxUZTlEWjktRlJ4aVh5Q3luRzNsRGF3TjlIRmVaXzJrOWx4Z2ViNzBiaGZ1dGZLaV8?oc=5",
+      "published": "2026-12-21T07:28:45+00:00"
     },
     {
       "cat": "uae",
@@ -84,34 +112,6 @@
       "title": "174 ships turned back: US tightens naval blockade on Iran as USS Levin patrols Arabian Sea - Gulf News",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQmVDbHFpVE11V1V1bG9BS0hLOEJRMzYzdTVvUTY4eDRtS09NZVpOSjk0RU9vZDAyeTlvYTVTNGpwcVgxMlVXNjBWZE5mbnZmcGdQVzJzYmdwS2dpaGdIaVNEcGJOMGo0UnF5YlpTTHZ4Z3Nyc3U0cDlMVzVFVGE5TzFMellhLXhVMHZ1UXc0UVVoZjRuZ3ZsYWhiVVlfQnhBQmpvZDA5ZXhSUExtYlpOVF9QUzkxby0tRkdfYXkycTd5X0dPX0Uwa0RWQ1A4d9IB4AFBVV95cUxPQTdPSFNjRlBkYXZoTi1rN21PeGczWVJDaHJCTk4ybERpMEhWRGNGZ3BUWF84Z0JLdERGMjVoOVB5WFYtTFJCS1JiSW95MFhJczN5MDJCYk03anN5VzRJUzNXNnZfRFoxc0MzZkxXM1UybjBXemZLWmd2am9HLWVLS1ZLTGQ5S1BfVlZrelRfbDROUXFDSG5wVVJDZ1RZWGhjQklPOGVzREt2OUZPaEZ1NXh6WWY2bHg5ck9TVDFhS3JUTXpvOVAyVDByTFhGY1hMdzJjWkt6RzEzd3pCMmZqeg?oc=5",
       "published": "2026-12-21T03:05:29+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "Iranian lawmakers approve new oil minister - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaENDN2hpT1FXZExvWEh1T19iZTZTNFl5UTNLWEpRMmRvMTZkS21jMHlGMkZuaVp5c3gyVzY0c21tdmV2SzJGTkc3WUdWcFc4czdWcE9PbnM5VEkyZ3lMM09GMTZadEpROWpwdG90c2tDai1QTEhuaW54cVQtVzVodFoxN3IybHczQXFlQi1Ud9IBogFBVV95cUxOR2NIaUphYTNuOUx3NGo1Z1NNUFFJRWdTX1pSV3ZQUXRkUURCemJHSFotTWgwdHpoX3o0Z1BQUTNhWENpMjA4TGQyS09Jazd6blN4VnY0d3RBdXBrMmtSVERVVV9xem16TXlKYXJsUGlRdkwtN2d1azltWlVHWXVvclNDMDVyM0diOXZEaUZyUzFEeVpjV25URlk3aXNLRll6c0E?oc=5",
-      "published": "2026-12-20T08:18:05+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "Canadian father charged with teenage son's murder - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRWNEbUJoa0NlNFZaeVp4T1lnY1dWSlpETW53Q0NwVmVKSXhSTE1fbjlvd3lycGdQRU5yN1NIT0NmMnNMUVdOMTNhYUo1Ym04T0tsazVicmZWWkRJMTJlV1ZYYm5yQms0WExTbVpWbXNEYmpQS25rVVNPOVptVVIxOGJpWlQ3VDZNbFVGLW5GbmE0V3JkbExEaTU3bWvSAa8BQVVfeXFMT0ZmQUJiSE95Z0xmRkV0bXlRMm9PZFl1LXRocG5PSzhTaHJ1QmhxTHRJMXdLa0dMUkR2aGN4SHI4NWlsXzJwa01HR1FQVmRONHpocEF2ZGF6YjhSVWM1X09pM3VqcFpNYlg1bGF3TUctdzcxcXozZml1aXF4YWZlbURwdldWZDRRQ3h2dXlmVXRBYzVBaXVpTnRHdFF6UGlGMFQ3Ql9oMTl6ZUpUT0FDRQ?oc=5",
-      "published": "2026-12-20T04:18:34+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "Why heart attack risks rise during the holiday season and how to stay safe - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYzdTaDhoWWpJczB6S0dqeTlHbXNyRno5REt5RDFxQjItU0hYOG1sMlMta1Z0VTlSUGlYN1BhQWlicFVuRExrVHRRMzdDRGF5S2tYSTdPajN6bGRBTWFld1RJRFcza1FJN254MXM0YThOX3lORjQ4cUJwX3lSM0Q3bURYemVqSUxUMk1halRIZW1mQ0FOLWJ3TVFKY2xjdkt6ZVpVNmx3dDZIUGEyME5JT2dLLVdIM21tWnBTRGFONVcway1CN0RPd01TMUrSAd8BQVVfeXFMTjMzUzE0eVd5c2xEeWMxQkFZWlJIRm4zM0JTQmJJTkxkYms5QTNDVWNiRVpqdnZXWDYyLWtqSmRQVWtYbFEzU1E4ZVJXcEdoamFJbGNPXzh2aXlHQjhTRDFzR0lWUlVUaDVtNEdIWTFFREFhUVpteFhHZXF2RXE4TUh4NUZ3ajV0TXY5ZlZnNm8zNkNtTzBzMUdKUGRYT0hSOThsOXJNemdvdHA4X0ZqeXp5MFloY1FTSzFlV2FLaFJDeWxfTXRHNWlDQWw2MXdKVGYtb2dXbmhVNk9mQWtnYw?oc=5",
-      "published": "2026-12-19T13:50:37+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "US braces for Christmas travel chaos as major storm looms - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOV2puZEkzb2dRVDJrWGkta3UzeUZCSDNpaEVha19FSEJ2QnpRYVNsbGVsRWs2aGVkZDBCSmFJc3FBSDUwUjRBclB3UVVXMGh4SG1ZTEJoUUxnRFJoWUwyOTV6VDQ5UThyVzNEbjdNWlM5dnNsMGZXUHpjRXBpbzhrNkpqSTZ0QjNxaVBrM29oNU93c0EtaUlIYUtWLVJnNm1kbWd5OGQ2ckTSAbsBQVVfeXFMT1ZycDIyRVYwVV9PZy10RjJ2Y3ZLUXVudmpIbnFIblhvTGFGZ3g4S2ZZbXpYdWVMS3FvXzR0RTZkeHNMSHF0TTA1LXMxNmtSblNsSFF1aUFONlZuZmlDRFZ3dk5XaWoxVXU4cGJzWF8yS182c2FYeUZPckp5MnZzeTJESWJXUURjTnY3OVlwdld3dGdza0t6bnlBbXJQMkV6OG1MOFJkWklTblM5Q05GYTBLeXBiRWNQYm05QQ?oc=5",
-      "published": "2026-12-19T19:39:52+00:00"
     },
     {
       "cat": "adx",
@@ -157,13 +157,6 @@
     },
     {
       "cat": "adx",
-      "source": "Biz Today",
-      "title": "AD Ports Group to Delist from the Abu Dhabi Securities Exchange Following Full Acquisition by L’IMAD - Biz Today",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTGNhMHdZcUxyMEM3eEV2bHpUMW1waVZ1TzdNQm10QUJLQkxsakdWeXR0Zl81dTdidTF3dzhTdTBRa3o3U0pZT256TVY1Qk9idHJLMmVma21NUHl1bGllT3hwT0o5SFlmencwTjhOSUJPQW9uWnpCY1NWMmJPVGZkY29MRkRfdXJFTUdNN2kzU2FqZTl6dDZXRGo3ekdoUjZxWFFBUVhCSFJzZXo5V2x1VW1xWW1XYUE2cUZDckExMXE5a21YNktrWTVpOGJCdVRseWJv?oc=5",
-      "published": "2026-12-16T02:09:56+00:00"
-    },
-    {
-      "cat": "adx",
       "source": "Khaleej Times",
       "title": "AD Ports to delist from Abu Dhabi Securities Exchange on December 16 - Khaleej Times",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWkRZOXVWdjZhTlhES3FaT0JMekxZU1RINlEwM0pQcUhIVVRZbGRMb2ZKOThxUWFYZnpkUldpVzlYOVR1ZlVpWXhOdzRYSzNTOUxVdG1rNjFXTEg5ZWl4ektTODRGRUZCeWltTGpiMFFrV0d0Qk5ZQnUzMi0wVl9pSWY5S3F1WTItRWszWDlaWDVIVGFxWl8tanBaejlRZ2k0QVlIQldZbExaUdIBsgFBVV95cUxNMXJUY0M1eC1aa3czd3NaQURJZ3YxSDNPQXBWSmtvbmdVZVU3OXZBVVhmYWhaa29XVkRDZUh3U2NYRWw5TWhMUmlvLVF0NkpXLVRFUndiY2R1TEtvVlpmV0xHTEJBTXBGMUh3YV9fYWxka25yMHo3RUVlWkVvTWl5T0RISEtiWXBnbVJNdWN1ZnVCUlhjeG9SOVgtVmtraVN2VV9ucWhWaHpDaml1aU1QNmpB?oc=5",
@@ -186,23 +179,30 @@
     {
       "cat": "world",
       "source": "BBC News",
-      "title": "Four Seasons singer Frankie Valli has died aged 92",
+      "title": "China vows measures against US laws to restrict AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T15:54:41+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Four Seasons singer Frankie Valli dies aged 92",
       "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T05:35:00+00:00"
+      "published": "2026-12-21T13:26:08+00:00"
     },
     {
       "cat": "world",
       "source": "BBC News",
       "title": "European investigators to help Serbia establish cause of deadly explosion",
       "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T05:14:59+00:00"
+      "published": "2026-12-21T13:08:30+00:00"
     },
     {
       "cat": "world",
       "source": "BBC News",
-      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
       "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T06:32:34+00:00"
+      "published": "2026-12-21T09:41:29+00:00"
     },
     {
       "cat": "world",
@@ -214,9 +214,65 @@
     {
       "cat": "world",
       "source": "BBC News",
-      "title": "Stanford student charged with rape is back in class - many on campus want to know why",
+      "title": "Many at Stanford want to know why a student charged with rape returned to class",
       "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-21T02:48:47+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T14:53:39+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Greenland's PM says plan made in case he was seized by US",
+      "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T16:47:35+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Aliens and Terminator actor Lance Henriksen dies at 86",
+      "url": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T13:01:36+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T15:23:05+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
+      "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T12:47:35+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027",
+      "url": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T12:15:31+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Twelve killed after lorry hits bus on highway in UAE's Sharjah",
+      "url": "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T10:43:28+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T17:47:35+00:00"
     },
     {
       "cat": "world",
@@ -228,72 +284,9 @@
     {
       "cat": "world",
       "source": "BBC News",
-      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
-      "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T21:06:14+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "US braces for storm that could bring Christmas travel disruption",
-      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T02:09:25+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
       "title": "Equatorial Guinea president's son freed after repaying money for plane sale",
       "url": "https://www.bbc.co.uk/news/articles/cw800exm3ldzo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-21T06:10:07+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "China detains 60 people in diseased pork scandal",
-      "url": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T05:06:46+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
-      "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T04:56:57+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T05:29:11+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
-      "url": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T07:25:04+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Storm to cause 'problems with Christmas travel' in the US",
-      "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T18:20:30+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "'Dunesday' helps smash US box office record with $465m weekend",
-      "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T20:05:13+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
-      "url": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T06:24:40+00:00"
     },
     {
       "cat": "business",
@@ -305,9 +298,23 @@
     {
       "cat": "business",
       "source": "BBC News",
-      "title": "I asked an AI bot to make my phone calls. Here's what happened",
-      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T00:40:33+00:00"
+      "title": "'Dunesday' helps smash US box office record with $465m weekend",
+      "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T20:05:13+00:00"
+    },
+    {
+      "cat": "business",
+      "source": "BBC News",
+      "title": "South East Water shareholders exploring possible sale",
+      "url": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T10:50:14+00:00"
+    },
+    {
+      "cat": "business",
+      "source": "BBC News",
+      "title": "We're optimistic about the new Spanish government",
+      "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T00:27:51+00:00"
     },
     {
       "cat": "business",
@@ -319,16 +326,16 @@
     {
       "cat": "business",
       "source": "BBC News",
-      "title": "Iran bans sale of GTA 6 over violence and nudity",
-      "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T09:37:08+00:00"
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T00:40:33+00:00"
     },
     {
       "cat": "business",
       "source": "BBC News",
-      "title": "We're optimistic about the new Spanish government",
-      "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T00:27:51+00:00"
+      "title": "Iran bans sale of GTA 6 over violence and nudity",
+      "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T09:37:08+00:00"
     },
     {
       "cat": "business",
@@ -347,6 +354,13 @@
     {
       "cat": "business",
       "source": "BBC News",
+      "title": "Why some cyclists run red lights - and what could stop them",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T00:01:55+00:00"
+    },
+    {
+      "cat": "business",
+      "source": "BBC News",
       "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
       "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-18T10:28:56+00:00"
@@ -361,13 +375,6 @@
     {
       "cat": "business",
       "source": "BBC News",
-      "title": "Why some cyclists run red lights - and what could stop them",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T00:01:55+00:00"
-    },
-    {
-      "cat": "business",
-      "source": "BBC News",
       "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
       "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-18T08:12:12+00:00"
@@ -378,27 +385,6 @@
       "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
       "url": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-18T00:42:47+00:00"
-    },
-    {
-      "cat": "business",
-      "source": "BBC News",
-      "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-      "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T07:48:21+00:00"
-    },
-    {
-      "cat": "business",
-      "source": "BBC News",
-      "title": "Crypto thefts soar past $9bn to new high, researchers say",
-      "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T02:13:28+00:00"
-    },
-    {
-      "cat": "business",
-      "source": "BBC News",
-      "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
-      "url": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T17:26:57+00:00"
     },
     {
       "cat": "tech",
@@ -431,6 +417,13 @@
     {
       "cat": "tech",
       "source": "BBC News",
+      "title": "Crypto thefts soar past $9bn to new high, researchers say",
+      "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T02:13:28+00:00"
+    },
+    {
+      "cat": "tech",
+      "source": "BBC News",
       "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
       "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-17T23:22:33+00:00"
@@ -448,20 +441,6 @@
       "title": "England's esports team crowned champions of Europe",
       "url": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-17T13:05:17+00:00"
-    },
-    {
-      "cat": "tech",
-      "source": "BBC News",
-      "title": "A company has been hacked and my data has been stolen - what should I do?",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T10:07:16+00:00"
-    },
-    {
-      "cat": "tech",
-      "source": "BBC News",
-      "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
-      "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T03:28:01+00:00"
     },
     {
       "cat": "tech",
