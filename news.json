@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T19:07:11.661329+00:00",
+  "updated_at": "2026-12-22T01:31:57.475274+00:00",
   "stories": [
     {
       "cat": "uae",
@@ -136,6 +136,13 @@
     },
     {
       "cat": "adx",
+      "source": "FXStreet",
+      "title": "Overweight and unshakeable: How DFM and ADX proved UAE market resilience in 2026 - FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPN3UwZ2dxOW90X2p5bjExdFBQbTl6aHVYSGZDcW5NS0xBdEs3em5Zb1hzYzRnWjJPQUZKMU55YzcxR241NE1WbmdMRVd4dERWUzRTX29aXzQ3TU40NlhYMVpxSjNqUkxGcHAtRlEzRlp6WmZwbFNSQ09Ueld4c29CSjdWTUVyQUdKOTNyaE5NYjBRQTFrZ3pfUmFTYkRRdVhQRktPZEFUZGs2RVVVX1BlaGZ5Zlpva0hwajBlZTdPa3E3aTRi?oc=5",
+      "published": "2026-12-18T10:31:35+00:00"
+    },
+    {
+      "cat": "adx",
       "source": "Zawya",
       "title": "ADX and Al Ramz Capital announce round 5 winners of Investment and Trading Competition - Zawya",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNUJPZFBuNWpoWFRPWVYzNWE0UFdJNE1SRWJkbTBqYVJVY0lyTVpuY0U1REVTYmk2UGE4Sk9uWHUtUVhoX1pZUlZjWEFpYmtfX01xbXZ3cFFSSUlmT0EtN01saGhOOEpLUE9SNnpRbWVMZWtjdl9oc2txd0RsXzJUeGNqUU5tTnNLQU40d2pPcXFNT2N3LU5abjdkYlcxWmFXMFZ5VEFnMEhiR0hJZnlRTEV4MGFsd3BpaW5tUmQydzBDMk81Y1JEVlNMWG8tVHdobkpYMHFMdlRQSFY5R3JMVndR?oc=5",
@@ -147,13 +154,6 @@
       "title": "AD Ports delists from ADX after L'imad completes buyout - Gulf News",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNG5fNjNpMlE5VHdUZDRCamZOQ1Z0Tkdxdzl0OHZrWEJ1UU52WnF2LTBYVm1NazVBeHAzSkREWFB5US1XUVc4UFU0ZHJJRW9TRVY2eHZVWDZ2OUpzRTJYUjZhVlhhRkpaQWNrZ3lEZjVHY1FxYWpQQ0pQMmlYTUhrOTJ2T1p5X0dKTzNuNlFuRm5GUUpHNTVySHJLX0R0M296QlhLdW93VdIBugFBVV95cUxOdmd3b0IyVFE0a282VDRWLVRDbTdtT19iQTl1UDlET0JkRTVIY3hZTUtkVTB2MlI4NGpGWk41VTJOd0pKYXFEQ1NoODNqRHY4MkpyMEgzeVRCOHVwUXpNMDA5MTcyRGkydXZJS3VsNjVqek55eVdSSXZjRk9wNmRfRWtObjZVTVNuRmFtRTlGWUFxczNFQ2lCX0VMbmdxRkhrMmdBcWtBZ2RYX0FJd2hfakg5QXFxT3FBNkE?oc=5",
       "published": "2026-12-16T04:29:16+00:00"
-    },
-    {
-      "cat": "adx",
-      "source": "Gulf Business",
-      "title": "AD Ports Group delists from Abu Dhabi Securities Exchange following ADQ acquisition - Gulf Business",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdUs2WnNHV1E0bzNJRTMtSy02b2dwZnlEZUNwMmpzY0RTOFJzLVFPSkdEUGpaX3RFQ01oLXJITDdZWk5uZjFZYndoMm11R3FZRG5XOGl6cjgyWkRXekwySFI5bWU2R3FiVl9HSWk4VXkydmRjWkF1UUVwU1F5NjBzdks0b0FNSk5obFJpSk0xUExGcGNuaW9sNUR6TDhnX0ZlcFMwTnRyTUt1MWMwb3dTVThuUnozMnRJMzZ3?oc=5",
-      "published": "2026-12-16T09:28:31+00:00"
     },
     {
       "cat": "adx",
@@ -179,30 +179,37 @@
     {
       "cat": "world",
       "source": "BBC News",
-      "title": "China vows measures against US laws to restrict AI chip exports",
-      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T15:54:41+00:00"
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T22:52:24+00:00"
     },
     {
       "cat": "world",
       "source": "BBC News",
-      "title": "Four Seasons singer Frankie Valli dies aged 92",
-      "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T13:26:08+00:00"
+      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T18:35:49+00:00"
     },
     {
       "cat": "world",
       "source": "BBC News",
-      "title": "European investigators to help Serbia establish cause of deadly explosion",
-      "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T13:08:30+00:00"
+      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+      "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T17:59:27+00:00"
     },
     {
       "cat": "world",
       "source": "BBC News",
-      "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
-      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T09:41:29+00:00"
+      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T22:44:35+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Two polar bears killed in Iceland after rare sighting in country",
+      "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T18:58:37+00:00"
     },
     {
       "cat": "world",
@@ -214,23 +221,44 @@
     {
       "cat": "world",
       "source": "BBC News",
-      "title": "Many at Stanford want to know why a student charged with rape returned to class",
-      "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T02:48:47+00:00"
+      "title": "Greenland's PM says plan made in case he was seized by US",
+      "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T16:47:35+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Why Canada is asking citizens to keep cash on hand",
+      "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T23:02:47+00:00"
     },
     {
       "cat": "world",
       "source": "BBC News",
       "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
       "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T14:53:39+00:00"
+      "published": "2026-12-21T22:46:57+00:00"
     },
     {
       "cat": "world",
       "source": "BBC News",
-      "title": "Greenland's PM says plan made in case he was seized by US",
-      "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T16:47:35+00:00"
+      "title": "European investigators to help Serbia establish cause of deadly explosion",
+      "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T13:08:30+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Four Seasons singer Frankie Valli dies aged 92",
+      "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T13:26:08+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T09:41:29+00:00"
     },
     {
       "cat": "world",
@@ -261,32 +289,18 @@
       "published": "2026-12-21T12:15:31+00:00"
     },
     {
-      "cat": "world",
+      "cat": "business",
       "source": "BBC News",
-      "title": "Twelve killed after lorry hits bus on highway in UAE's Sharjah",
-      "url": "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T10:43:28+00:00"
+      "title": "'They could end up being your boss': The risks and rewards of workplace romances",
+      "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T00:01:13+00:00"
     },
     {
-      "cat": "world",
+      "cat": "business",
       "source": "BBC News",
-      "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
-      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T17:47:35+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T03:20:39+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Equatorial Guinea president's son freed after repaying money for plane sale",
-      "url": "https://www.bbc.co.uk/news/articles/cw800exm3ldzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T06:10:07+00:00"
+      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+      "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T20:46:23+00:00"
     },
     {
       "cat": "business",
@@ -294,6 +308,13 @@
       "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
       "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-21T00:43:14+00:00"
+    },
+    {
+      "cat": "business",
+      "source": "BBC News",
+      "title": "We're optimistic about the new Spanish government",
+      "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T00:27:51+00:00"
     },
     {
       "cat": "business",
@@ -308,13 +329,6 @@
       "title": "South East Water shareholders exploring possible sale",
       "url": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-21T10:50:14+00:00"
-    },
-    {
-      "cat": "business",
-      "source": "BBC News",
-      "title": "We're optimistic about the new Spanish government",
-      "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T00:27:51+00:00"
     },
     {
       "cat": "business",
@@ -373,18 +387,11 @@
       "published": "2026-12-18T00:02:50+00:00"
     },
     {
-      "cat": "business",
+      "cat": "tech",
       "source": "BBC News",
-      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T08:12:12+00:00"
-    },
-    {
-      "cat": "business",
-      "source": "BBC News",
-      "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T00:42:47+00:00"
+      "title": "China vows measures against US laws to restrict AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T15:54:41+00:00"
     },
     {
       "cat": "tech",
@@ -434,13 +441,6 @@
       "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
       "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-17T14:03:48+00:00"
-    },
-    {
-      "cat": "tech",
-      "source": "BBC News",
-      "title": "England's esports team crowned champions of Europe",
-      "url": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T13:05:17+00:00"
     },
     {
       "cat": "tech",
