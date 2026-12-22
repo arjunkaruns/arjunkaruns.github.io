@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T01:31:57.475274+00:00",
+  "updated_at": "2026-12-22T07:59:53.247606+00:00",
   "stories": [
     {
       "cat": "uae",
@@ -129,13 +129,6 @@
     },
     {
       "cat": "adx",
-      "source": "Forbes Middle East",
-      "title": "AD Ports Group To Delist From ADX On December 16 Following ADQ Buyout - Forbes Middle East",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORnRNdVplVE9XdWhuMVBlMmpyeThibzRuVEtQWlUtd3BzZlc1b2Yyb3B5SExoM3dXWmVTamRlMUtNNGxkSmgtVTh6UE51cW5TTTA2S3hOaE8xVEFpZ1pqZ0V3UENDN1VDTzVHZHo5X25jUzJCUWlidUZocjNHdUdnWXhfMVAzZl9vZ2drcGZNNzZVeFhFR1NNNTBRMjhLUnJrSzZzSy1HOTVYdDhNNWhMVXFQTVJHbXJ0?oc=5",
-      "published": "2026-12-15T06:46:08+00:00"
-    },
-    {
-      "cat": "adx",
       "source": "FXStreet",
       "title": "Overweight and unshakeable: How DFM and ADX proved UAE market resilience in 2026 - FXStreet",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPN3UwZ2dxOW90X2p5bjExdFBQbTl6aHVYSGZDcW5NS0xBdEs3em5Zb1hzYzRnWjJPQUZKMU55YzcxR241NE1WbmdMRVd4dERWUzRTX29aXzQ3TU40NlhYMVpxSjNqUkxGcHAtRlEzRlp6WmZwbFNSQ09Ueld4c29CSjdWTUVyQUdKOTNyaE5NYjBRQTFrZ3pfUmFTYkRRdVhQRktPZEFUZGs2RVVVX1BlaGZ5Zlpva0hwajBlZTdPa3E3aTRi?oc=5",
@@ -172,6 +165,13 @@
     {
       "cat": "adx",
       "source": "Big News Network.com",
+      "title": "ADIB's new shares to begin trading on ADX on 18th December - Big News Network.com",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNXd5T3JPamtvbzk1Y3ZpS1JNZW00QTk0R1FrM0VhcUVWQ2hIcHBvNC15elJnWTZ0NklwT2dnZnhiN1NsOEJENTNuS184UWJ6LUVxeFlXbjd0cktEWmNRUi16OXA1ZENQZVltYnVockFPZGk2RHBZOGVGYmhDUi1uN3lPcHZjQkUwZ3MzUUk2ZjFOYk41U2h0NHhHeWNOM2lkSEY0Sw?oc=5",
+      "published": "2026-12-17T14:15:00+00:00"
+    },
+    {
+      "cat": "adx",
+      "source": "Big News Network.com",
       "title": "ADX, Al Ramz Capital announce fifth-round winners of investment and trading competition - Big News Network.com",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYjVqUWQ2S3RPUkFkWFRQQ3JUVXZ2Y2xEcGd5c25nRm1OejhZWWZhZkJMZktTRVdkeDk1Tk5BWTFsYjJUTFJXYjUwLWo4LUI3ZndrVDVJNXlfbnp2SHBIQXZIRU4zLVdaZ1c4eV9NTDdRWDhVTXpUSXVxaWU1UmpJS2d2V00xTnozazB1cW10NDJIMzVDek9ZY3ZHVGtxWkRSdkhSbHNmX3o0a21KZHJIclJIanluS2FHbnh4RTdOREZ4YWk1VlJkS182LW0?oc=5",
       "published": "2026-12-16T13:44:00+00:00"
@@ -181,7 +181,14 @@
       "source": "BBC News",
       "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T22:52:24+00:00"
+      "published": "2026-12-22T06:54:51+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+      "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T06:00:17+00:00"
     },
     {
       "cat": "world",
@@ -214,6 +221,13 @@
     {
       "cat": "world",
       "source": "BBC News",
+      "title": "Greenland's PM says plan made in case he was seized by US",
+      "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T16:47:35+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
       "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
       "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-21T00:12:22+00:00"
@@ -221,9 +235,9 @@
     {
       "cat": "world",
       "source": "BBC News",
-      "title": "Greenland's PM says plan made in case he was seized by US",
-      "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T16:47:35+00:00"
+      "title": "US passes bill to ban prediction market bets on death and war",
+      "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T02:55:57+00:00"
     },
     {
       "cat": "world",
@@ -275,18 +289,11 @@
       "published": "2026-12-21T15:23:05+00:00"
     },
     {
-      "cat": "world",
+      "cat": "business",
       "source": "BBC News",
-      "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
-      "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T12:47:35+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027",
-      "url": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T12:15:31+00:00"
+      "title": "Government borrows less than expected in November",
+      "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T07:59:00+00:00"
     },
     {
       "cat": "business",
@@ -294,6 +301,13 @@
       "title": "'They could end up being your boss': The risks and rewards of workplace romances",
       "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-22T00:01:13+00:00"
+    },
+    {
+      "cat": "business",
+      "source": "BBC News",
+      "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
+      "url": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T07:28:17+00:00"
     },
     {
       "cat": "business",
@@ -308,13 +322,6 @@
       "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
       "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-21T00:43:14+00:00"
-    },
-    {
-      "cat": "business",
-      "source": "BBC News",
-      "title": "We're optimistic about the new Spanish government",
-      "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T00:27:51+00:00"
     },
     {
       "cat": "business",
@@ -373,20 +380,6 @@
       "published": "2026-12-18T00:01:55+00:00"
     },
     {
-      "cat": "business",
-      "source": "BBC News",
-      "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
-      "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T10:28:56+00:00"
-    },
-    {
-      "cat": "business",
-      "source": "BBC News",
-      "title": "Amazon versus Walmart – the race for faster delivery",
-      "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T00:02:50+00:00"
-    },
-    {
       "cat": "tech",
       "source": "BBC News",
       "title": "China vows measures against US laws to restrict AI chip exports",
@@ -431,16 +424,16 @@
     {
       "cat": "tech",
       "source": "BBC News",
-      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T23:22:33+00:00"
+      "title": "Amazon versus Walmart – the race for faster delivery",
+      "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T00:02:50+00:00"
     },
     {
       "cat": "tech",
       "source": "BBC News",
-      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T14:03:48+00:00"
+      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T23:22:33+00:00"
     },
     {
       "cat": "tech",
