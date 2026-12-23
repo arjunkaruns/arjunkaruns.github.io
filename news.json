@@ -1,20 +1,6 @@
 {
-  "updated_at": "2026-12-23T01:47:38.034844+00:00",
+  "updated_at": "2026-12-23T08:51:59.951336+00:00",
   "stories": [
-    {
-      "cat": "uae",
-      "source": "Khaleej Times",
-      "title": "6 weeks, 40 deaths: How UAE's new 9-hour driving limit could prevent deadly truck crashes - Khaleej Times",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUWRkZzF2UG44TDFRR2JzcmR3bHpvNVBRVVVDSTczZi1hSC1TV0tUczlMdWtmRFkyTmg0b05Nei1ha0tOT0VYZlV0eGlpYmMwNGJ1U1pxUnNZT2hGZWo2bE1UZ0lPd0kzeUVBeGY4UTZfWjBwVklTamxOcFFEZmU2ZUUycmRSUThPbmpHUUlmSdIBlwFBVV95cUxPbUhhLUNSbEJsUDg3WGk4ZDdnYVpzSGdyN2E3eDVNS29TN3NIbFpvbkJ2X0hhUHF4UU5NdnZfSDB5UFJIRzVlQnkxUU82blVZcUNQbTl5bnE5YlZvcUtYS3FfNWhVc2U2QThqNm5uZjFoczdKaUJQcDY2NUtxVUtLUzBDSG5zZXRwRVNwcU50WmVtU056d0pv?oc=5",
-      "published": "2026-12-22T02:00:00+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Khaleej Times",
-      "title": "Dubai New Year's Eve 2027: 42 fireworks shows across 33 locations; road closures from 4pm - Khaleej Times",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWjNwT25zaTRIWWNIQjFxd2hJS3ZTWHpWU0ZVUUUteS1MUWJTQ3JrV1dTUTVFLURBWFBDWHlua2NvWTJSZURXdFJxZzgzQkczSnJfVWhPUEtDVW9jM202bU03cEdnc2pTZ1IzTkR0MXpsaW9iUUk0WG1OdFJJRGRYYmFWZE1TMUtBbmR2bkhBOFJiNXhJeXI5RldYVGFQODJOS1JRSEdWWU83R2FTTEx1UUNNbmt0djhhYndn0gHDAUFVX3lxTE5IcDlXVTFuOURmNE0wMVpRc2dfQ3pIbU11ZTQyRzdKQmE3TGVKeGhHZ0p6RlNRaHBsTnFIWVl3emEydVZWRWZEQjVJeFdBemNRWUdZSUU4czMyaTBITi1wX3BVNTZzZk14Z3p3SmRESWxDcGlEeEJPeWpvOVpnb2o1RlV1VmE3UXBvOGJTMkhjS29wOEx6UUc0TldiZ0Y4dHJBVzFDaGcwSmY3c3pPUDlfcWFOZE9VaUlQZGM3bDluM3VyOA?oc=5",
-      "published": "2026-12-22T07:40:23+00:00"
-    },
     {
       "cat": "uae",
       "source": "Khaleej Times",
@@ -32,23 +18,16 @@
     {
       "cat": "uae",
       "source": "Khaleej Times",
-      "title": "Dubai New Year’s Eve: Metro to run for 44 hours; 300 free buses to serve Burj Khalifa area - Khaleej Times",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcm9JNk53QksxenlyR3dXSVRZa2hzQ2Y3YTlZSnFJWlhqX21YbHNqWXJpdzFDeUlWMnpjdzUwT1RCWDZZSlhXR0F5R1B2emc4UXo4SlpKc2lneEd1ZEYwX2oxLUVKay1ZaHVxVkMwMHBPZzFGR2xPUkJGVklmYzgyNGFQX2tzTDV3N3MwVjVLTWM2MlpKTXpDdFZxT2NlaFRLX1d6RmFRZXFQeU830gG0AUFVX3lxTE4wckM5X1NmV1FEMERUaUpOUUJYQ3Q0QkU0ekpGN2RFYlpLUGUxTHdvNXdnekJVaTZTc2FGQUtTRUZNN1FuVW52QUc3X1NjcTI0NDhrcHo5ZGloMG1fMEJ4SG9NRUF6ZThOLTJleTA5VG9sS3pkWkNTa0V2bWFxY1pFM0tSU3FKZXpmVkhXYVhiSFZZdUhkVjNLV1NpNjJfalFvUEdaamdsYWpEaHNaREh3dXlEdA?oc=5",
-      "published": "2026-12-22T08:25:37+00:00"
+      "title": "Dubai New Year's Eve 2027: 42 fireworks shows across 33 locations; road closures from 4pm - Khaleej Times",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWjNwT25zaTRIWWNIQjFxd2hJS3ZTWHpWU0ZVUUUteS1MUWJTQ3JrV1dTUTVFLURBWFBDWHlua2NvWTJSZURXdFJxZzgzQkczSnJfVWhPUEtDVW9jM202bU03cEdnc2pTZ1IzTkR0MXpsaW9iUUk0WG1OdFJJRGRYYmFWZE1TMUtBbmR2bkhBOFJiNXhJeXI5RldYVGFQODJOS1JRSEdWWU83R2FTTEx1UUNNbmt0djhhYndn0gHDAUFVX3lxTE5IcDlXVTFuOURmNE0wMVpRc2dfQ3pIbU11ZTQyRzdKQmE3TGVKeGhHZ0p6RlNRaHBsTnFIWVl3emEydVZWRWZEQjVJeFdBemNRWUdZSUU4czMyaTBITi1wX3BVNTZzZk14Z3p3SmRESWxDcGlEeEJPeWpvOVpnb2o1RlV1VmE3UXBvOGJTMkhjS29wOEx6UUc0TldiZ0Y4dHJBVzFDaGcwSmY3c3pPUDlfcWFOZE9VaUlQZGM3bDluM3VyOA?oc=5",
+      "published": "2026-12-22T07:40:23+00:00"
     },
     {
       "cat": "uae",
       "source": "Khaleej Times",
-      "title": "12 dead, 31 injured in Sharjah truck-bus collision on Emirates Road - Khaleej Times",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcGltV21uNUV3V1lSRnlscHZvU3Y2bXpZenhKd05XYW5xS213X2pBVmxlRFZNcEwxdllKRFUxZ1pCNlRTbG1FRlJxT1F3RTQtb0phWjY3S0o2MWM3b3M4U3dEUzEwczMtTHBlOTh4X21sc05XUmxzUm0xaC15THltWlVURk5tQ21OLWxTY0pwSXhRenhsWWxDQllwX0lYUUY20gGoAUFVX3lxTE5GdS0wM1J1OV9kUk9qTFAyNmpncmNSWWV4TkdiNVF1Z2N5SHQzWmE4eDlraXJ0YWc4ZmZDWW1ScmJJdEFjSGV0ZkxiX0ladlR1Q0xSUXBOOXNjUk5sWFU2aW1SbXFKamc2VmZrYzhVT2hXSFh2cWl6bUpkVExaSVZRcWpDRE93U2dGRlRhWVN0aFNfUDBRdDA3WDVXNUtqcUNTRWhZWmJVOA?oc=5",
-      "published": "2026-12-21T07:25:04+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "Death toll rises to 14 after Sharjah truck-bus crash: Latest updates on victims and new traffic rules - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYXI3b092bXNLR256b2hJVkxCQkRRWk95SUxxVXZnejJxRDZEQXR3cXc4bWkxd1ZZM0lldGhQVjBaMEszbkJySklVUW1wSGN0WC14RTFTeUNlYklZc1BGVlFab1lGbEpEQmFxNUc1bF9HY0pmeVhjamhscmZuRGpYekxPdE90QlZkMG9PWDc3ekZveVYyZ1djdEowWmVEeDNPaXBnc1JOWGQ3NDc3VUlkS0RPNkdwRUw4R0U0SFJCelI5NjZwQkxLVQ?oc=5",
-      "published": "2026-12-22T18:35:55+00:00"
+      "title": "Dubai New Year’s Eve: Metro to run for 44 hours; 300 free buses to serve Burj Khalifa area - Khaleej Times",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcm9JNk53QksxenlyR3dXSVRZa2hzQ2Y3YTlZSnFJWlhqX21YbHNqWXJpdzFDeUlWMnpjdzUwT1RCWDZZSlhXR0F5R1B2emc4UXo4SlpKc2lneEd1ZEYwX2oxLUVKay1ZaHVxVkMwMHBPZzFGR2xPUkJGVklmYzgyNGFQX2tzTDV3N3MwVjVLTWM2MlpKTXpDdFZxT2NlaFRLX1d6RmFRZXFQeU830gG0AUFVX3lxTE4wckM5X1NmV1FEMERUaUpOUUJYQ3Q0QkU0ekpGN2RFYlpLUGUxTHdvNXdnekJVaTZTc2FGQUtTRUZNN1FuVW52QUc3X1NjcTI0NDhrcHo5ZGloMG1fMEJ4SG9NRUF6ZThOLTJleTA5VG9sS3pkWkNTa0V2bWFxY1pFM0tSU3FKZXpmVkhXYVhiSFZZdUhkVjNLV1NpNjJfalFvUEdaamdsYWpEaHNaREh3dXlEdA?oc=5",
+      "published": "2026-12-22T08:25:37+00:00"
     },
     {
       "cat": "uae",
@@ -67,6 +46,13 @@
     {
       "cat": "uae",
       "source": "Gulf News",
+      "title": "UN reports progress with Iran on Strait of Hormuz shipping mechanism - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcXVRdFVQNnlrdVpEajROQlQxbUpJRG5zaHNucm5wdUoxanhBRFIzbFFDd0dNLV9RSHByNXVFYmF0bHVpRGJiNklGS1V6OU1qeE5yeGRHTC1YV29mUEFBSGw5S0VZbHA0OE0xUDMxWWFEQjVEX0RaOFg3ZVFDbnZNSFpJZWxIamhVM0ZUTzBVdFhvYVdTR2ZpRjNxUzdDaDBELXNnbllEZ3pCNWd1dXFuODBB0gHEAUFVX3lxTE5ZeF9XRWZ3Si13ZGZXRHRZZGhLTUNqdnk3TkljakVFOGVrWTRTQlpvYXB0aXh6VWRzVVZBNVQ1TGNDLUVGRDBiZjQ0S1loYVdYUi1faVZEOUFHVWtDaE51YjhBeUhSNWp5bGRfY3hjZzhDS1p4b0hNTVJEaDktandpVG9DQ1BMZjFmRlFzUVZjcXpJaE92WUdma3oyWXEzU1BISWZtVU1nSVNSWGVUcDZTSnR1V2YzSW1FNG1MLXNHUjRCZ1k?oc=5",
+      "published": "2026-12-22T23:45:19+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Gulf News",
       "title": "UAE megaprojects 2027: 15 major developments opening or nearing completion - Gulf News",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcFhFTDdQQ3Z5RFA5TkdJd29Sck11Ni05eGdXOFdEQTRtZEhiLVZrbFZzSlc4YVlydXp0bjBLekFvU2ZQdTFNWXdicGtGMmFaak5QbDJPLUJDZ1ZweW56c1gxOUR5T0xLUlVvODlOQnR1WWpCcktuVmNIbXpYVkpSelM5dXhLSXd4Qlpvek1vSDd4T1gzV3Mtcm9mcE1adWx5NnhaMXUzbDlyZGplLWfSAcABQVVfeXFMUFQtWnJ3ekFxazVlaDhRSTB1MkpxalAwUmRXNmYyX1FpMzdMak9tMWpXdnA2NUlkTXowSUFJRzA0VjFrRTNINnp0NDhYRnpfNGk2WVZneUpacFVqQlZyaE1GZnI0N3ZIMG14cjlpVEw3WHNsYS1uMWpMUHJBNURhbExXYzltN1VnQXR1UDRMNmpUOVRlejZPTWdzOV9ONlFjWjUzaHQ0NlBodmpOOF8ySXZmdUJUODlQZnpYYThjMXR3?oc=5",
       "published": "2026-12-21T11:34:40+00:00"
@@ -81,16 +67,23 @@
     {
       "cat": "uae",
       "source": "Gulf News",
-      "title": "Iran claims missile strike on US Patriot system in Kuwait after alleged Jask attack - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOGpMVXBwNkNpd1dteVFDQnpyOHRhaDNMR2ZFU1U3QllFNmRhdGpWaEFyQkY1eE5VZzBNSkxDMFFScUVfVGVxbkliZE44by14enlxcmlPeEJxRVR1VmtGMTFiRzN6R0JOQzFQY3p6Y0FVdjY0cEdWM2ZiY3p3d0NFR2cxeGtvckdPTDRoNzZUOXJlLTJ3SGlXUGptcDRnb0NHQmg1WHFDcVFxUWNNMEs3OXM3NVlnZFNFcGJoYjUzSkplc2duNWpobnhFUjk3YnfSAeQBQVVfeXFMTUJfamVDWjJUUnVYellhZjJSclFMeWE3NzlvX3Q3eXQybTNEVS1VV1ZiNVNyeTdvRWwtOVZtVFlmcm9ZVFR1bVRVMzVXcnczYVROSmk5LWhKUEpfWDNUZmNaOTJ6QUFBR3N1SjBuaGdYRmphUzloUXRONkQwbEsteTM5ZnB2bElXQjJRWHdSbVVlbDVSUVZVTHZGRXQySFAxczFlXzNEUVJXaEkwSmxXWTdRUHl5N2YxSlZab3JvZEhOWFdtcnVmN0ZDQUFwTEpxVE04endyazZFY2RETnpJZC1hVXJz?oc=5",
-      "published": "2026-12-22T00:48:38+00:00"
+      "title": "US urges Americans travelling to and from Middle East to prepare contingency plans - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOVRkeVRQbF9NUjRyUFYxcW10RC02bHc3YTQzVnZPV1U0YlB4TDlOUUszbnFFVWZTVWQ5UG9wVzJOTVVaWkN5QlgyWkNMZEFnWnU4WWhMbUl2MUtxUTVQOER0U0ZiOVByZnpwemdtdTBGOW1GX2RHVU1oZ1h0cmtYZnotTm1QcFVDbkRkME1TaVBDR0lCQkFrN1dkN01NSU01MDd0M1F6TjRxRG1xemZRLVMyc0FCZFh5MlgtLU5pMUx2UThF0gHXAUFVX3lxTFBoZFRPdWtEWE8wZVNoZWJJYkgwUjcxSUotcThtWU5OeW5vTTNENmhZUFBub2dCYzlxeUw2UFlpQXpKQzJ6TFFsNi1vZy1naGlCNFJkOEowNHZzZUx3T2NiMEtNeTJISDhvTm5qZkQybGFGSVgwUGJTb0lteGtGOGFFNFJxRHU1R1ZGTWYzckFQNC13cXpIRGhSVlZvcXB6VUdDQzBlRVFMSFA2Y011RDhsWUllcmxhQXVNR3dmUEdpR3dYcTc3QkNFMnZMSXl6Vm03VkZ6dkxR?oc=5",
+      "published": "2026-12-22T17:57:37+00:00"
     },
     {
       "cat": "uae",
       "source": "Gulf News",
-      "title": "Remembering Usman Rathore: A champion of sport and friendship - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeDdsd3NPUXcyTVZFSXpJclBEZzY1b0hwdWtqWlZwamNnVWl1NkFMNkJpYXVtUWpvMVZPbHMzR29OcE45MV9EWDA5clE0Vlk4UXpGVFF1R1Z4TUJnWm5nSThwRml6UGR5RG5PbzhGQURKS1lkczBlOWFzZVE2dmt4dUl1bGMyUkdZVmkxemdsV2pqUVFfT2x3bWw1TFlFbnRJTnJEX3hn0gG4AUFVX3lxTE9LbFluQXA0dUZ0WWlsMXpQTWdLdDNnNmJseGN1alhwSXVTYkFBaGZIS25wWFN0VGRMYnpyamUwcXhidl9TREZzNGV1SlhqQ3IzeTJ1clBwS0x6NTlCLW9Fay1HU0lRdGZERFpwRjRvVnVGblI3VFVza01pa3hKcVU3YTRzS202YWl3cmhKdlNobnFGVm1lQm5DcjViUks5cW8waWxzX0FjejZyUUdfOWxoVHJtTXhYR0U?oc=5",
-      "published": "2026-12-21T15:01:52+00:00"
+      "title": "Sharjah truck-bus crash kills 12, injures 31: Latest updates on Emirates Road accident - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM0JKTUtOOVRVU25leDBEVG1Ka2lGSXRleHpmdE1MLXUzUVdhQTNTUWRCSnAzc2k5ZTRkSFdWdkoyYWduY0lrck5RS09CT1VwMGJnSG5FQ2tpdW5heVY3N2o3MVE4SFhLMEV6S3ZkdjMxRC02SEIwWnBxY09tMTJiVkJpSE5ybVBTUWVrVVphU1Q1NHQ4b3dUeEVqenE2ckJiaDJMMnhoRjFuWTJxaElCQUVJUDJrMEplMTVDcFVQTWFTT20tQjU5UdIB2wFBVV95cUxPZTlrb0hjaEJzNmVXMGVZbjM2UU1Idi1KMms1QlcySkJ4ZTJTMHZhU3UwbFJSR1VJMjcxM1NnclEwUW9PZVRBTk11Q0xnQWoya0d1a2RXNzVfM3QxWWl2OG1hOHJJaWZXMTFON2pMTUUwYzNxSmIycTAwRzEwRnl0Nkh2dS04QkJTZEMwYTBHREV0eGZWSG05Nk1ZYUpJVTZCdVdobWIzdXUyYmo2RkloZUN6YVJsdGZ4MHJPaHhoZWw4SUdSS2ZtSkFZTWJYdTVXUEhYV1VFY0Y1YjA?oc=5",
+      "published": "2026-12-21T15:04:06+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "Iran claims missile strike on US Patriot system in Kuwait after alleged Jask attack - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOGpMVXBwNkNpd1dteVFDQnpyOHRhaDNMR2ZFU1U3QllFNmRhdGpWaEFyQkY1eE5VZzBNSkxDMFFScUVfVGVxbkliZE44by14enlxcmlPeEJxRVR1VmtGMTFiRzN6R0JOQzFQY3p6Y0FVdjY0cEdWM2ZiY3p3d0NFR2cxeGtvckdPTDRoNzZUOXJlLTJ3SGlXUGptcDRnb0NHQmg1WHFDcVFxUWNNMEs3OXM3NVlnZFNFcGJoYjUzSkplc2duNWpobnhFUjk3YnfSAeQBQVVfeXFMTUJfamVDWjJUUnVYellhZjJSclFMeWE3NzlvX3Q3eXQybTNEVS1VV1ZiNVNyeTdvRWwtOVZtVFlmcm9ZVFR1bVRVMzVXcnczYVROSmk5LWhKUEpfWDNUZmNaOTJ6QUFBR3N1SjBuaGdYRmphUzloUXRONkQwbEsteTM5ZnB2bElXQjJRWHdSbVVlbDVSUVZVTHZGRXQySFAxczFlXzNEUVJXaEkwSmxXWTdRUHl5N2YxSlZab3JvZEhOWFdtcnVmN0ZDQUFwTEpxVE04endyazZFY2RETnpJZC1hVXJz?oc=5",
+      "published": "2026-12-22T00:48:38+00:00"
     },
     {
       "cat": "uae",
@@ -102,16 +95,23 @@
     {
       "cat": "uae",
       "source": "Gulf News",
-      "title": "Iran’s exiled Prince Reza Pahlavi appeals for life of injured protester sentenced to death - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVlBEbWR6MHVMV21EMGhwVC1FMDBmRUxwZnRReTk4QUN1bUJ3M3ZlTU1SYkJ0YmE1eW5wZ2JWNFVTRTZvWl9qcVZqTTdVMkJLNk1SalZaQlRpZmNWSFg5ZThXdUZSSzFRNzNHZmxxOWRDWnAxUUJLQWxuQjRYX2oyUlQzLXhNUHRrX1hRcEttc1pHWDdfb0pVQzl4di05T0huYmVMeElUSTNUNUFNWEtwVjVDUWhhbUM0bkU2VEpyVTduU1dNX2w0ZU1FWWhGQdIB4AFBVV95cUxNTFJtTk9sMG4zVGZGSXRoTVYzVEw2Mm8xMGRHNGRtbzQ0LWZkQW9uN25sTWpJZWFSbzJTWXpZRERrN1Z3THR5QzdoV3ZoV2xuQVFtWmNrS29SUzMwdVJYV0lMd0NHUWlvT3Q3elFxNkRiMWRZTXZFQm9QeVBUQTlNQ05YOHpWOGVSRlhIam9memN6RkJPcDRSTTMwSXpuM0ZwaGVRWkRiYlR1cW9LYVFVN3VaQmloNUIzMHp0Qlc5clgxaWtHaW5XTERoVWsxcUllcE4wS1E1TmxFVUsyQ0pCNQ?oc=5",
-      "published": "2026-12-22T03:32:43+00:00"
+      "title": "Double catch: SpaceX makes spaceflight history with first full Starship recovery - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQlpzcVYzcW5HZGNmUHlUMjJUS05WUEhUUHpsNF9wbC1TQXZMYk45YmhSX0dJRy13bVUxQVpaOXJnQTRuSXc4V0NtcFk0LS1uM1lkMzgwWF85cnIxcWdSVHAzeU9wbXM0bUJwU0dTN3dZTFJuc3hHUW9VdHZENEF2RGtwMTZtZWltUlNoZ09tYUNVZWdkZDYxWS02cTNpS0kxeWw5ejBqeDdrUkhUd3RRVUNYXzg5TEpueGxuZ2J2T0vSAdABQVVfeXFMT3FGeG9sVWxBZWJaR256aG1qT2lKYzc2UkxOaVhYTE1PeGd0bVNOZ1NjZjAxTWVRTmhCd3gzQUNKb3J2YTk3Q2gtY3drV1Y2ZkxsU1dUYnh2cjNGYmtnUE9TWVlFMEd4V2k3SVdUSW9CcUlVMFBJb2I0S19zS1o1TUIzdU5hYlFLYjVkQU1sQXQ3eWxKMTgtOFdOZ3BFbXlQVlEtOTZuY0lHOUVKLUhmSENMSWlDNHIyNFBEWkhkYWVLalo2V0xVclE4X3lGMk1qWA?oc=5",
+      "published": "2026-12-22T23:59:52+00:00"
     },
     {
       "cat": "uae",
       "source": "Gulf News",
-      "title": "'The Sopranos' actor Richard Portnow dies - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQLVBpcENxR2d3ZTlWWW5vWWV2WW85RVkzbUpIbWkybG92NjQxN2RvWTlCQzg4RTJERmFtZDdFMDV2RnVZb0prMWNQVlFvcVAwOVlTQTM1dHR4NGI0dHo2VWIwamk0M1ZyTnZ4QWFqWU9Hakh5OUpwaHhMSk9xUkRidktQaTFFTTVwQ3lQQWx0NNIBnwFBVV95cUxNbGoyaGp5anFVVS1aQmhPQ0x4Z0xnb0VnYlE1QWdNSURkd2hySll3RUJfbnJjRkt0bU9PckdtN2FPRkdJc3BGZXgtcjlvaFg5d3FpQUktTThGYjdCd2xMMGNVWE03NVE3SzZWVGg0bEdzMHlMellIZzFBVjZjQ3JrbE1BMW53WklsYkpJUnhkVlBhNVBKaHJJQW9mV1NZaEE?oc=5",
-      "published": "2026-12-22T02:44:52+00:00"
+      "title": "Gadi Eisenkot, Abdel Fattah Al Sisi discuss Hamas dismantling in first call - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNb2VxX05tVDNFQ19TeTVGU2pjQmhUV1NGSWhqMnFHWDVQLWRWSHV0VmFINEJZNi0zNkhJRkFPQ1BTdmZoR2ZmcV9pX0RCeWdRN0JENmR0M0x6LVpVVXgxMUFYZUFNLU96b3Bnamp5X1Q5QUhoT1pvLWpEaUpHN3hTcmM2eXIySWxtb2l2VXdrOVJyeVBsaWkwUVBDM3lDR19Hc3FkMDFtaWV1RGNZVEM2bGdqNWFvZ9IByAFBVV95cUxOdXZFTTJCMDJqaVIzN05aanlMZlhJS0xmXzh6dDlKNnlWSjdXczJxY0pzc2N4Z3E4WEdWQzdlbXJ1dXA5anFwMk1aUGoycUdhWlNEMjg2UVpLWWM1VkZYZnZDdnYtUDlzeVJxYzJHb2NmaVdWa3RzeUUxQjNvSkpndUZpdHFrRlFSbnJKa3dDd2dYSzdra3MxOVpCUWhZaElKTXIxUUJRcWR0WGduU3BHMVV6ZkV0THFJRnh6T3VKcndaQmRSQmF1SA?oc=5",
+      "published": "2026-12-21T12:37:26+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "Iran claims shooting down another US MQM-170 drone near Hormuz - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWXZ3Z05naGk5SEhUdHR2ajlhTXZmeEY0Q2JsT2t3akRLZ053Rzg1UzZVUGh1bjJaUXU3MDNEdFZvXzdsOXNiQ2pvT3puaU5BVnNpOURqRW8wVVI2R2NXZ2t5cHdhUFRPRDFXSzZCMExFQVZaczVod1ZaeWV6Y3ZvV0p6YUJtUHRIeFU1d2wzUi1iWEZ1VnBHRlpibk9nbExFTldsaTZRRWhtUdIBvAFBVV95cUxOMkU2X3dydzJYZjJIUElkZ24xd1FIY0ZHXzVxYlFIY2xtRkE0SWMtYkNhMU81dTFIMExFdHZiRVFkV2lGSW9qM2piTkRfQ0NjZVR4blp1eTRQbGdwLS1TdUJybTN4NUhWY0RxWEVJMURYMkFYTGVBelE3Wl9DNmdXTlJkM1NvdEwtMG5sUGYtVkJsSUFQcXAtcl85cFpQZDhKLU0tWEFDTGpXYzN3Q0RlTzBrNEg0eXdCOVhXdQ?oc=5",
+      "published": "2026-12-22T01:50:07+00:00"
     },
     {
       "cat": "adx",
@@ -122,10 +122,17 @@
     },
     {
       "cat": "adx",
+      "source": "BeInCrypto",
+      "title": "Abu Dhabi Opens Crypto ETF Market to Grayscale, But Investors Face Familiar Trade-Offs - BeInCrypto",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ORXlZMXAwdTl4cHIyX0s1dnF6ZzRlc2E5SGlaZl9NYkl3NlQ0U2V5SnFXRWh1QmhXWm5paUhRTElmV2dlNWdvanVQd3pCVDIySnlkdERjSFhtUFV1eTZkNlgxUmpmMTZNTVE?oc=5",
+      "published": "2026-12-20T18:26:00+00:00"
+    },
+    {
+      "cat": "adx",
       "source": "Arageek",
       "title": "ADX Lists Its First Bitcoin and Ethereum ETFs Through Grayscale Cross-Listings - Arageek",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSVpjYXVxQXNjalNLVy1ra0l0a2M5ME9ZcE50aDRTWWdZUVNsVWhXcjZHWndzYnNsWW5neDhRZUdja0VyaHktRzV6M19NRlEtTDlkV0oyZXJHNTU4RWdPTE4wY25Vd0FwVk9HV25IUGFCbVIySnFEN3E4UnZGUUpqSVVMd1ZRWFBFdVVPNzRUUDlLT2ZBSXE1a2FnLWNlR0MtN0pacEFwRmo?oc=5",
-      "published": "2026-12-22T22:59:32+00:00"
+      "published": "2026-12-23T04:57:28+00:00"
     },
     {
       "cat": "adx",
@@ -143,24 +150,10 @@
     },
     {
       "cat": "adx",
-      "source": "Gulf News",
-      "title": "AD Ports delists from ADX after L'imad completes buyout - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNG5fNjNpMlE5VHdUZDRCamZOQ1Z0Tkdxdzl0OHZrWEJ1UU52WnF2LTBYVm1NazVBeHAzSkREWFB5US1XUVc4UFU0ZHJJRW9TRVY2eHZVWDZ2OUpzRTJYUjZhVlhhRkpaQWNrZ3lEZjVHY1FxYWpQQ0pQMmlYTUhrOTJ2T1p5X0dKTzNuNlFuRm5GUUpHNTVySHJLX0R0M296QlhLdW93VdIBugFBVV95cUxOdmd3b0IyVFE0a282VDRWLVRDbTdtT19iQTl1UDlET0JkRTVIY3hZTUtkVTB2MlI4NGpGWk41VTJOd0pKYXFEQ1NoODNqRHY4MkpyMEgzeVRCOHVwUXpNMDA5MTcyRGkydXZJS3VsNjVqek55eVdSSXZjRk9wNmRfRWtObjZVTVNuRmFtRTlGWUFxczNFQ2lCX0VMbmdxRkhrMmdBcWtBZ2RYX0FJd2hfakg5QXFxT3FBNkE?oc=5",
-      "published": "2026-12-16T04:29:16+00:00"
-    },
-    {
-      "cat": "adx",
       "source": "Khaleej Times",
       "title": "ADIB Shares to Begin Trading on the ADX on December 18 - Khaleej Times",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeVFpVHF6OE1LTDZWWHh0akNhSVl5TmxmQkIxUVZoZEpPM1F4LTV3NnJfZ29JNmMycVRSV2k3bzg1M0lULWpKeU4ydXBlS01sVENHZU5KUWs2a0psVmFfTDUxQXg2LXFKdlZuM1VBa3A3Wl9KVXJZemU1TDRYNE5qU1lGLWtXU016dmM2QmlTbTB6UElCVjhn0gGfAUFVX3lxTE5vSTFPR2g1al9oM3VCaG9NVHVsdkVHejYwZHBmeDVma1ZzN1pELWZnbFJsRE1qcUJMZG96bUNYaFUtRE1ZY2VINU1MWi1CTW9QdlIwNGJubFQtS09NX2pjS2JQcXc2QWhFaElpbHNfVGlUWTJGdDhtTVh1cVZxTVVOdzlheXNfN2VMQXFJNk0tU0IyZTBaQ0thSEs1ZEpLdw?oc=5",
       "published": "2026-12-17T17:49:58+00:00"
-    },
-    {
-      "cat": "adx",
-      "source": "Gulf Daily News (Bahrain)",
-      "title": "UAE Business: AD Ports Group to delist from the Abu Dhabi Securities Exchange - Gulf Daily News (Bahrain)",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcGxPZ294OXBQTVZldkRtZzAyVTRPMVBZUG5LNHBKVmpoV3ZCMzd0VmpjRGFvcnVFOE91Q2RYLUR5T1pzc1VyeUJUVHVUcVNYTlZSNkl4YXhJTGh5LVViT1Z2QUlXZDZ2WHBqd0tXRXlod3BpWVJybzJrZWYyaWlfR0JwUmxrYnhRMlk4VFlFaXczYzVuTDR0UFBPblZJb1hySzR0enZJWEU?oc=5",
-      "published": "2026-12-16T05:08:39+00:00"
     },
     {
       "cat": "adx",
@@ -193,6 +186,48 @@
     {
       "cat": "world",
       "source": "BBC News",
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-23T06:15:28+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-23T07:21:26+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+      "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-23T08:03:46+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+      "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-23T00:36:26+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+      "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-23T01:18:57+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
+      "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-23T08:04:26+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
       "title": "SpaceX makes historic double catch of Starship rocket",
       "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-22T20:13:34+00:00"
@@ -200,30 +235,9 @@
     {
       "cat": "world",
       "source": "BBC News",
-      "title": "What we know about Ukraine's new ballistic missile",
-      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T20:04:03+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T21:32:03+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Six members of Maradona's medical team guilty of contributing to his death",
-      "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T17:58:06+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "China and EU criticise US move to restrict AI chip exports",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T14:38:28+00:00"
+      "title": "Somalia's national airline is back, but for how long can it stay airborne?",
+      "url": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-23T00:23:56+00:00"
     },
     {
       "cat": "world",
@@ -231,6 +245,13 @@
       "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
       "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-22T12:57:35+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+      "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-23T03:03:02+00:00"
     },
     {
       "cat": "world",
@@ -249,6 +270,13 @@
     {
       "cat": "world",
       "source": "BBC News",
+      "title": "What we know about Ukraine's new ballistic missile",
+      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T20:04:03+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
       "title": "Houthis and Yemen government trade blame after strike kills 17",
       "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-22T17:11:51+00:00"
@@ -261,46 +289,18 @@
       "published": "2026-12-22T12:47:13+00:00"
     },
     {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "India bans foreigners from joining anti-government protests",
-      "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T07:46:08+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
-      "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T18:05:19+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Singapore jails man who punched passenger for reclining seat on flight",
-      "url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T09:11:43+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
-      "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T11:56:42+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-      "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T17:38:10+00:00"
-    },
-    {
       "cat": "business",
       "source": "BBC News",
       "title": "Festive 1p supermarket veg sale causes farmer fury",
       "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-22T15:02:11+00:00"
+    },
+    {
+      "cat": "business",
+      "source": "BBC News",
+      "title": "China and EU criticise US move to restrict AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T14:38:28+00:00"
     },
     {
       "cat": "business",
@@ -312,9 +312,9 @@
     {
       "cat": "business",
       "source": "BBC News",
-      "title": "'They could end up being your boss': The risks and rewards of workplace romances",
-      "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T00:01:13+00:00"
+      "title": "Roblox sued for 'empty promises' over child safety",
+      "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T11:56:42+00:00"
     },
     {
       "cat": "business",
@@ -322,6 +322,13 @@
       "title": "Why TV prices are beating inflation",
       "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-23T00:01:37+00:00"
+    },
+    {
+      "cat": "business",
+      "source": "BBC News",
+      "title": "'They could end up being your boss': The risks and rewards of workplace romances",
+      "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T00:01:13+00:00"
     },
     {
       "cat": "business",
@@ -385,13 +392,6 @@
       "title": "South East Water shareholders exploring possible sale",
       "url": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-21T10:50:14+00:00"
-    },
-    {
-      "cat": "business",
-      "source": "BBC News",
-      "title": "Controversial park homes fee could be scrapped",
-      "url": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T05:59:06+00:00"
     },
     {
       "cat": "tech",
