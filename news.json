@@ -1,6 +1,55 @@
 {
-  "updated_at": "2026-12-24T13:03:08.501870+00:00",
+  "updated_at": "2026-12-24T16:34:51.707105+00:00",
   "stories": [
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T15:31:12+00:00"
+    },
+    {
+      "cat": "business",
+      "source": "BBC News",
+      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T15:28:06+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "US and China agree to extend trade truce by six months",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T14:25:11+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+      "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T14:22:48+00:00"
+    },
+    {
+      "cat": "business",
+      "source": "BBC News",
+      "title": "Giant airship company goes into administration",
+      "url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T13:34:28+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T13:27:00+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Peru landslide death toll jumps as rescue efforts continue",
+      "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T13:07:54+00:00"
+    },
     {
       "cat": "world",
       "source": "BBC News",
@@ -11,23 +60,30 @@
     {
       "cat": "world",
       "source": "BBC News",
+      "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+      "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T12:35:23+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
       "title": "Sale of Meta smart glasses banned in Netherlands",
       "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-24T12:32:00+00:00"
     },
     {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
-      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T12:14:10+00:00"
+      "cat": "adx",
+      "source": "TradingView",
+      "title": "International Holding Company PJSC Market Cap – ADX:IHC - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE45M2pabURhM2dEcXpTWi1VRUpCOE85WVptelJHREEzektPSGlqUGxlZVlDamZIbWxKemxyMnVGV0pXSWhhYmU2ZWQ0dE96N1k2UnNOTkhSRlBBbmVmeVZuTFlSaDNYbGtmTUNYVXRoNnZLdy1K?oc=5",
+      "published": "2026-12-24T11:39:34+00:00"
     },
     {
-      "cat": "business",
-      "source": "BBC News",
-      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T11:59:46+00:00"
+      "cat": "uae",
+      "source": "Khaleej Times",
+      "title": "Video: Plane returns to Indonesian airport shortly after takeoff due to cabin fire - Khaleej Times",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVDBRNVRYcFgzTFRVWDZfUUg4ZEtFcTBGdG44eVluLTZ3NWk2ODZjdDZqUjFidlVMUG4zNU9fWmhCWE1uaGVqZldHWHRjYjczOTVPU0dVeEMwOVEzOV9aQzFOeVZtY1NmR05kTU1GbUZpMWViVkdGRTJKOFZfbVczakxGQmVfbWJNdXN0YzJ3SDhUbkFfU1pQcFNoMzRXNnN2VEs5WtIBrAFBVV95cUxOc2JsdlhJNDdna2VQNUhieFZuX2VHZE0wZUpIODA0R3VIRUtrUGkzREQtcHktazhvY21TWENpaS1WY0lKRHIxQkVPVTRPTjc4bVFLQUlwQXhiZXFTUWxWaXByVk1tdzdfbkdocVQwQnRQbGtxLWo4R1NPR1VfcUdmTzFzM19MRWZNM3V1RWh4OC1mWDVwZzhZdUJ0emlvWnM5QnV0cElUUWRCdXRh?oc=5",
+      "published": "2026-12-24T11:31:32+00:00"
     },
     {
       "cat": "world",
@@ -37,18 +93,25 @@
       "published": "2026-12-24T11:29:05+00:00"
     },
     {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T11:15:33+00:00"
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "Nearly 11,000 Indians face removal from Canada - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQjFmV2ZWdWtuWGpPZF9WSDA0WVdNSF94WGtUOVRPR281a1drVmY5Z3c5TWZyZGhsUkZaRHJxSS1BQ1lXSGYzR25JLVRWcEdNY2xQOHBMVUVhSjhHbFpGaFhoay1MOTh1Yy1UMWIyNFJ4bk5XdmRhZHhCREtVeGp1NjRWRzQ1eHFvZGwwWFNpMzRYLWZUOTE5NkY5MNIBsAFBVV95cUxPV2RBbGNfXzdHdTRkeElBVHFzY3VhLWlaazB2c3RpTXdFejRuYWxCWF8zQU5NRlpxMGxvWEFHbHRkVUZRTTc2ajVQMVY5c25WSVRVUTEzWlJzMWNHamVqNHhTdE8zOHcxNmZYdS1hczlIQjdIV05KQlVCVWpYN21LR0pGVzlCNUk5NHIzY05Ub291NnVZbDVBZFhTUEVsZ0hudloybmNXbEhpM2pGengxYg?oc=5",
+      "published": "2026-12-24T08:03:19+00:00"
     },
     {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "US and China agree to extend trade truce by six months",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T04:50:47+00:00"
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "King box office day 1: Shah Rukh Khan's film off to faster start than Dhurandhar - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeU9pZTNxUERMTXVPWkRibTJTQTVPYW9SVFVvc2VOVDg2dW9kOF9uMXpIZkpYVk9PWWtBMmhpdTl5TExzendvV0FWUjlnVl9sMGdFS2V1SXVRYllIX01FLTdUSHZwTVNUcmNOeVkwTWRnUnlHSUxzcVZVWW93aFQ4ZzVLdk1kQUE5WVJ4ZWNzdGhGMFdic1l6cDR6M2VaeXhxM3RFMXVSLTAxN08wajVBZzFXQTVpU25TRmtkWVFQMkJ3bU3SAdMBQVVfeXFMTWdPdDFOdXBjdTI5V21ISmhrTW9tNndQZ18weUVlR2NjdUNUektpdWhWUUZPY3k2VXJ5bGlTaHprSzR6TlpHT2dZcjBnRlRPV2ZJMkRpbjVZOWRtMVU4ZDJya3lVNHlyTVluaExrNFFhZVc3X0xmZHpNVXZuWkdpTG5kMnVwNkluZG5udWZ4RjZjd25OeFJSb3V6NjF1ZEVrOXlNa1VDQjY1SGx0dUVjbnB4b2toS0ZPQ3dFUHpiejhmeUI0MU1MUktyajNIUl9iSlNldw?oc=5",
+      "published": "2026-12-24T07:57:22+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Khaleej Times",
+      "title": "ADNOC's XRG to acquire 10.67% stake in Australia's Browse gas project - Khaleej Times",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOamc2SUFabDAzMWJZelB0VzNOR05VZnk4U2Z0VmttX29aQ0VIalB2cUtfN3JJRkMwRnZQN1BjYzZrSjdQRE1Eei1aWW92VUtpRDZvRXdxNlA2MU5QRE5jNHBMek1FeV82OHZiTkdWbTd4V2NNUjJQanFJWEVJbFVza0JnbTZ2RFhlWmt4NDBsWWhOUWtIeFNyLXFvNGwwM2lHS2ItRW530gGuAUFVX3lxTFBRZEM0RkNJNXcwdzByRGtJZWRFY0hpenBKbHJXalVVZnowclZ3SW1Edk9IenoweW4tcWZTTVh4MElXSkI5RmR2cnZXYzBuX0ZWTmJmZnB0MXlHdDBaZmxYYmZ1YU1USU91aWY5RTJ5d213aF90aHJaV3A2UGJzZ3ZpVmltemdncEhZQ0Vrc1g2SnhuR3dYMlNnS01ZTE5OcVZLc2d3SWtDWF9KUUlXQQ?oc=5",
+      "published": "2026-12-24T06:34:55+00:00"
     },
     {
       "cat": "uae",
@@ -67,16 +130,16 @@
     {
       "cat": "world",
       "source": "BBC News",
-      "title": "Peru landslide death toll jumps as rescue efforts continue",
-      "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T03:38:18+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
       "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
       "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-24T03:20:17+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "Trump threatens to ‘finish off’ Iran, says Tehran regime is ‘at the end of the line’ - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX0lFNU9penZsT1o0NjdWMWFWUC1meHFkU1BYVEFRRWE3RTB4S2ZxcU1ySXpUMmdMbWp4Z296UnNSaW9NQjZnS0tieTY0bTNWSGhXc1FOT1cxSVFiU3lwRmZIMGxORURwOE4xTklrWjBLWDl5ZDF3VEV1bFVBMVh4Sy1oYzUxYzQyV2xFYXpHcmdtc2htX0Y3STRvcE5Kb2w1cXNVdkktaU5vTWJadjBGSVlxWUVhSEs5N0lqdzBGaWzSAdMBQVVfeXFMTVNrdGtEOUhfUmJsRmMtT09YSUZmTnhIZnh3NHV5MUkxOC05cmR0akxhZko3cFNwSVRseF9jWjVsZUs2R3h2WmlUd25CcExxbXlVRE5LT0ZrRXhtcnFlZXE3WlprdnpaQXNENDZnRkVzQ2VEQmpoNklxNmJMWHVjbklxX1psMGlaOXBSaEVPaFFYSjlyTEFnbDBzQ3BWWktwc1g0SFY5WFZQR2o2cG1wcUwzZXdNaGQ0d05CdnpDcVExLWpSeVBXbTh3QWttenp0SS1qcw?oc=5",
+      "published": "2026-12-24T02:24:41+00:00"
     },
     {
       "cat": "uae",
@@ -84,13 +147,6 @@
       "title": "Look: Indian PM Modi meets Flydubai hero Smit Machchhar in New Delhi - Khaleej Times",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZXpQWk50Yi0zR3ZmLWtwWFRkS2Zwd2JhZ0ttbWpCUkVMMjQ3SW1pMkYxWEVmcnE4NVVIbDluUXBfT09VTXNldlpBV1BDOVBuSklqdUt6Mjk5N056bTV3R0tXYm81UDhiSE54QnpzRFFZZ3R4ZVNNLTNVdkdmV2g1RE1EY2RUN2d5YmdmaGhGYXd3WVnSAZsBQVVfeXFMUDY0VUc2dU85akozbmtHTzNiaFFBUVU1UU5PSkhNWFlDZmhKXzgzVXd5UEpNb1FlUkwzSDlkMWNKWXhsLWRDekVnOWdkdkdyODBJbGh5TlBzQUU4QTR1Xy05dVFKOVgyMlpTa01XNWdTUlhJclBCNWJ4Mzh4Q2duMTBDR29EMi00X0Y4Ui1vVDdUN1NwLUxXVXhqamc?oc=5",
       "published": "2026-12-23T18:14:47+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-      "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-23T16:56:28+00:00"
     },
     {
       "cat": "world",
@@ -135,39 +191,25 @@
       "published": "2026-12-23T15:14:00+00:00"
     },
     {
+      "cat": "uae",
+      "source": "Khaleej Times",
+      "title": "Emirates NBD acquires ICD's entire shareholding in Dubai Islamic Bank - Khaleej Times",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUENOdGpKM010Y1dvdWdJdjk0Z2J5VmNiQi13U0RNcmc4dExISW5nak5walB5QTFVYUJQeWpxblVQZ3ZjeUNhVXFsMWFDQkVkY1FQWTFwMlowTXJkTERmQktYTTdkVGtoUVgxcWJYRmFXWmpYbTZRNV9aZXNoSWl6Y3pRYVlweVlhWEFDWFRiTTJ4MUpHMlZTZ1hDYk9oaHFleXh3Y0N30gGuAUFVX3lxTE5FX1kyYXJFeDZuTy00d1lMLVJ0QTZFNXB2RnRyb2lLamJ6ZWlKYmhmcThPU3VRRTQwX01Kc2RVSW1UcjItaHNvVTBOb0tGb1ZERHdXU2RDeXNQejdjV3FwTU9VMzNOY1BWLWhNZzdpM0FTNVpIbmlnT0FkZVh1VUk1d1czbWNXX0x1TkZtb1BiNW1FQXppSlRqQmdZTEZvbFczMXcyV0VXMjVNbUtEQQ?oc=5",
+      "published": "2026-12-23T14:26:31+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "When the Egyptian King mourned Egypt's King: Mohamed Salah pays tribute to legendary singer Mohamed Mounir - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOVzN6OFRLcS14T3BDemIyZVJuZExtUXVMclZ6LTdmOVV0Qm5QZk1UcThibldWX3hQNWh5NlEzS3BHN2N3ckRGQmNxNzdWcG9sVkI4RFBxZlB3elJfenlLeEJyc1FlRkZKWXVDZXF2SExiUlhNNWttV3ptcldqUzBqRU44b25yakRTT3VuV0RDSHloejhQdDNBNnlzSlhhYnNXV1pKU3V4RUx1V3VJSnpULXJrWnFaZkh0R2JPMXlwVl9VX0FZZThMMHRfSnUyRkVnT2J3ZTFkYjBxa3NSVHUzVWthRVdGTnPSAfoBQVVfeXFMTloycnFab0YzeFVmMmNlaXZ4TjlLTGNzTjFrUzc2bktqaElsWEs4bFBmeURXSm9UUG9Zak9VMmVaNHk1NmhXalJVUy1WWGhwdUYwVXdla1Nad29RQmFZY2NDbzRGNGtlRHFxWGpFNWNKa0xHaDBWY2RnRUQtOWs2OU02Z1VCRms0SG9RdTJJS0JfeWxjbHlxWUxRT1YtYnRyOW1Oc0NUamIxX1JqUGYxLXhVcGhZOVBhWThxWncxd1hxU3N1RXBoWE94VDJBVnM4R1dOZktiamY4V1NYVU5wRW5fX1FHR2ZSOUR5bF9KVHBLR2ZsSmxseFBOUQ?oc=5",
+      "published": "2026-12-23T13:50:42+00:00"
+    },
+    {
       "cat": "world",
       "source": "BBC News",
       "title": "Anthropic's internal AI agents could cheat safety controls, report says",
       "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-23T12:36:17+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Khaleej Times",
-      "title": "UAE oil sector expands integrated services as Adnoc Drilling wins $1.2 billion deal - Khaleej Times",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNR0lDVFA4TkdEX1dQWi1WdE1kUlFZbG4yN3VEVm9NQ0p0dFpPZDJYRXlkdHpvM2Q2TUMxcGxVRS0xZTllSERXOVpYdVY3WDliZEdiWTlxeFB2dEwwWlJMWi1RU1ZCY1JnbG85RUNQZl85eUF5cmthTWxEdmEtZ0owa1dzRGdEMUoxUGstRjMweGhyU3V0cFVDamw3SVJfLUE2dkduV01CTnRWM1lIVUFFaFNCUXd6TElldFdZ0gHDAUFVX3lxTE1oMU9XWWx1TUdjQjhvTzVEeUlqQnZRcnF6TTR4ME1nd3hKdkpMaXNkazZ5UmNuYUF5WE9id2RwVGtxeTAxb21yYzBxM0xkVWw4QlpSMkotYmk0X3dGeF9NZGY5T196eTA5ZmM3bHplZXg5aEo3R0QtTThNdFBnMk1qVDJUc25yMnFFRFdZT2xNcGxyYW44al9LWFRSMENHbG9nNVVRanladXF5cWhUam43NFJ1NHZ6M1BJd3FHOGZWc0RLdw?oc=5",
-      "published": "2026-12-23T12:21:51+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Khaleej Times",
-      "title": "Nasa achieves major breakthrough in search for planets beyond our solar system - Khaleej Times",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbWc2R012QzBQMURsdlpnbHNWQlg1bkpTRTh0OGpzNFQ5cEV1TEk2eFdqdGFHVHVJcTRRLWQ2MjY0N2lCaEtNdW16REkzSXNneGIxQjNGWmJoREpWWnRyUm9ZZWxDSS02TDlCRE5pYW00OHNEZFJ0LVp5Z013cnNqRDd3ZGdPdVHSAY8BQVVfeXFMTWw5M1RETl9NSDl2MTZROGtZbWxrd3JrZjI1ZG40ZTZkd1hoaFd1SktETll0TUpwRDFXNjVyd0RuZ09PVVlhUG93ZjdoQ2lwS1Vyc2Rzbms4MWp2bFpqaDBDSEVmN20xTjBRX09lVnl5WEhEei1sQU03SXlySHd5ZHVIbURuSFFEUFNNa0xXRTg?oc=5",
-      "published": "2026-12-23T12:16:07+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-      "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-23T11:09:01+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Khaleej Times",
-      "title": "'That's the sign of a good team': Iyer hails India's bowling fightback - Khaleej Times",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNzVnZFpJUUd2Ukh2Nl9NMG4xbk43RzEySnVRRlhMZmFnMkdUUTVCUlo2TFdzUHJ2d0ZkUmZ1Zm1MVjV2Tl9PMkFUMHE0N29ESHFpaEVtWm40Ti1uUkZ4Vl9pRERMQlFwUnpwUThlclFydkJTazF3VG5HMnU3cl9ZdF94SXpSQXgwZjJiMy1KZnQ4RG1FTTdKUy1jTXVxVEUzZ3I0OURWUXpaaWdFWWfSAbYBQVVfeXFMTzJoVTNZbm1HVGpXaXMzUTE5SFduNGc1dWQ4al9Eakk2RXpNaHFXT1d2QS11YkxTaERqM09WREZRcldXdkxld1FwNkQ0ekV0ZEJfTVItMGI5cXRCSDlvWkpYMEw2aXY1WHFBcVE0YUtTY2hOTGtySE82RDdoaDJKYVFjUW01N2xJc3hINkVfb0JwaG9jWlphMzlEUk1STjV6eDdCUWdfU29iT3pjVV9mTmVFTWtaWGc?oc=5",
-      "published": "2026-12-23T10:56:01+00:00"
     },
     {
       "cat": "adx",
@@ -177,18 +219,18 @@
       "published": "2026-12-23T10:44:09+00:00"
     },
     {
+      "cat": "uae",
+      "source": "Khaleej Times",
+      "title": "New Year 2027 in UAE: Fireworks at 4 Sharjah locations; live shows, desert celebrations - Khaleej Times",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORTJfNTZ6NGF3UG9iRW1iMXIwVFdxNm00cWRFa0Joc1FCRzR5WjlUWWRNa0xOa0ZNNTA1WHcwczU2RGRPTDdiWU9OMTJZT0JQbUljY0Y2aGd1R3Y3UE1yeDQxMEVuVjFaa0g4S2hiYTkwWUtzMGhxa1ZDSUZ4Y18zOdIBiAFBVV95cUxOMnJBN1JkLVhuYmtRcUcwREdzLVNsU29qMUZIYlVDOXEtV2w2bWt2WGxKSUxaOS1yZ3pCNHN0aDZyMlBIeDV1VnJDUjNGSlJ6RmNDNE9kOU9tUkoxallMenlFUm1jNWQ2d01KTkVfd2hTZTRuS04tZkdZdE8wRlRhRjZISmtEVnZE?oc=5",
+      "published": "2026-12-23T10:39:24+00:00"
+    },
+    {
       "cat": "business",
       "source": "BBC News",
       "title": "Why new US chip controls will be all but impossible to enforce",
       "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-23T09:57:01+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "Sharjah bus crash: Employer announces Dh1 million in aid for victims and families - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWlVfWXdfMXg2S0l1ZG5ZOXlFRFlpRHJxbmpnOFpWX0VuMkxBd1NrWnNva2oybXFEbDFvcmZxS3Z1T1hQZm9jTUdpOGRFNk9XRnkxYnhwbGF2UU1lSWJ0VWpFSFctRVRhN2wxeDVWNE1PMHJqeXY3RzlReTA0Tzk1NU9YQXNnQ2dySGpwMVdhYkNKeTV0NHJ6Q1BqR2NKRGJfZS1PRUpvUzdBdHJNXy1ORWhKeU9XLUduQWFWVXdoYklBZlXSAdYBQVVfeXFMT0Q5T1JWc2xNVnhVaDNiVnFqdTJ1U29TNk95Vlk5NFpBZnpWV3hZVEpEOVI1N2R1VXdsUGVwemtJRllVN3FhWWZUdUdpV211TEFpRHhPR0JnWkVWa2h1b0ZwWHAxRS1qYzNYOWNQZ3ZNRy1IQUtJajk4SDU1NFdOV2V5YWJQX1JEeVJNa1pfZm1ZVmtMZVR5ZENLdllkbkRDV0dzRUt3TlNES1h3Y3FnUGI3emg0aGpuZEFia01LVGVKZ09jZV9aNEJFZEtZMmFESnRuNmgzQQ?oc=5",
-      "published": "2026-12-23T09:23:02+00:00"
     },
     {
       "cat": "uae",
@@ -203,13 +245,6 @@
       "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
       "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-23T08:03:46+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Khaleej Times",
-      "title": "UAE President announces 2027 as Year of Resilience - Khaleej Times",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaW5PM2k4Z2ljQ0N0YkdKeGJpZUVTMXlPdUtqRmZZdFJsd0RfSE9UazJsWlBIRldzSDJ0VzdKVEdaVFVkdXlBMkNFZHhCVlRLQVY5WWs4V1BOb0t2aGY0Nnh6MGUyZkpDcjgzcC1WYTJqTjh6REdQaktWLVdxNk5lWkQ1QzN6WmR1cjhz0gGTAUFVX3lxTFBuaUozYnhSUHhiMFNiZ3JScFpWdy0zRTNLQnBHdVR5Y0NnZ3N4UkJNa3VCR0pFdVZ6UXJGa1RoejBZT2U5YlhMeEZNTzRPa3BqVGFFZUNUTV9XbGI5UjNwYWlpbU9tX0RQc3huaXRCQi1mWURuVjZGWk0xYlhPRUFHOWJZQUJVdkdZYk5GYklieWlUSQ?oc=5",
-      "published": "2026-12-23T05:00:13+00:00"
     },
     {
       "cat": "business",
@@ -241,13 +276,6 @@
     },
     {
       "cat": "uae",
-      "source": "Khaleej Times",
-      "title": "UAE ranks top in region, 12th globally for gender equality in UN index - Khaleej Times",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPT3RTYXZWb0p4a2pPX2Q0QzNDeURmc1ZQMURaQ3J2d1pXNWtrQmp1ejYyMU04bVNaRzBCbzA0dFJRSFlvRkNxajhhYjFoQkljQlY1dkdCamh6RXFQbUZDZ2dVeTB0ai01QzdKTUtSbDFOWEhKUmcyY0k3MnQ2d2YwZzFIalJmVHd4ZDhiQW5NbVlhY1ZLYWJZQ1NkWUZoa3BiLVV1NtIBrAFBVV95cUxOUlFRTWo4RWZzVlJYV1BYeEo0SnQ0MGZmWTJfZWhQdFNlMTdkSm9iQnpPY3RYcnJ2VkxhWHpDWXhTVlloaUZSTXZCQ1VKRlBQOTM4UlREMmdjQkw1YVhpaXhyTUN3RzRqRG9HMV9uVTdrZW5lUDc4SWJ1cWxoVC1XOWJmRURiVF96a081cGZzekVJV3F4WWZtdDg5bTdZNHZLa0tVWC1lWDJEY1kt?oc=5",
-      "published": "2026-12-22T19:09:46+00:00"
-    },
-    {
-      "cat": "uae",
       "source": "Gulf News",
       "title": "Trump says Red Cross building to become part of White House complex - Gulf News",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOalVLOVhGVjl2Y2o3U0FxdHVtTE1rNktSdTc2NXo3akVHb3dBWEo0N0RUWUthSy11QkhuRGx1YkJwcmExUVlURHNQOGVURnlqdV80WUt3RGplU0U1UktmdG11d0Z5R3ZQNExTMkpIZ3h4YmVSR0w5NG9tVHNNQmVKWkVkRy1YWVU0SDlSNDU1Mi1iUjhEeTlOVFNiNFZwMnFGaFl4dnJ6a2ozSDZtVFJPN21DdnJWZ9IByAFBVV95cUxQXzdxU3pidEd4UVVvSWNaRFRRTnN4NXFVZVA1RzRkTENlM3ZZOVpWeElHYnB1b05PLXZFVWV4b21UNFNTUW1ra1hhNmZkTVlOeW14VEhlS054bUJYQ01VcHdHNnRxRVc1bzNoNUN6SUdpUVR2STRTTEJGRGhfX1M4bEJIYTFucEIzRWJWVHVJd1F2WktEM2dvUXN6R0dlNkxNSzdnS25UZFdaUVVEeXIzcVVHYUMtYlhaYk5hVDNMaW0yN0d2LWhPVw?oc=5",
@@ -259,13 +287,6 @@
       "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
       "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-22T17:21:29+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "Sharjah truck-bus crash: Death toll rises to 14, including Indians, Pakistanis and an Ethiopian - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWVplY1JEWHlxd0VoanBkcGswQlRPUmhObl9rejYwZm5mYU5pRXllZnpNZWdLRkpvTDlieFRIQnJMRzFUZjVSUGVyT3VCcXpfa0NERWh4RW42Si1XSWVjSTBNX2FaNGQza0VzRDg2RFNSQVltVWtYTmFJaHQwa3FFR19nRDZQR3ZqTF9rUWhNdWlPd09CN2QtLWZYdnNJQUJrZGx1aWVpMUlWUTlFMGFjNlBuTVhIbHB1eFpJMFU3Q2xTeVA0YURTczEyblV0cnY3ZmUw0gHmAUFVX3lxTE0ta1lBODVYa3hFemRPdjMwY2V1Zjc1Z0FjZjYxV081VVhfeVhfd0k2MmZab1FiYlZZMjZpYW9oa0l0d3ZUUlhFdXIxdmMyc3JGbm1BRDZBSkpwdVFIUVd0M0IwUUw4aHp2ank4QXFHVVB0NURhd1JYd21IU3NKUkMwRkFfSWxXejNQdFZ4RXk0bm9vX242a2dFejluSkhtUmlxcUlaUU5hZEkwX29nV1ItV0YyQ19USnliaWlRU2pSSGJ4clVER1dpbDllbi1oWTJtS3RmZFNEbkpuRGdZN1NfbUc5RWxB?oc=5",
-      "published": "2026-12-22T16:24:32+00:00"
     },
     {
       "cat": "business",
@@ -294,13 +315,6 @@
       "title": "UK government borrows less than expected in November",
       "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-22T10:32:49+00:00"
-    },
-    {
-      "cat": "business",
-      "source": "BBC News",
-      "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
-      "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T10:12:07+00:00"
     },
     {
       "cat": "adx",
@@ -355,7 +369,7 @@
       "cat": "adx",
       "source": "Gulf Business",
       "title": "EFG Holding reports 5% revenue growth to EGP6.7bn in Q3 2026, net profit falls 15% - Gulf Business",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObHgzR0ZxTVk2OTJ0Y0ZucUJYMHhxc01VTjc0RlhhaXljZ0J1MVM4QjRVa194WjdVdURWNWJDM2JKSkRvY3AyLTZ6TUZscWZLcHBXcHVrb1llTVo2OERCZ1dPNnZjSXBnMDBtdDk5RTZCamMzQUpLWi0wTy1LNGVlZnZ0blB5R1FjS0VDUGM1dTBnVG41dFJiUk9lT0NsQVlWTHJsOWd6VFZXV3FRSUxzWkZvMmQwdw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWHhMVmh4RU5Vb1Vwcmc3SUJEZDljQmlHbVFGSEl6cmVzZGpBQzM4LUlqM1l5VXhySnlrRFk4YTB3M1E5eTl2NkxfVldRMTh4b2ZReVhFcmNIczNIeFllMUNtdE5WaUF2Y05UbXdkU1RHN1prdV9UdkRHc0tfQlFveFBHSnlCSVlUblRyLVpvOXg3ZFZ2bjcxenFTWVZJRnR4UkRrRFByWldyQ0RaSm1UaWNoWS0xaVFy?oc=5",
       "published": "2026-12-20T08:00:00+00:00"
     },
     {
@@ -385,34 +399,6 @@
       "title": "ADIB Shares to Begin Trading on the ADX on December 18 - Khaleej Times",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeVFpVHF6OE1LTDZWWHh0akNhSVl5TmxmQkIxUVZoZEpPM1F4LTV3NnJfZ29JNmMycVRSV2k3bzg1M0lULWpKeU4ydXBlS01sVENHZU5KUWs2a0psVmFfTDUxQXg2LXFKdlZuM1VBa3A3Wl9KVXJZemU1TDRYNE5qU1lGLWtXU016dmM2QmlTbTB6UElCVjhn0gGfAUFVX3lxTE5vSTFPR2g1al9oM3VCaG9NVHVsdkVHejYwZHBmeDVma1ZzN1pELWZnbFJsRE1qcUJMZG96bUNYaFUtRE1ZY2VINU1MWi1CTW9QdlIwNGJubFQtS09NX2pjS2JQcXc2QWhFaElpbHNfVGlUWTJGdDhtTVh1cVZxTVVOdzlheXNfN2VMQXFJNk0tU0IyZTBaQ0thSEs1ZEpLdw?oc=5",
       "published": "2026-12-17T17:49:58+00:00"
-    },
-    {
-      "cat": "adx",
-      "source": "Container Management",
-      "title": "AD Ports Group delists from ADX as ADQ completes 100% buyout at AED6.25 a share - Container Management",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVmc3eE5aa2VxT2h1SWxQRThyOVJvMzBWUmpnOXlfUG9fZW00emF1TWJUWmE0VFVITm8wSjMyT0lRUnA4cDZyOEpuTm5od2dIUmdMWmRPbDRUZHQ4cktNd0hZZVNMV2szM2w1U3lSZ29zYWhfbEI4dmI0ajlDbW8wNzA0RldHYWRyNTlyNGNkM2xLZ2lMM2dvTDREUGpObjdKMjM0TnNB?oc=5",
-      "published": "2026-12-17T16:19:37+00:00"
-    },
-    {
-      "cat": "adx",
-      "source": "www.wam.ae",
-      "title": "ADIB's new shares to begin trading on ADX on 18th December - www.wam.ae",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQi12THNxUWNLYVJPNXc4VlhzcWM2VTRNTFE0R01aN1ZXRnlnNTZYenFYR29sTlhpM204aE1MYl9oRWRwVTFpSnRYNDhrc1JRblJWX3ZtUS0wR0tRNmkxV3VteGNfdHJ6YzM3YS04dmNnVXlyd0N3QW9MN3hGN0pSTnZBMFJENVVQSmhhYmI3cw?oc=5",
-      "published": "2026-12-17T14:15:05+00:00"
-    },
-    {
-      "cat": "adx",
-      "source": "Zawya",
-      "title": "ADIB shares to begin trading on the ADX on 18 December following rights issue that attracted more than AED 13bln in subscriptions - Zawya",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQbUc2VjRVaUhXNmpzR3hGOEtRRnJlR0pvcnF1NkVGVHRGMU13ZHRpNXpDc3Z0X2RsMldjSW84V3ZQLWNyVzFBRFduRVFHZy1lMjRSaVZuU1drRVJsV0xiX3pPNEFoYTk3eFVGbVpyZWljUFVfckNmRjdjSWoxRW9BcmZYQW1iTWc1R1FPRGV6SWwtR2l0X1ZmbUxIdDVDLXQ2UVBuQjlGWHBwU1dCVU9Ub1RLT1JUZmZCOVU1ZDVMUTlIQ2hPeE42SHFka1ZwRUNCMEJaaVJ4LTlGMXUwcjZMNEppQTBlZkRXSFlvU25qSmhGcG9rbzN2NUZEMzlSa2hYT25KdEZVT0Uwd3M3cW5TWTd3RVQzbExDdVVZ?oc=5",
-      "published": "2026-12-17T13:30:00+00:00"
-    },
-    {
-      "cat": "adx",
-      "source": "FXStreet",
-      "title": "UAE market resilience shines through year-end: DFM and ADX anchor regional confidence - FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNk9adzFUMFhmLXB2anBHV2VfVjBlWmdhWTF6SXRfLXlidkZlUDFPRjhrLXMtMkdiS3hFb2c0MWMyeUE5Q0hFMXdkRnQ1VHdYX1Vlb2gySmZaU2J5RXVJSGxwX1AzNnBiM3d5Q3phbnRCQUZvLWVlbVRjTms4dTJ5LTRJaFRkNXNuR1dPVHJtYmRVZl9QYnpPMHNjNWNvWFRUeWJ4YzBpZlM0cG5YWGllQzU5N1lmZnA2TTYzbUlGVDFjQVJlZXRfREVLaw?oc=5",
-      "published": "2026-12-17T11:40:57+00:00"
     }
   ],
   "notes": "News headlines are aggregated from publisher feeds and Google News search results; links open original or aggregator pages. Not real-time stock data."
