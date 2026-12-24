@@ -329,8 +329,8 @@ window.aksBlogFeed=function(data){try{const box=document.getElementById('latest-
 {icon:'📑',title:'Contracts & AMC',sub:'Commercial coordination',desc:'Contract coordination, AMC renewals, scope alignment, and supplier performance follow-up.',link:'View expertise',href:'#expertise',lat:48,lon:140},
 {icon:'🎓',title:'Knowledge Hub',sub:'Insights & articles',desc:'Practical procurement ideas, sourcing insights, and professional knowledge sharing.',link:'Read procurement blog',href:'https://theprocurementengineer.blogspot.com/',lat:-25,lon:-80}];
 const orb=document.getElementById('orb'),chips=document.getElementById('chips'),marks=document.getElementById('earthMarkers');let yaw=54,pitch=12,selected=0,drag=false,lastX=0,lastY=0,render3D=null;
-const buttons=topics.map((t,i)=>{let b=document.createElement('button');b.type='button';b.title=t.title;b.setAttribute('aria-label',t.title);b.textContent=i+1;b.addEventListener('click',e=>{e.stopPropagation();select(i)});marks.append(b);return b});
-function select(i){selected=i;let t=topics[i];document.getElementById('panelTitle').textContent=t.icon+' '+t.title;document.getElementById('panelText').textContent=t.desc;let l=document.getElementById('panelLink');l.textContent=t.link+' ↗';l.href=t.href;if(t.href.startsWith('http')){l.target='_blank';l.rel='noopener'}else{l.removeAttribute('target');l.removeAttribute('rel')}document.querySelectorAll('.chips button').forEach((b,j)=>b.classList.toggle('selected',j===i));update()}
+const buttons=topics.map((t,i)=>{let b=document.createElement('button');b.type='button';b.title=t.title;b.setAttribute('aria-label',t.title);b.textContent=i+1;b.addEventListener('click',e=>{e.stopPropagation();select(i,true)});marks.append(b);return b});
+function select(i,open=false){selected=i;let t=topics[i];if(open&&window.__openTopic)window.__openTopic(t);document.getElementById('panelTitle').textContent=t.icon+' '+t.title;document.getElementById('panelText').textContent=t.desc;let l=document.getElementById('panelLink');l.textContent=t.link+' ↗';l.href=t.href;if(t.href.startsWith('http')){l.target='_blank';l.rel='noopener'}else{l.removeAttribute('target');l.removeAttribute('rel')}document.querySelectorAll('.chips button').forEach((b,j)=>b.classList.toggle('selected',j===i));update()}
 function update(){if(render3D){render3D();return}buttons.forEach(b=>b.style.display='none')}
 topics.forEach((t,i)=>{let b=document.createElement('button');b.type='button';b.innerHTML=`<strong>${t.icon} ${t.title}</strong><span>${t.sub}</span>`;b.addEventListener('click',()=>{yaw=t.lon;pitch=Math.max(-45,Math.min(45,t.lat/3));select(i)});chips.append(b)});
 orb.addEventListener('pointerdown',e=>{if(e.target.closest('button'))return;drag=true;lastX=e.clientX;lastY=e.clientY;orb.setPointerCapture(e.pointerId)});
@@ -454,4 +454,25 @@ function animateGlobe(now){const dt=Math.min((now-previousFrame)/1000,.1);previo
 requestAnimationFrame(animateGlobe);
 document.getElementById('fallbackEarth').style.display='none';document.getElementById('globeSource').textContent='Satellite-style Earth texture · Three.js · drag or move mouse to explore';draw();window.addEventListener('resize',draw,{passive:true});
 }catch(error){document.getElementById('globeSource').textContent='3D Earth needs internet and WebGL · simplified globe shown as fallback';document.getElementById('fallbackEarth').style.display='block';console.warn('3D globe unavailable',error)}
-</script><style id="globe-force">html body .layout{background:radial-gradient(900px 520px at 78% 42%,#e9f2ec,#f7f2e7 68%)!important}html body .layout .stage{display:flex!important;min-height:550px!important}html body .layout .intro{background:transparent!important}</style></body></html>
+</script><style id="globe-force">html body .layout{background:radial-gradient(900px 520px at 78% 42%,#e9f2ec,#f7f2e7 68%)!important}html body .layout .stage{display:flex!important;min-height:550px!important}html body .layout .intro{background:transparent!important}</style><style id="globe-big-modal">
+html body .layout .stage{min-height:680px!important}
+html body .layout .orb{width:min(100%,640px)!important}
+html body .layout{grid-template-columns:minmax(320px,520px) 1fr!important}
+#topicModal{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;background:rgba(8,26,56,.55);backdrop-filter:blur(6px);padding:20px}
+#topicModal.open{display:flex}
+#topicCard{background:#fffdf8;color:#173b3c;max-width:460px;width:100%;border-radius:22px;padding:30px;box-shadow:0 30px 80px rgba(0,0,0,.35);position:relative;animation:topicIn .35s ease-out both}
+@keyframes topicIn{from{opacity:0;transform:translateY(24px) scale(.97)}to{opacity:1;transform:none}}
+#topicCard h3{font-size:30px;margin:8px 0}#topicCard p{line-height:1.65;color:#40534d}
+#topicSub{letter-spacing:2px;font-size:11px;font-weight:800;color:#0e7a6d;text-transform:uppercase}
+#topicOpen{display:inline-block;margin-top:16px;background:#0b4f4a;color:#fff;text-decoration:none;padding:13px 20px;border-radius:999px;font-weight:700}
+#topicClose{position:absolute;top:14px;right:14px;border:0;background:#eee5cf;width:36px;height:36px;border-radius:50%;font-size:18px;cursor:pointer}
+@media(max-width:900px){html body .layout .stage{min-height:520px!important}html body .layout .orb{width:min(100%,480px)!important}}
+</style>
+<div id="topicModal" role="dialog" aria-modal="true"><div id="topicCard"><button id="topicClose" aria-label="Close">×</button><div id="topicSub"></div><h3 id="topicTitle"></h3><p id="topicDesc"></p><a id="topicOpen" href="#">Open ↗</a></div></div>
+<script>
+window.__openTopic=function(t){document.getElementById('topicSub').textContent=t.sub||'';document.getElementById('topicTitle').textContent=(t.icon||'')+' '+t.title;document.getElementById('topicDesc').textContent=t.desc;var a=document.getElementById('topicOpen');a.textContent=t.link+' ↗';a.href=t.href;if(t.href.startsWith('http')){a.target='_blank';a.rel='noopener'}else{a.removeAttribute('target')}document.getElementById('topicModal').classList.add('open')};
+document.getElementById('topicClose').onclick=function(){document.getElementById('topicModal').classList.remove('open')};
+document.getElementById('topicModal').addEventListener('click',function(e){if(e.target.id==='topicModal')e.target.classList.remove('open')});
+document.getElementById('topicOpen').addEventListener('click',function(){document.getElementById('topicModal').classList.remove('open')});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')document.getElementById('topicModal').classList.remove('open')});
+</script></body></html>
