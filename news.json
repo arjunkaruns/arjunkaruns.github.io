@@ -1,6 +1,55 @@
 {
-  "updated_at": "2026-12-24T16:34:51.707105+00:00",
+  "updated_at": "2026-12-24T21:37:46.700290+00:00",
   "stories": [
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T21:22:33+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T20:56:02+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+      "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T20:54:43+00:00"
+    },
+    {
+      "cat": "business",
+      "source": "BBC News",
+      "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T19:16:27+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T17:14:35+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Belgium's king uses Christmas message to call for end to political crisis",
+      "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T16:58:08+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T16:40:54+00:00"
+    },
     {
       "cat": "world",
       "source": "BBC News",
@@ -39,13 +88,6 @@
     {
       "cat": "world",
       "source": "BBC News",
-      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
-      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T13:27:00+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
       "title": "Peru landslide death toll jumps as rescue efforts continue",
       "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-24T13:07:54+00:00"
@@ -65,13 +107,6 @@
       "published": "2026-12-24T12:35:23+00:00"
     },
     {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Sale of Meta smart glasses banned in Netherlands",
-      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T12:32:00+00:00"
-    },
-    {
       "cat": "adx",
       "source": "TradingView",
       "title": "International Holding Company PJSC Market Cap – ADX:IHC - TradingView",
@@ -79,18 +114,25 @@
       "published": "2026-12-24T11:39:34+00:00"
     },
     {
-      "cat": "uae",
-      "source": "Khaleej Times",
-      "title": "Video: Plane returns to Indonesian airport shortly after takeoff due to cabin fire - Khaleej Times",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVDBRNVRYcFgzTFRVWDZfUUg4ZEtFcTBGdG44eVluLTZ3NWk2ODZjdDZqUjFidlVMUG4zNU9fWmhCWE1uaGVqZldHWHRjYjczOTVPU0dVeEMwOVEzOV9aQzFOeVZtY1NmR05kTU1GbUZpMWViVkdGRTJKOFZfbVczakxGQmVfbWJNdXN0YzJ3SDhUbkFfU1pQcFNoMzRXNnN2VEs5WtIBrAFBVV95cUxOc2JsdlhJNDdna2VQNUhieFZuX2VHZE0wZUpIODA0R3VIRUtrUGkzREQtcHktazhvY21TWENpaS1WY0lKRHIxQkVPVTRPTjc4bVFLQUlwQXhiZXFTUWxWaXByVk1tdzdfbkdocVQwQnRQbGtxLWo4R1NPR1VfcUdmTzFzM19MRWZNM3V1RWh4OC1mWDVwZzhZdUJ0emlvWnM5QnV0cElUUWRCdXRh?oc=5",
-      "published": "2026-12-24T11:31:32+00:00"
-    },
-    {
       "cat": "world",
       "source": "BBC News",
       "title": "Australian mainland set for first white Christmas in 20 years",
       "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-24T11:29:05+00:00"
+    },
+    {
+      "cat": "adx",
+      "source": "Gulf News",
+      "title": "ADNOC Drilling wins $1.2 billion contract to expand operations across five Abu Dhabi oilfields - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUHBNeFN2RmU5YkpBeGpnTUpqd2ptdklVbWEydFlnZGV1UHJVamRkZ0c0TTNlV0dOXzc0eDdlczFLbmllWXd3OVlwX1gxQlVIUlZ0ZmtGQnNMNjk3eG5nZWdDU09MZmx5MURiU1ZHWS0wWG9Wa3hxZUQwaWpKd28xYTVBRTNrcVU0a0kySGM1Yy02OUxFbkJmakt2ajRyc3V4TnRjaHA5UzlNejF2WkxDUGFxb0JkYnQtTGhtaUIzRGp6UTFOcC00eEhvcG84R0dvQVRiNWdSenPSAesBQVVfeXFMT2xscU1pbjAyMkN6NXN3SG9LZXQwUW9IMHdBSHhGNHBZcnBCcTVlMnpWUUlsNjhXdXdNVldYalFaVVpoMlI2UU1xeU5oa0pKSFBBZVVRMWlKQ0pkcTJTUFFReXVLakExdktUS3NGQmFPRmdzU2h1ZG8ta3pqTk1RanY2UzhpeFZWR2lJRWtsVXQtV0gzaVlwcXRlWERIWmVQNlhtVlI5d2IwWE5jMzZjOHIzbGpNUm1YMXZSbElJaDJ1X0FpLTJDRjhMMkh5RVVFWFFmdHJ3bTk0ZFRCdHFLTWd6X1JOWWRGQ3BwRQ?oc=5",
+      "published": "2026-12-24T10:15:12+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "At least 27 dead, 37 injured in Pakistan funeral bombing - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONWU3WFBkMUJRQ0lTelA2N05VWlRlUkFFVVQzRHFIY2RkMjJPZkJqVDN3am0tX2NUMnRFdndobF9Ud3MwUXpMUzhfb1ZTN0ZfR3BmUFNGZmd5MFFES21QX0NLN3ZDcGNRd2FRUThIUzNxRkY5TFZybF9hczVOakVNbjlhUUxjb1lFbDFCWHJ1U0dUNms5WlA5UklPeWZOeElrQmNKTWxOTGpkZHdGVEdjSy03aDdPdWFNWVHSAc8BQVVfeXFMTy1lcjc0cl9Nd28zQ25aY18yMkdMSk41NlZVb0hvdUhNMlYyTEVreGhOdm0xZm4zVS1kXzNJVkx4OGMxTGdLU3FLQXY0cG1qb1dvaTE0UlJQY3RpeEZiMlVOOG12VkVxNmwwVkktQW9fMmhBekhJcE5Kb3hsT1V5b2ExeHd3UDBrTjZJbGVIRTRmT2dqRlFCV0VpYllVOVEtWlg4cEF3NnNpRERhWkVPbkFsVi1ndDZlbWZrYVhhWTNXd24ybkVwaEd2b0g0dDJF?oc=5",
+      "published": "2026-12-24T08:10:11+00:00"
     },
     {
       "cat": "uae",
@@ -108,17 +150,17 @@
     },
     {
       "cat": "uae",
-      "source": "Khaleej Times",
-      "title": "ADNOC's XRG to acquire 10.67% stake in Australia's Browse gas project - Khaleej Times",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOamc2SUFabDAzMWJZelB0VzNOR05VZnk4U2Z0VmttX29aQ0VIalB2cUtfN3JJRkMwRnZQN1BjYzZrSjdQRE1Eei1aWW92VUtpRDZvRXdxNlA2MU5QRE5jNHBMek1FeV82OHZiTkdWbTd4V2NNUjJQanFJWEVJbFVza0JnbTZ2RFhlWmt4NDBsWWhOUWtIeFNyLXFvNGwwM2lHS2ItRW530gGuAUFVX3lxTFBRZEM0RkNJNXcwdzByRGtJZWRFY0hpenBKbHJXalVVZnowclZ3SW1Edk9IenoweW4tcWZTTVh4MElXSkI5RmR2cnZXYzBuX0ZWTmJmZnB0MXlHdDBaZmxYYmZ1YU1USU91aWY5RTJ5d213aF90aHJaV3A2UGJzZ3ZpVmltemdncEhZQ0Vrc1g2SnhuR3dYMlNnS01ZTE5OcVZLc2d3SWtDWF9KUUlXQQ?oc=5",
-      "published": "2026-12-24T06:34:55+00:00"
-    },
-    {
-      "cat": "uae",
       "source": "Gulf News",
       "title": "Anil Kapoor's 70th birthday bash: Shah Rukh Khan, Aishwarya Rai Bachchan lead a galaxy of stars - Gulf News",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPb0NCWlE2NGdRcF9Cd05laUQzX1g1enhhZm5XazNFUVREQ1VfalNrMlkzUFNOVEF1dUNwcVdBUl9LVkNpZ09VekJUSmdmNnVFWF84VmxqOXN6aDBQYXNvVThLS21sNXU0bHRwZ1RlaDZOTXNlbXV0ckhVV0FLMGpFMXcwbDNzSmd0ekFZeEtUeGhRU29VVW0wUENLVUlibWxLLUl6dWpldVZUdEVuS2R2VzZEVWQ2TVhEZE1VQXpMMUdvQ0NHUkF6eFV0ckVqdjVFVnJKX0pR0gHmAUFVX3lxTE1lQzVGZUxzWWxvV2ZIakloX1RCcjVRbm9TMzRRUDAxV2kyQ0lOOU1obVBOUzJvSXFxb2JjMU1YUEFaRXZYd1FSdEZpS1ZtUVVkXy12NVZhYzZpb2ZoU0dlZG1RWnNwWFNCalFiRnZndDBJZGpOV1c2aVRPQzBYSFlaM1ozVmdNM1MxSExIV2plTDM1SHVPZzM3LTBDc0x3dURWZ2ZySlFVYjh1OE0yOTQ3aHh3QmhMNWhfN19vT01POHdDVEcwME0zVHgzb1d2dHJ0MExqR1lrTG55dFU2ZXJaTU5iWUNR?oc=5",
       "published": "2026-12-24T04:49:41+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "King movie review UAE: Shah Rukh Khan is dishy, Suhana Khan tries hard, but this bloated spectacle lacks substance - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPSXhyX0xMb2xzV2FkUTZScXN3bGVjTjdHSDkyc2Y3Y2hsdFpuWW94SE9BNEdYaUdZdmp2aFluVzZ6aVkwaDd3UnFkc2l3THV4RWJ1WkFfNGhmRTdxd0RvSGxSZVQ3UzFTbFN4dEhwczVjbEcxMmF2dEFqMjlGTTB6OGN4N2ZOU2RDeVVNUXg4UmVfUk5jV0FsQlF2RXZYQnFlYnpJQWhYOHRqcVRQQTVEN05idm1TUDFlOWNDZG1McWIxRmFsNW95RldzT0d5Yl9GU2hzaTBsOXdMMUFVcWZWcGx2VV9vZnhYNzB6SXc3MNIB_wFBVV95cUxOY0VodVZ2bVE0RWo5NFZsRnE0ZFdJRnNSdlYyekhlVG1HNEVnVDNwS1hIb3ZLMjhXMFVuTXhfbndKNWNDTDkyX1NBS2JfS1pGYi1Qa0hILWJvYk1xN1RRX0w4azhaQjJmM2dvQlhMaGRIV1JBUHM3MlZWSU1vM2VnV3RZUXQyY2ZWV3FzaGtrWHktZXNnSkhFNWVYTnFraktpNlZLZFM1S2NLM1lMZU0yVDZPZG0tQkIwT1hId3UydTVSNmE5a0dYM2xsQTR2Uzh2ellOQlFyOFM2X2hrOHBsQWF4b1FCeTdscEdDbUdPNmQ4RVJ5SGNxbzB3Tjlrckk?oc=5",
+      "published": "2026-12-24T04:14:30+00:00"
     },
     {
       "cat": "world",
@@ -136,31 +178,17 @@
     },
     {
       "cat": "uae",
-      "source": "Gulf News",
-      "title": "Trump threatens to ‘finish off’ Iran, says Tehran regime is ‘at the end of the line’ - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX0lFNU9penZsT1o0NjdWMWFWUC1meHFkU1BYVEFRRWE3RTB4S2ZxcU1ySXpUMmdMbWp4Z296UnNSaW9NQjZnS0tieTY0bTNWSGhXc1FOT1cxSVFiU3lwRmZIMGxORURwOE4xTklrWjBLWDl5ZDF3VEV1bFVBMVh4Sy1oYzUxYzQyV2xFYXpHcmdtc2htX0Y3STRvcE5Kb2w1cXNVdkktaU5vTWJadjBGSVlxWUVhSEs5N0lqdzBGaWzSAdMBQVVfeXFMTVNrdGtEOUhfUmJsRmMtT09YSUZmTnhIZnh3NHV5MUkxOC05cmR0akxhZko3cFNwSVRseF9jWjVsZUs2R3h2WmlUd25CcExxbXlVRE5LT0ZrRXhtcnFlZXE3WlprdnpaQXNENDZnRkVzQ2VEQmpoNklxNmJMWHVjbklxX1psMGlaOXBSaEVPaFFYSjlyTEFnbDBzQ3BWWktwc1g0SFY5WFZQR2o2cG1wcUwzZXdNaGQ0d05CdnpDcVExLWpSeVBXbTh3QWttenp0SS1qcw?oc=5",
-      "published": "2026-12-24T02:24:41+00:00"
-    },
-    {
-      "cat": "uae",
       "source": "Khaleej Times",
       "title": "Look: Indian PM Modi meets Flydubai hero Smit Machchhar in New Delhi - Khaleej Times",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZXpQWk50Yi0zR3ZmLWtwWFRkS2Zwd2JhZ0ttbWpCUkVMMjQ3SW1pMkYxWEVmcnE4NVVIbDluUXBfT09VTXNldlpBV1BDOVBuSklqdUt6Mjk5N056bTV3R0tXYm81UDhiSE54QnpzRFFZZ3R4ZVNNLTNVdkdmV2g1RE1EY2RUN2d5YmdmaGhGYXd3WVnSAZsBQVVfeXFMUDY0VUc2dU85akozbmtHTzNiaFFBUVU1UU5PSkhNWFlDZmhKXzgzVXd5UEpNb1FlUkwzSDlkMWNKWXhsLWRDekVnOWdkdkdyODBJbGh5TlBzQUU4QTR1Xy05dVFKOVgyMlpTa01XNWdTUlhJclBCNWJ4Mzh4Q2duMTBDR29EMi00X0Y4Ui1vVDdUN1NwLUxXVXhqamc?oc=5",
       "published": "2026-12-23T18:14:47+00:00"
     },
     {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
-      "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-23T16:54:36+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-23T16:02:19+00:00"
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "Shubman Gill braves the freezing cold wearing just shorts during winter getaway - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbjRMc1BORGI5bXB6Z1JiY2cwZWxyMTBWOEZCN3JvYWtwMF9XZUpkSVZ5TDFqSUloOXVhelJObGc1Wm9SX2ZRRTlGYW04THZlZFUyUXZ5QWNaLTVlS2l4VW5abUV2a1BvME1UUVVpZEIzUkEzb1JWYldBTEJPTW1pSGlNMldQSU5JM1BJQThOeTExNmd3cklBVmJQMGhnMktfVHVraXZNLUNFRUZpY0NEOTFKd2Y1TmhQRVVqcW1HUHpqWndj0gHXAUFVX3lxTFBTaHh6OUVJQ2tXdXA5eTVodmtfU0FkTzlQUGlySWlxLUpKYjdHbHZMZEY2SXhycl9CSWJsN3MzMlVDRnNQaTk0M3B1dFJaWm1rQ2c3VnVybnFET3kzTmVud3huejJ5aHJoSXNBVFNHRjJfY1paRlY5bnZ4SC1hTGZDSG4zdWlfUl9XbHVIQmh1OGxIY0h5SXlDYVQtM2U2OWJUY0VsWW9wazdxZ1JsRnRJdkJDMHRmc2FfbTlyVF9mNVBnNVc2V1kxWmQ2eEcxWlZBWmhwblBR?oc=5",
+      "published": "2026-12-23T18:13:26+00:00"
     },
     {
       "cat": "uae",
@@ -177,13 +205,6 @@
       "published": "2026-12-23T15:30:51+00:00"
     },
     {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-23T15:26:37+00:00"
-    },
-    {
       "cat": "business",
       "source": "BBC News",
       "title": "Pet owners given more information on vet costs as reforms kick in",
@@ -192,17 +213,17 @@
     },
     {
       "cat": "uae",
-      "source": "Khaleej Times",
-      "title": "Emirates NBD acquires ICD's entire shareholding in Dubai Islamic Bank - Khaleej Times",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUENOdGpKM010Y1dvdWdJdjk0Z2J5VmNiQi13U0RNcmc4dExISW5nak5walB5QTFVYUJQeWpxblVQZ3ZjeUNhVXFsMWFDQkVkY1FQWTFwMlowTXJkTERmQktYTTdkVGtoUVgxcWJYRmFXWmpYbTZRNV9aZXNoSWl6Y3pRYVlweVlhWEFDWFRiTTJ4MUpHMlZTZ1hDYk9oaHFleXh3Y0N30gGuAUFVX3lxTE5FX1kyYXJFeDZuTy00d1lMLVJ0QTZFNXB2RnRyb2lLamJ6ZWlKYmhmcThPU3VRRTQwX01Kc2RVSW1UcjItaHNvVTBOb0tGb1ZERHdXU2RDeXNQejdjV3FwTU9VMzNOY1BWLWhNZzdpM0FTNVpIbmlnT0FkZVh1VUk1d1czbWNXX0x1TkZtb1BiNW1FQXppSlRqQmdZTEZvbFczMXcyV0VXMjVNbUtEQQ?oc=5",
-      "published": "2026-12-23T14:26:31+00:00"
-    },
-    {
-      "cat": "uae",
       "source": "Gulf News",
       "title": "When the Egyptian King mourned Egypt's King: Mohamed Salah pays tribute to legendary singer Mohamed Mounir - Gulf News",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOVzN6OFRLcS14T3BDemIyZVJuZExtUXVMclZ6LTdmOVV0Qm5QZk1UcThibldWX3hQNWh5NlEzS3BHN2N3ckRGQmNxNzdWcG9sVkI4RFBxZlB3elJfenlLeEJyc1FlRkZKWXVDZXF2SExiUlhNNWttV3ptcldqUzBqRU44b25yakRTT3VuV0RDSHloejhQdDNBNnlzSlhhYnNXV1pKU3V4RUx1V3VJSnpULXJrWnFaZkh0R2JPMXlwVl9VX0FZZThMMHRfSnUyRkVnT2J3ZTFkYjBxa3NSVHUzVWthRVdGTnPSAfoBQVVfeXFMTloycnFab0YzeFVmMmNlaXZ4TjlLTGNzTjFrUzc2bktqaElsWEs4bFBmeURXSm9UUG9Zak9VMmVaNHk1NmhXalJVUy1WWGhwdUYwVXdla1Nad29RQmFZY2NDbzRGNGtlRHFxWGpFNWNKa0xHaDBWY2RnRUQtOWs2OU02Z1VCRms0SG9RdTJJS0JfeWxjbHlxWUxRT1YtYnRyOW1Oc0NUamIxX1JqUGYxLXhVcGhZOVBhWThxWncxd1hxU3N1RXBoWE94VDJBVnM4R1dOZktiamY4V1NYVU5wRW5fX1FHR2ZSOUR5bF9KVHBLR2ZsSmxseFBOUQ?oc=5",
       "published": "2026-12-23T13:50:42+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "Mohammed bin Rashid issues law on Dubai Women Establishment - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN1d3X3pWNnk3OHBxSDRJNkFHa3JCdnBwZ0ZPSjZPV0VVUHdSSENRXzlfR1pROUpEM3ZIV1N4NTVIU1JuQUI1SE5OMHJ6U04yUm1sOFFrVk1LYlVZRTg3TG5fZkpRYlZLdHk5TXlhd0ZVaUZDaERESXNtaW1XR1o2c2NVNTdpaGVSdmFuODBuaDZUR3EzMHZtQTVRRjBDR3pqUjNBN2lWZTBWTlVxcUHSAcABQVVfeXFMT0NmZ3ljZ0Q4cFJGTTZibWVHVm1jYXp0WlMzY0hhcW5xTm0wSUNVRVpDTEx2UktjZUNJWlVtaGlTT3FZc3hGZkpBaXJNMGdwQ3VzRWp5MU9pVkhhLU9adVVEMXlfR1BQUW1UUDNSUTBjV3FrbjZ4N0NmWURETmFPOEc4YXQteVpTNFVab3BUZWhGUlphdmxHSWNlNV9TOE9UWnBCUlhheDhmTllkWkkyZkFoU2lpY1NJVHcydVNaUl9q?oc=5",
+      "published": "2026-12-23T13:09:59+00:00"
     },
     {
       "cat": "world",
@@ -219,13 +240,6 @@
       "published": "2026-12-23T10:44:09+00:00"
     },
     {
-      "cat": "uae",
-      "source": "Khaleej Times",
-      "title": "New Year 2027 in UAE: Fireworks at 4 Sharjah locations; live shows, desert celebrations - Khaleej Times",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORTJfNTZ6NGF3UG9iRW1iMXIwVFdxNm00cWRFa0Joc1FCRzR5WjlUWWRNa0xOa0ZNNTA1WHcwczU2RGRPTDdiWU9OMTJZT0JQbUljY0Y2aGd1R3Y3UE1yeDQxMEVuVjFaa0g4S2hiYTkwWUtzMGhxa1ZDSUZ4Y18zOdIBiAFBVV95cUxOMnJBN1JkLVhuYmtRcUcwREdzLVNsU29qMUZIYlVDOXEtV2w2bWt2WGxKSUxaOS1yZ3pCNHN0aDZyMlBIeDV1VnJDUjNGSlJ6RmNDNE9kOU9tUkoxallMenlFUm1jNWQ2d01KTkVfd2hTZTRuS04tZkdZdE8wRlRhRjZISmtEVnZE?oc=5",
-      "published": "2026-12-23T10:39:24+00:00"
-    },
-    {
       "cat": "business",
       "source": "BBC News",
       "title": "Why new US chip controls will be all but impossible to enforce",
@@ -240,11 +254,11 @@
       "published": "2026-12-23T08:58:05+00:00"
     },
     {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
-      "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-23T08:03:46+00:00"
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "Kashmir snow: Vande Bharat train's stunning winter run goes viral - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRXZuLXVUYzJQRjBCOEswU2F0dkMxcGIxdGZ5LUdtb1lYYzhZNk1maHFqTURwaVJKenk2elExWkJlUFhjQllXU3lqZTFNOTNKOXlrenI4R0R6OEZzSGZtOEFFSTRnWE5UTXVZbzQzUFUxSVVPZWJPdHJFNmE4S2VCV0o2Y3V6ZHhYQy1HZDN1Vm56aFY3QkNjOU9Ib3dGUlJ4bU5veEV5Rmw3NFM1d0VPTHh0Y9IByAFBVV95cUxQUDVQMjM4SndZXzhwUnU4LWotME44RlF6LWVtVjJpbEpFd2FrNHJXaEFmNFAybFM5Wm8wQjRDLUs2aGhFVk9HdlJ3dnJ5cVBwY1BnMVhNbENFazFxV3lRYy1HcXRkWW9qT0ZPZjBrWE5PM3U2NU5sQXJ0YUs4UGl3bEE3WnZCWWxRN1F6REtVYzZ5b1g5RmhpVGwyMmdPaFNTcjRja3Z6U3JWXzdyeXhob0I2UktuLUJJcjhpUjdhRVhjZWxCVDA0eA?oc=5",
+      "published": "2026-12-23T04:19:03+00:00"
     },
     {
       "cat": "business",
@@ -261,6 +275,13 @@
       "published": "2026-12-23T02:53:07+00:00"
     },
     {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "Iranians killed in Iraq were Revolutionary Guards: report - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ0Q5SEdNV0x4Mk82QUd6c0Y4S0NBVkZyOUtqaHdOSG5TOUxPclNtdi14MkhfbFgzRmFDemcyUE5qZkcwaWF2Q1YwSDdmMkYyYVo3eXZHYWszYkRfcWRvX2ZsOE9wM21qbFRYeVFIQ2pvTFRad1FaWEFNdkVibVQxUlFLUWhWNFFGVTl0U3JkdkZUMktjVzBNMGQ4S0VPMXJfZ1HSAbQBQVVfeXFMT1JnUjlnaFg5NFJVVE9rNXB5bWpVZmwzWWFaT0hOUVpRS2pMcUdrODVyUzhWQm5hNjdXVGJGd1ltbTNIVWhaaWRhQldZeUIwekFONE9sb1dSenpBTWRRRjUza1RmZjZ4U090RHVZd1pQSmtMdUU1MlFPZVM5djRwcm4wWHJnX3RjaEtnUTMtcDZ5Q2JLbUhwU0ZtUE5JUGNxU1lpLWxnMXZidTd1MXd3NXZLZ29f?oc=5",
+      "published": "2026-12-23T01:15:33+00:00"
+    },
+    {
       "cat": "business",
       "source": "BBC News",
       "title": "Why TV prices are beating inflation",
@@ -275,18 +296,18 @@
       "published": "2026-12-22T23:59:52+00:00"
     },
     {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "Trump says Red Cross building to become part of White House complex - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOalVLOVhGVjl2Y2o3U0FxdHVtTE1rNktSdTc2NXo3akVHb3dBWEo0N0RUWUthSy11QkhuRGx1YkJwcmExUVlURHNQOGVURnlqdV80WUt3RGplU0U1UktmdG11d0Z5R3ZQNExTMkpIZ3h4YmVSR0w5NG9tVHNNQmVKWkVkRy1YWVU0SDlSNDU1Mi1iUjhEeTlOVFNiNFZwMnFGaFl4dnJ6a2ozSDZtVFJPN21DdnJWZ9IByAFBVV95cUxQXzdxU3pidEd4UVVvSWNaRFRRTnN4NXFVZVA1RzRkTENlM3ZZOVpWeElHYnB1b05PLXZFVWV4b21UNFNTUW1ra1hhNmZkTVlOeW14VEhlS054bUJYQ01VcHdHNnRxRVc1bzNoNUN6SUdpUVR2STRTTEJGRGhfX1M4bEJIYTFucEIzRWJWVHVJd1F2WktEM2dvUXN6R0dlNkxNSzdnS25UZFdaUVVEeXIzcVVHYUMtYlhaYk5hVDNMaW0yN0d2LWhPVw?oc=5",
-      "published": "2026-12-22T18:40:50+00:00"
-    },
-    {
       "cat": "tech",
       "source": "BBC News",
       "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
       "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-22T17:21:29+00:00"
+    },
+    {
+      "cat": "adx",
+      "source": "Markets.com",
+      "title": "UAE Stocks in 2027: Outlook & Stocks to Watch - Markets.com",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE83VTNPekJ4ZGlJR2YwTVU0NnJ3NG5UYTAwdGlucW9zMTFXMDhNUjRnX0ZVYzEyUk9tSy1jbW91MldGaUU5N29US0JVYTZBczhMYjlUcTRXeUFBcFp4RGQ3Smp0Z2E?oc=5",
+      "published": "2026-12-22T16:01:00+00:00"
     },
     {
       "cat": "business",
@@ -322,13 +343,6 @@
       "title": "ADX Lists Its First Bitcoin and Ethereum ETFs Through Grayscale Cross-Listings - Arageek",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSVpjYXVxQXNjalNLVy1ra0l0a2M5ME9ZcE50aDRTWWdZUVNsVWhXcjZHWndzYnNsWW5neDhRZUdja0VyaHktRzV6M19NRlEtTDlkV0oyZXJHNTU4RWdPTE4wY25Vd0FwVk9HV25IUGFCbVIySnFEN3E4UnZGUUpqSVVMd1ZRWFBFdVVPNzRUUDlLT2ZBSXE1a2FnLWNlR0MtN0pacEFwRmo?oc=5",
       "published": "2026-12-22T08:00:00+00:00"
-    },
-    {
-      "cat": "business",
-      "source": "BBC News",
-      "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
-      "url": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T07:28:17+00:00"
     },
     {
       "cat": "tech",
@@ -369,7 +383,7 @@
       "cat": "adx",
       "source": "Gulf Business",
       "title": "EFG Holding reports 5% revenue growth to EGP6.7bn in Q3 2026, net profit falls 15% - Gulf Business",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWHhMVmh4RU5Vb1Vwcmc3SUJEZDljQmlHbVFGSEl6cmVzZGpBQzM4LUlqM1l5VXhySnlrRFk4YTB3M1E5eTl2NkxfVldRMTh4b2ZReVhFcmNIczNIeFllMUNtdE5WaUF2Y05UbXdkU1RHN1prdV9UdkRHc0tfQlFveFBHSnlCSVlUblRyLVpvOXg3ZFZ2bjcxenFTWVZJRnR4UkRrRFByWldyQ0RaSm1UaWNoWS0xaVFy?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObHgzR0ZxTVk2OTJ0Y0ZucUJYMHhxc01VTjc0RlhhaXljZ0J1MVM4QjRVa194WjdVdURWNWJDM2JKSkRvY3AyLTZ6TUZscWZLcHBXcHVrb1llTVo2OERCZ1dPNnZjSXBnMDBtdDk5RTZCamMzQUpLWi0wTy1LNGVlZnZ0blB5R1FjS0VDUGM1dTBnVG41dFJiUk9lT0NsQVlWTHJsOWd6VFZXV3FRSUxzWkZvMmQwdw?oc=5",
       "published": "2026-12-20T08:00:00+00:00"
     },
     {
@@ -392,13 +406,6 @@
       "title": "Overweight and unshakeable: How DFM and ADX proved UAE market resilience in 2026 - FXStreet",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPN3UwZ2dxOW90X2p5bjExdFBQbTl6aHVYSGZDcW5NS0xBdEs3em5Zb1hzYzRnWjJPQUZKMU55YzcxR241NE1WbmdMRVd4dERWUzRTX29aXzQ3TU40NlhYMVpxSjNqUkxGcHAtRlEzRlp6WmZwbFNSQ09Ueld4c29CSjdWTUVyQUdKOTNyaE5NYjBRQTFrZ3pfUmFTYkRRdVhQRktPZEFUZGs2RVVVX1BlaGZ5Zlpva0hwajBlZTdPa3E3aTRi?oc=5",
       "published": "2026-12-18T10:31:35+00:00"
-    },
-    {
-      "cat": "adx",
-      "source": "Khaleej Times",
-      "title": "ADIB Shares to Begin Trading on the ADX on December 18 - Khaleej Times",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeVFpVHF6OE1LTDZWWHh0akNhSVl5TmxmQkIxUVZoZEpPM1F4LTV3NnJfZ29JNmMycVRSV2k3bzg1M0lULWpKeU4ydXBlS01sVENHZU5KUWs2a0psVmFfTDUxQXg2LXFKdlZuM1VBa3A3Wl9KVXJZemU1TDRYNE5qU1lGLWtXU016dmM2QmlTbTB6UElCVjhn0gGfAUFVX3lxTE5vSTFPR2g1al9oM3VCaG9NVHVsdkVHejYwZHBmeDVma1ZzN1pELWZnbFJsRE1qcUJMZG96bUNYaFUtRE1ZY2VINU1MWi1CTW9QdlIwNGJubFQtS09NX2pjS2JQcXc2QWhFaElpbHNfVGlUWTJGdDhtTVh1cVZxTVVOdzlheXNfN2VMQXFJNk0tU0IyZTBaQ0thSEs1ZEpLdw?oc=5",
-      "published": "2026-12-17T17:49:58+00:00"
     }
   ],
   "notes": "News headlines are aggregated from publisher feeds and Google News search results; links open original or aggregator pages. Not real-time stock data."
