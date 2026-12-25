@@ -1,12 +1,26 @@
 {
-  "updated_at": "2026-12-25T16:39:11.057410+00:00",
+  "updated_at": "2026-12-25T21:39:18.471132+00:00",
   "stories": [
     {
       "cat": "world",
       "source": "BBC News",
-      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
       "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-25T16:19:14+00:00"
+      "published": "2026-12-25T21:15:05+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-25T21:14:34+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-25T19:26:38+00:00"
     },
     {
       "cat": "world",
@@ -16,6 +30,13 @@
       "published": "2026-12-25T16:09:00+00:00"
     },
     {
+      "cat": "uae",
+      "source": "Khaleej Times",
+      "title": "Watch: Abu Dhabi Police warn of Dh400 fine for tailgating, misuse of overtaking lane - Khaleej Times",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVHNNdVFvMUItZl8zRXNSMjZvZ1BFNThrTFZuWU83T1FtdVpEM1lXamVDek9wQUVvdVJCcTFGR0FPSjh6QVFsQWx0TDdEX2lhQTV2cXRoSm5pNXB4ZUEwbGhmZmJENzBfY2VfSGNBRjV5UGdGcktqYmw0eDM2SWZvc0ZuVFZkdGpLTDN0ODVLalFWVl85U0ZBUV9UN0xMc1HSAacBQVVfeXFMTk4tLU5IZHl3QnNVc1dHLTNJWWJrZFZVcDRwT1h1WmhOcVQxRzBnUUxuTGdNRnZvSTNjYjlJemZ2NHM3dkZvaFJHQktPRkFaS3B2VFVhMVU3ckRhdC1zdGs2ckRuRHdzTTFhblNsbFpwSVRFeWpRX3d1MjVnN0xmSWRyQ3poNzA3MkQ1bHMyOVpzQmtHaTdLS3VwUm1yeGVfRWx4NEhyV1k?oc=5",
+      "published": "2026-12-25T14:03:22+00:00"
+    },
+    {
       "cat": "world",
       "source": "BBC News",
       "title": "China warns of global economic chaos over US chip law",
@@ -23,18 +44,18 @@
       "published": "2026-12-25T14:01:20+00:00"
     },
     {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-25T13:03:48+00:00"
-    },
-    {
       "cat": "adx",
       "source": "Gulf News",
       "title": "ADNOC L&S to buy four giant gas carriers in Dh1.93 billion fleet expansion - Gulf News",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSzdUR3JWSGFzQ29GM2RPZjdZdkV0b3V0VHRxMmxFeVV1bUo2NzJRSUJwNXlQSnF1Um96YzA1Q0ZCR2c3Qk16aVRtS1FpNzF6WlBMeGJmbmhJMFZ0TTdJOEw2WW40alJ3U2c1UzlabHYxZFB5U0NPRjRodG5lbi1QQjNmcWFobW45NEtfUU9hYTd1emhiQy1JeVFQc2NjMDExUTFsUjd1QmUwVkZ1UzdfZlRub3BfM1IwbTVlbFhB0gHQAUFVX3lxTE83b1VwYUNvdkdUcEpkWlp0b0lieThTelpKRllkbEk1RWV0TlJvcDV3ZEhHMTlMRTVwN3ZzaVV6M3Q0MHREVjQ5cGxrRUJLOGdUVUx6aVBlclVMVldmU2NSa0laTExBcjRFUDZkREY1S0Jqa2lBb3JLdnhLTjJGLUtDQmZRektKNnVMZFEwSFlGSGlkdHRLVXpsUzFjZ0ZRR0VjeWNpSWxrdDF1YmhYWGIzckVRZC1SbkJuNi1tUDVGNHZkc3VvblQ0eVhHY3ViQUc?oc=5",
       "published": "2026-12-25T11:37:52+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Khaleej Times",
+      "title": "Dubai mandates lease registration, shifts rental disputes to judges under new laws - Khaleej Times",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQXJLMDhETFpSQjRGMXZaX3ZQaE9CWkNxTmxadUprSDloUGNqNFNiNjlRUTB1STZGS3BsTVBkaWJmT0JIWnVBeUVRbWhZTVhUR2ptd1VROE1hNklmcTBXNmh4NTcyRHVSdTlmb0FiZ0Y2cUN1YzNSMW92TnZvUGlHejFTWVlmdERuWl9kRVhrYl81OVRZdW1RUdIBoAFBVV95cUxONVR6S3pzQldRQkI1Uk1sQmcxMXRXVWl3YU9ReGdheHlQcDZqYm81ODVCSXpyUFdQY0h0X2dDd2I0VHJpMDVIMFNlUXBkcmYzUjNXV25sYmR1RTVpYnpTWGdRODM2YVdVVnplVzIxVnI0dnJUalVUUHlHZ0tGNGJzWjhfQTkyYkprVlEteGV4TjE5cU9taU9RcjFOODVMaGJ2?oc=5",
+      "published": "2026-12-25T11:12:03+00:00"
     },
     {
       "cat": "uae",
@@ -47,8 +68,15 @@
       "cat": "adx",
       "source": "Forbes Middle East",
       "title": "ADNOC L&S To Buy 4 Gas Carriers For $525M - Forbes Middle East",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVXl5RUxZOWZ5YnFhRXhGM1QxTzVfV2pCRFJHYmc2d3RKeTdMd0FKbFl2ei1CZHdwYUNNNE1pLVN4TzgzOEtOblNnRlgybUJOZVJKNk40aWZ6aC00NXNYakNGbmo4dm56NkZ1RWxMU1o0N2hHbVMzNER6aGV0UkM4WjRrREN1UEdLTW5mbnRLYXowMmdmT3FIZEt3WUs5RzNPb3FTd1JMVDlaZUFP?oc=5",
-      "published": "2026-12-25T09:50:10+00:00"
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNd21zOEdKbjU5Mm92VXl2bkdIQzhpVFpmUjNILThDb1lKbnN2S3N3dTVuTGVWcEtVTTZKdk9xZHpOLTVXQnh0cHdnQ1hnVm1DZ2hKOXZkN1Z0MWd0cVZlX1FadzYzbWZQVVFrZHNRNmM5ZmFELTZDY1dFM2VQMWNic3IxYjh3cGQ2eEMza3RyUmxuZkNrWjMwY3lRSEpKZTQtX0FnNw?oc=5",
+      "published": "2026-12-25T10:06:24+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "Adhure Hum Adhure Tum movie review: Imran Khan, Bhumi Pednekar's messy romance is more frustrating than endearing - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNaW5SWElRemFiSVRPTkFMZkUzd1EtOGQ0d0VuRjlXbEs3OVpnVEp1WDcxY0t6SGtDU0RqWVg3N3dSUXctQXVFWWg3a1VwSEJVbjYwNDgwR2dNN3hDYVZSSDdDWFM5dWhXMXdKOHlIM1FWVk43SGlNMzY5bmFPUnRkOFdGcHFST0FqS2s2VWd0VXQyUThiYWdIdGtGNjRzX29PZ25vVGlJM3pHNVh4M3BPbE9naVFkMHdzLVBvSUE3N3c5cWU5Q3RrUTFvQ3l4N0VRdktHU2k0UE1NQzhjZ3NPNDZTaDg1NzJsYlBqaGhR0gH-AUFVX3lxTE9FV1lHUEUxeEJ4SnNxeTU4enVGNUF4WmZxbDdEYjIyQmI5bzZOVkhtcXRWUDVJZW1GMjUzRkU5ZFQxejFEQWZoMHhOdVVfMGJHX3JPWFFnUlN1LVFFbGR4ZDBUaTNaZmcxM1U3c21DbWFZYUZkejd4TF9zT2dMTWVkaEFqbm9ibnNfR0otV0tGZFdGZHBTakpoeWd1UzlpN1ZBVGpONE5FQnV6Z1lCczNUekFTd1BzdkFYdGg5QWZudGRNLUdpVzZqeWZXVFRJRmVMY09GbnVzNHNObEhuMHNHOTZ0S05hcVM3ZENxMHZ0WFRyVU9GWUFaYUxrS0F3?oc=5",
+      "published": "2026-12-25T09:43:00+00:00"
     },
     {
       "cat": "uae",
@@ -60,9 +88,9 @@
     {
       "cat": "uae",
       "source": "Gulf News",
-      "title": "Trump: 'We control Iran oil, Hormuz'; war nears ‘tremendous victory’ — How Iran uses Iraq’s name to secretly sell oil - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTVBwUndOYmxvRk1ZRE5QR2dtVDNYTGpiTTBOVk52MG5Zd2hlenJfYXVUbUwxd2VDNUZRMFhkOXp6bDZJckF3ZmZRejdCQXg3Nlkza3hWVjZCVDBHME93bXlhNmdmR3QxT1pQa1JVbFM1QVF6SXZ2dEdQQ2FJQ3hoM1BHRGp5NE5wTjJFbE0zUFFYRXV0cl9IZFFyNFd3bEhpUVp5UFVLMlhUM0lMYXNJQlNLWTRmWDN0VG1oQVlTbV9qZTNwNlR3RFNqaEp0VEMxYTVpZENBUzRlRW5iemJ5YmE0bEh0Z9IB-AFBVV95cUxNYjlEVEFzTTFJeGRxaGpIMnNyeTNkQ29sSXg0VlF6emp1bU15Mk4yeHN1Vjh5bHhHc01iQXJ0TWVENGUzVGIxZzlWWWFkZlgyTEtwcWNZNS03SE55b0wzM3psaGVCYWRyQTdKOXhYN0dKNWg1OUJyVW1qMWxrb19BbTRXanVBOUZvcnRmdXNNODM1R0tnX3U5ZTZaVDJQNXJGWGRWNEswdkoySllCWV9HTUZkRlgwa3A2U2JjaEUxV1JJQjBaUnE0VWZaSEpYVTVCVGI5bFVaYXkySGhPenJicnpoTGJMcTBvRHg0RE91aTRLcHNhcDVnUA?oc=5",
-      "published": "2026-12-25T00:56:18+00:00"
+      "title": "Imran Khan and Genelia D'Souza reunite in Adhure Hum Adhure Tum, 18 years after Jaane Tu Ya Jaane Na - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORTZuVkozNDlhUmJKdGc3NW1QNzdrWk9TZENub1JJWFlPRnFlVmM0WGpLWU5ZR1J3Wkc2bnpTVjBTOWpDNU1ydUlVaEZucnpmdFJnX2xzOVQ2a1lNWC03SGVuUnNMR1VYNFh3YnRKVlFhYUNkRndKZ1VIMC1kODN5ZGlBTjl5RUtOdS1ITnEtMEplZVZwbVAwaHdUZGNRWkREbmFuUjF1dTgwS1FQNUZyWksySGg0SnNhT21jM1cyYnN4eE1oQ3lQWFduZUNWSXZ6Sm9wOWRNSkU1RVBGZFHSAe4BQVVfeXFMTWd0emxVclZZSHFQSjIwYlJTRkU5bkNKdGd1NUpBMVRIbFZnWEFNNXRWVXFjbGMxYzVuT3V5ekpibkFDTmVsc3pxaEY1dm9TaEFaY2t3a1RYRmN6eDBRRllOR2pPenNkSEhzVWg0S2xBVmxLeC1qcGIxT0JDb1RBMWNjUkliUW9Zc05lOHZyWGpGY2d2Q0J2MUpTX2NVZnpleGRydGo4c1ZUZERMQ1RHM0lrZVRWZUVsb0NrRkNsNFpRemkteWN3SWlCc1RHdmhHalJaZ0FrcFJpdDlmcVV2eWszSVVHT09YMW9YbEVqdw?oc=5",
+      "published": "2026-12-25T02:52:29+00:00"
     },
     {
       "cat": "world",
@@ -70,6 +98,13 @@
       "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
       "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-25T00:22:28+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "Iran claims 3 US drones downed in Gulf as tensions escalate - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRlhNSndGNkFaZllHQXpmVVd1d0tZWlZYWFNES00zOVV1Yk83MEs0RDVHeU9ETkliNTZONXN0ZnRXWDJhRzIzUW53OFQya25zQUI4UzQwQVB5NTJMa0lfRlFLQ0h1eTVXaVhZY09EV1NwdE5pLTN2NFBFV2ZUZkJuVl80ZkY4ZjB6MVVDQmlPTVAzV3F4QmVHY0dHOUNPVTNZaktYZldn0gG4AUFVX3lxTE0wcDhXanJqNWJlazdvVGJBcmlIUEJfTWJVZHpCSmgwSWdLRWJybXZSTEVkaG5VS21TX3M3SGZCdjk4U25TOGhRZG13X1RXcnJHTkwyQjRLcXhXaVlzaWxPeDNCcHktYnlyVjduR3FHWG1XSEFtZk1FbkpOdzBoZmVOeVA3VUN3R0lsOGZhZkJqVGk2ZlhXOTViYWd1cHJjdTNCaFFSOTU1blUyak1RM0VJcFBhMEh0dmo?oc=5",
+      "published": "2026-12-25T00:07:22+00:00"
     },
     {
       "cat": "world",
@@ -86,18 +121,11 @@
       "published": "2026-12-24T23:14:26+00:00"
     },
     {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "Israel rethinks Iran strategy as Eisenkot questions 'regime change' - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSXdjUUc2bVRvQU1JMUd4eVZZalV0RGhvZUNIemZiUm5zOWlTaVE3VHc0ZnM3S0NxVm42dV91bkI2aXg5cW1QLTlEdEZUWnlsbFQ5WkpteXJVcDQyR2tYRTIyLWxNNVFDM01jYjRWLUFDUWxua0kwVVBOQm9oUXVkNkdGUU9zZllOc0FWRVdqeDZSVFIycVZ2dU0xTlNoUW1wZEpHVHFSeWEyWnE1ZkHSAcABQVVfeXFMT2tUUUFzUEV1UG5XZjNDM1liRXo5Nk1pSHZmeW5tYmZ4c1owTFg4S0Q0SUozLUU5c2dETGY3bnBNWGNubFd0RVh0dGtBM3lOR2piY1F0Ynd1NnFpbUVmd0JCVE9qYlN1WUpwbmNCbVF6UW5KTmJYSUNvOF9tMWZVZ3QzcHB6bWZqRXp1dEhfa0JUeG1aNjYyN1haLWk1SnlkeDJEOGx5LS13WmpGNFVDZFQwa3dpc3hnU1VGbGlqT0F4?oc=5",
-      "published": "2026-12-24T22:41:24+00:00"
-    },
-    {
       "cat": "world",
       "source": "BBC News",
-      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T20:56:02+00:00"
+      "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
+      "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T22:55:49+00:00"
     },
     {
       "cat": "world",
@@ -107,11 +135,11 @@
       "published": "2026-12-24T20:54:43+00:00"
     },
     {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "Trump to decide on possible Cuba military action within weeks - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc1VVVjR1UUNNaWE2ZmY3NmNHM3ZrNnNqRGl2RVF2bG9YWmV1MklXQ3h2bENjRXFZUVMzbGNocG1WSU5UZnpRekp3N2ZIN0xVTERBUllKLWVUQWlKSG5CWnpaUWN6Q3BpRmQ2aUxBUVRkU0N3Smg1TXdkLUE3Wmd2SmJ2Y253ZG1WdVJDb0l4dVVWX3JvVHN5cHZURW9ueExwanVuU0RxYnNLUENUT1HSAcABQVVfeXFMTzZaRHM5Wmx4VDhrTDlHTmNMbld4VTVSOS1MelV2NU5ZREZlZ0VDV21mNlpjMm5VNnA4cWdqV0toVDdrR3Uzd0loZFI3d1lrVlM1UDl6akJadl9fV0ROOTJ5d2Y3U2wzV1VyaV9rTWc1dWRReG9Ub25xRFhiUXhYM0JNQUhtTmpneERGeGt4SkxPYUVYZFE0VE1tVTlLT3FRTEJpLW45eXJqNGZkaFZRLWEzNEQwbGVldXFBVUtyVGpv?oc=5",
-      "published": "2026-12-24T19:59:34+00:00"
+      "cat": "world",
+      "source": "BBC News",
+      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+      "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T19:53:56+00:00"
     },
     {
       "cat": "world",
@@ -191,13 +219,6 @@
       "published": "2026-12-24T12:52:12+00:00"
     },
     {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
-      "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T12:35:23+00:00"
-    },
-    {
       "cat": "adx",
       "source": "TradingView",
       "title": "International Holding Company PJSC Market Cap – ADX:IHC - TradingView",
@@ -235,13 +256,6 @@
     {
       "cat": "uae",
       "source": "Gulf News",
-      "title": "Anil Kapoor's 70th birthday bash: Shah Rukh Khan, Aishwarya Rai Bachchan lead a galaxy of stars - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPb0NCWlE2NGdRcF9Cd05laUQzX1g1enhhZm5XazNFUVREQ1VfalNrMlkzUFNOVEF1dUNwcVdBUl9LVkNpZ09VekJUSmdmNnVFWF84VmxqOXN6aDBQYXNvVThLS21sNXU0bHRwZ1RlaDZOTXNlbXV0ckhVV0FLMGpFMXcwbDNzSmd0ekFZeEtUeGhRU29VVW0wUENLVUlibWxLLUl6dWpldVZUdEVuS2R2VzZEVWQ2TVhEZE1VQXpMMUdvQ0NHUkF6eFV0ckVqdjVFVnJKX0pR0gHmAUFVX3lxTE1lQzVGZUxzWWxvV2ZIakloX1RCcjVRbm9TMzRRUDAxV2kyQ0lOOU1obVBOUzJvSXFxb2JjMU1YUEFaRXZYd1FSdEZpS1ZtUVVkXy12NVZhYzZpb2ZoU0dlZG1RWnNwWFNCalFiRnZndDBJZGpOV1c2aVRPQzBYSFlaM1ozVmdNM1MxSExIV2plTDM1SHVPZzM3LTBDc0x3dURWZ2ZySlFVYjh1OE0yOTQ3aHh3QmhMNWhfN19vT01POHdDVEcwME0zVHgzb1d2dHJ0MExqR1lrTG55dFU2ZXJaTU5iWUNR?oc=5",
-      "published": "2026-12-24T04:49:41+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
       "title": "Avengers: Doomsday director Joe Russo faces backlash for saying MCU appeals to '10-year-old in us' - Gulf News",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaV9DNzc3YmNxNVd6Z2RIQmlsRS11dFJ0NmF3T2xYTHBseFFDMXJUWVBFM0ZIYW12bURoRl9LdzA3bDQxTVRqOTgtbFJ2NHdNYVFtUGpxaHMxT0g4WTFGUDFHaVhkWW5CSFF0TTNad3BWWkNUU2gxSnJzZDJSZm1ucUNLNkxNOUprdE9maExYdGhTaWp4aUw3YjY1NVVEQVhKa1VXM29RWDhYS3dvaVo0aG44Z0UxQVRyQU42TVA0NGF0d2FMNThKLXZ6bG1lbGZoQi1lRk1NbnpZUdIB6gFBVV95cUxPTTRKVjBnWnpHbFluUTh0VktENF8zNnhwTXc3RWFrM0ZkTTFHSnkwOU05SVp6RWtsTXFUTXd2QVRfSHlPMzlLdFEzdk1BeDNXRVNvaWNJN2hjclFDYm5NdmtqSVJ6UWhTZktTQTVxNDhTT2xfdlJ2d1pJY25yckl6X2stZzduaHpYZG1FeFVPVU9ZRS1wQUQ5UE1uNHgtSEFCTTg5dEh0YkFYbzZRUjN0MDlUUGdVM3VVeXlFVnFwLWg3aHhfeFhDWkZKSGozMWhIdnJpTGhBNklZTVJUUXpHc2lSZjRnTGRVN2c?oc=5",
       "published": "2026-12-24T04:33:42+00:00"
@@ -254,11 +268,11 @@
       "published": "2026-12-24T04:14:30+00:00"
     },
     {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T04:06:39+00:00"
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "Chinmayi Sripaada calls out Anil Kapoor for not speaking English with Tamil actors: 'Lacking in social graces' - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTjZ4MWJuaWVGOUttS2ZkamZxemZkU3A2MzZlNDZpT0k2MXZBM1FkZDJnY0NxZDMzS1FOYkVQSXJWTUx6LU9DaUZYaEY4Qy1UTGNnenc5UmRTOG5nT19lY1Q0Y09LYkxOSWhjcTZ2RURMSnFfZ0pEejlYdzAwTXVHUjV3MG1IcWlJTUVQRmlXVkQ2cWM1Vk4xWHFRWlFxMTNQTHpneDFsRVhhTDBHbnJzN19pUmJfVl8zMFVGRVB3NXhvOGk5eWRaMDJlRHUxb3RQMDRwa19lWVR4dEczUXFFcXZEdDVOX0lYSWfSAfoBQVVfeXFMT1FnQjFxUGhfd2NjNHRuWklWRnZNRXg5bG41TDV2LUFLb3VHbWNIdTBXT1k3R1B2NEJxZWFKTGFOZ3d3NUhQZ25SX1J1ZDdDU3l1QlVuOFdsVjBVaG1VYUh0Y1RxZng4NXE2MUJ2SjJNVFlVNnNkTUxLUHU5NEpJZVdseXlrcTFSY2JRS2l0RXVWbUtxazVNSHB0b2dsU2N6Z2FRNF9vanVzd0RpWWNQUHJxWVhvM1pUN3VkbGZYS2ZUYWtGanhnYkJJYlhBb1R5ZXdzaXRrbk9rTHRKdWphZ1FERkx6UGxLWFQ1Z09zM0RnNkpDNmpjSnJoZw?oc=5",
+      "published": "2026-12-24T03:49:59+00:00"
     },
     {
       "cat": "business",
@@ -266,20 +280,6 @@
       "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
       "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-24T03:20:17+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "United Airlines jet aborts Las Vegas landing as wing dips towards runway - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOV9Ccm5mMmZSb1pRQWRLTnQySHRfTGQ0OXJ3NWtOZVg4emp6ZWJ3ZVFFZUFnRWg5UTBxOW04M1A5ZjdCMGpvOHVtZWRYUmU3Slg5OWFMa1NoVnc2VHR0TEluMndGdHlnbWdPTzdSSUNSOUtmYTdRQ0hUdnBWX2J4SXRRb1BwMG9WTUpJQThaUlEtQV9hT2ZqS1p6cE5oMkUwWmVqWnItbmhxSURKOWF4SEpPWG9sMzh0MHNfVdIBzwFBVV95cUxPTThyNEpPaE95ek5za3M4ZzRnT3FQSnJxbFEwT0N0Y1NwLU1ranBqN2pqcUtfVVJXejk4S3JiemY2emZ4UXRpZUo2WlNyck5mSlI1aExma3ZyM1pVSzlDdDNOYkNDNWczZG4xRTh3X05tNXhJVkpfcnpJR0pURE9VUHkxMnMzNm9WV0JWcUR6MWZHTEhhSmNOem5UOWxkQUZKSEdYeG8ydEhRZFJXczA1aktSNDl6N0RLb1BjNDhTd2dHQnVlNE4xNndUT2tDbVk?oc=5",
-      "published": "2026-12-23T20:05:55+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "Shubman Gill braves the freezing cold wearing just shorts during winter getaway - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbjRMc1BORGI5bXB6Z1JiY2cwZWxyMTBWOEZCN3JvYWtwMF9XZUpkSVZ5TDFqSUloOXVhelJObGc1Wm9SX2ZRRTlGYW04THZlZFUyUXZ5QWNaLTVlS2l4VW5abUV2a1BvME1UUVVpZEIzUkEzb1JWYldBTEJPTW1pSGlNMldQSU5JM1BJQThOeTExNmd3cklBVmJQMGhnMktfVHVraXZNLUNFRUZpY0NEOTFKd2Y1TmhQRVVqcW1HUHpqWndj0gHXAUFVX3lxTFBTaHh6OUVJQ2tXdXA5eTVodmtfU0FkTzlQUGlySWlxLUpKYjdHbHZMZEY2SXhycl9CSWJsN3MzMlVDRnNQaTk0M3B1dFJaWm1rQ2c3VnVybnFET3kzTmVud3huejJ5aHJoSXNBVFNHRjJfY1paRlY5bnZ4SC1hTGZDSG4zdWlfUl9XbHVIQmh1OGxIY0h5SXlDYVQtM2U2OWJUY0VsWW9wazdxZ1JsRnRJdkJDMHRmc2FfbTlyVF9mNVBnNVc2V1kxWmQ2eEcxWlZBWmhwblBR?oc=5",
-      "published": "2026-12-23T18:13:26+00:00"
     },
     {
       "cat": "business",
@@ -371,13 +371,6 @@
       "title": "US passes bill to ban prediction market bets on death and war",
       "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-22T02:55:57+00:00"
-    },
-    {
-      "cat": "business",
-      "source": "BBC News",
-      "title": "'They could end up being your boss': The risks and rewards of workplace romances",
-      "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T00:01:13+00:00"
     },
     {
       "cat": "tech",
