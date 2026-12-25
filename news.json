@@ -1,12 +1,19 @@
 {
-  "updated_at": "2026-12-24T21:37:46.700290+00:00",
+  "updated_at": "2026-12-25T01:54:33.594070+00:00",
   "stories": [
     {
       "cat": "world",
       "source": "BBC News",
-      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+      "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
       "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T21:22:33+00:00"
+      "published": "2026-12-25T01:21:15+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Australian mainland set for first white Christmas in 20 years",
+      "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T23:45:25+00:00"
     },
     {
       "cat": "world",
@@ -23,9 +30,9 @@
       "published": "2026-12-24T20:54:43+00:00"
     },
     {
-      "cat": "business",
+      "cat": "world",
       "source": "BBC News",
-      "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+      "title": "Demand for cash jumps in Canada after cyber-attack warning",
       "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-24T19:16:27+00:00"
     },
@@ -86,6 +93,13 @@
       "published": "2026-12-24T13:34:28+00:00"
     },
     {
+      "cat": "uae",
+      "source": "Khaleej Times",
+      "title": "Look: UAE President, Sheikh Mohammed visit Sharjah Ruler to enquire about his health - Khaleej Times",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNjFab3dMa2NpVnJGdWJpNmhDRUxTWEExTFZRTnhEU19fRjdPTWxRVFpVZ2lMX25sWTlLSFhVZlp4TjdsWHlOYzQxbXFqdEoxRGYxWXgwUUVNbDBOMnk5Qk1pWkZ0bU5Bb2l0X19HNnJvR2JfdDl5aEhJNlVpMXV1MVNRZjRIUFdidU5sTFVOZ19SdWlFaXh3VC04RDlIZ9IBpgFBVV95cUxNREJ1d2gxUHBlMnNwMThhOFdSb2R2ZUNOaUx5QU1rT2RJNlA2QUpDc0dzbzJic1FVdm1wbzVkRGxiNm9sbXB4cVlRSmtlMk85b3NRMjNEOU50UXhHSVlONVVQSlVuNVlBbnZwRzJHc01BMmkwaWQzc2g4bk4wVG1xV0c2MGVadlJIWkRqcFhBdnpRVm9tdUQ1aDZiLXhpNXRibUFoVkN3?oc=5",
+      "published": "2026-12-24T13:30:40+00:00"
+    },
+    {
       "cat": "world",
       "source": "BBC News",
       "title": "Peru landslide death toll jumps as rescue efforts continue",
@@ -93,7 +107,7 @@
       "published": "2026-12-24T13:07:54+00:00"
     },
     {
-      "cat": "world",
+      "cat": "tech",
       "source": "BBC News",
       "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
       "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
@@ -114,18 +128,25 @@
       "published": "2026-12-24T11:39:34+00:00"
     },
     {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Australian mainland set for first white Christmas in 20 years",
-      "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T11:29:05+00:00"
-    },
-    {
       "cat": "adx",
       "source": "Gulf News",
       "title": "ADNOC Drilling wins $1.2 billion contract to expand operations across five Abu Dhabi oilfields - Gulf News",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUHBNeFN2RmU5YkpBeGpnTUpqd2ptdklVbWEydFlnZGV1UHJVamRkZ0c0TTNlV0dOXzc0eDdlczFLbmllWXd3OVlwX1gxQlVIUlZ0ZmtGQnNMNjk3eG5nZWdDU09MZmx5MURiU1ZHWS0wWG9Wa3hxZUQwaWpKd28xYTVBRTNrcVU0a0kySGM1Yy02OUxFbkJmakt2ajRyc3V4TnRjaHA5UzlNejF2WkxDUGFxb0JkYnQtTGhtaUIzRGp6UTFOcC00eEhvcG84R0dvQVRiNWdSenPSAesBQVVfeXFMT2xscU1pbjAyMkN6NXN3SG9LZXQwUW9IMHdBSHhGNHBZcnBCcTVlMnpWUUlsNjhXdXdNVldYalFaVVpoMlI2UU1xeU5oa0pKSFBBZVVRMWlKQ0pkcTJTUFFReXVLakExdktUS3NGQmFPRmdzU2h1ZG8ta3pqTk1RanY2UzhpeFZWR2lJRWtsVXQtV0gzaVlwcXRlWERIWmVQNlhtVlI5d2IwWE5jMzZjOHIzbGpNUm1YMXZSbElJaDJ1X0FpLTJDRjhMMkh5RVVFWFFmdHJ3bTk0ZFRCdHFLTWd6X1JOWWRGQ3BwRQ?oc=5",
       "published": "2026-12-24T10:15:12+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "Wedding vows, kisses and jealousy: Inside OpenAI's bizarre AI experiment - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaEpKTzV1RlIwSnBmdWZsM0hIN1V2VWotaU91ZTBmbldvcTZFNVlCaEpxUktjZUNqR2lGalFEclBOVnJ6Z2VVdmhSZVNIZ3BBM0pkQUV6cFQxRWFRUTBKU0c5M0xoWk9SclJWdlZlSDRUYk9qM25YSVRodVpleF9CQ0lFUHBuTWNNckNZclZBZ3k1a3ZhUWVWVy1ET1dSUGszMjA1QVZsZU8tM1dqRWUtWTJ0ONIBwwFBVV95cUxPZ2NJQm1MelRjb0oxVnpXZi1jUmdaTVdGS0VPQUhmakNIZnYxcUptamI4aERtVXZCekdQS1N6cmstWng0RkxBTFlRUHRWbTNlempTeThvTGRaUm1ETjF3akc1U013VkZUVE9CNHJIVVhzZUlDSnZOMG9VelNvckQzdXEtMFFTX3o2RDdfN0VNMXF0OE16SnZxOWVVdjdtUVRQZlZCSmZMMVhjZmR3RTVqWVAzb2l1MlRhQ2p3UE1jN0Q4aGs?oc=5",
+      "published": "2026-12-24T09:25:13+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Khaleej Times",
+      "title": "3 privacy levels, permits required: UAE details new social event guidelines for creators - Khaleej Times",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNGdvRndzTjlJUUhWdy1VbGF6SlVzdVoyUWI2UjhRQlNvNXNWTGMtcjJGT25RVGt5UjMwZmNzcGs5a1NmU1dNc0R1MzdQNjg0b3VmelZWVTB4clRvdlk3NWVLSzM0SDJOXzBrYzliOTk1Y2hWdmdrNEtMdGtmTjdWRGQ5Nnd3RGhia0VXMVU0ZHDSAZgBQVVfeXFMTkRCNVJkajhCZjNvSjFzNWhNYW1ObDdaa0t6YVFnRkRjYjhMZUVDTm85czBtVkJIc3BVSVhsUlh1bjJhaEp6dE1EOW5Ob0NKZ2UxdlRRWTN2SmZsSXhlSW5ZeWdsNmUtZjhacURrREdUa1lkQ08tMU1TTXpISkI5X09SOHBOaWt0M0tRYU1BcENJcXQ5ZVM3V0k?oc=5",
+      "published": "2026-12-24T09:09:46+00:00"
     },
     {
       "cat": "uae",
@@ -248,13 +269,6 @@
     },
     {
       "cat": "uae",
-      "source": "Khaleej Times",
-      "title": "UAE firm announces Dh1 million aid after workers killed, injured in Sharjah crash - Khaleej Times",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQWdJSWtKS00yMS1xWGR4Y0FkTE00S1E3Q0FkNzUyRU1JbWZtX1hWcS0td2FoTktDOEkyQXRlZXhCLXQwaExuR01waXdtUl90OEM5SElJbEc5a1lTc0s3OTZnaThjQ0hfUER3Qkh6MHNsNEl5VE1vWGN2NWNCOC1UZkIwTldlVkNQUUs1cG8tdjJ4OHZSNHRiTWhpRTZoMkItNzJIV0VJT0NEbVFoS2dfQW5Cci1wYXEwSUE4aU5YMm_SAcgBQVVfeXFMT19LNTdpQlZQaTdYRWJWWUFfaWlGUllJM1NObmVKdGtpSlg0MTUxS3I1UUtZa3RMSzhMa2JNR08xU1o5Wmd1bVlxbUs0UXpOVDZoTWRsV2ZzdHpxOE1PeE9YZnhGM3l5ZmVZZ0pVT0FpeUlBd1h2SWkxN2hwbWQ1QUJ2SHBJRi16VWdydGxtQURCU191T0VtaWMtNGF2VHMxS3JoNUVaZU1vekNqc0NGNXlsU3RGUlBpTTdkdXVuQ2tPa0g0Zlkwb1g?oc=5",
-      "published": "2026-12-23T08:58:05+00:00"
-    },
-    {
-      "cat": "uae",
       "source": "Gulf News",
       "title": "Kashmir snow: Vande Bharat train's stunning winter run goes viral - Gulf News",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRXZuLXVUYzJQRjBCOEswU2F0dkMxcGIxdGZ5LUdtb1lYYzhZNk1maHFqTURwaVJKenk2elExWkJlUFhjQllXU3lqZTFNOTNKOXlrenI4R0R6OEZzSGZtOEFFSTRnWE5UTXVZbzQzUFUxSVVPZWJPdHJFNmE4S2VCV0o2Y3V6ZHhYQy1HZDN1Vm56aFY3QkNjOU9Ib3dGUlJ4bU5veEV5Rmw3NFM1d0VPTHh0Y9IByAFBVV95cUxQUDVQMjM4SndZXzhwUnU4LWotME44RlF6LWVtVjJpbEpFd2FrNHJXaEFmNFAybFM5Wm8wQjRDLUs2aGhFVk9HdlJ3dnJ5cVBwY1BnMVhNbENFazFxV3lRYy1HcXRkWW9qT0ZPZjBrWE5PM3U2NU5sQXJ0YUs4UGl3bEE3WnZCWWxRN1F6REtVYzZ5b1g5RmhpVGwyMmdPaFNTcjRja3Z6U3JWXzdyeXhob0I2UktuLUJJcjhpUjdhRVhjZWxCVDA0eA?oc=5",
@@ -275,25 +289,11 @@
       "published": "2026-12-23T02:53:07+00:00"
     },
     {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "Iranians killed in Iraq were Revolutionary Guards: report - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ0Q5SEdNV0x4Mk82QUd6c0Y4S0NBVkZyOUtqaHdOSG5TOUxPclNtdi14MkhfbFgzRmFDemcyUE5qZkcwaWF2Q1YwSDdmMkYyYVo3eXZHYWszYkRfcWRvX2ZsOE9wM21qbFRYeVFIQ2pvTFRad1FaWEFNdkVibVQxUlFLUWhWNFFGVTl0U3JkdkZUMktjVzBNMGQ4S0VPMXJfZ1HSAbQBQVVfeXFMT1JnUjlnaFg5NFJVVE9rNXB5bWpVZmwzWWFaT0hOUVpRS2pMcUdrODVyUzhWQm5hNjdXVGJGd1ltbTNIVWhaaWRhQldZeUIwekFONE9sb1dSenpBTWRRRjUza1RmZjZ4U090RHVZd1pQSmtMdUU1MlFPZVM5djRwcm4wWHJnX3RjaEtnUTMtcDZ5Q2JLbUhwU0ZtUE5JUGNxU1lpLWxnMXZidTd1MXd3NXZLZ29f?oc=5",
-      "published": "2026-12-23T01:15:33+00:00"
-    },
-    {
       "cat": "business",
       "source": "BBC News",
       "title": "Why TV prices are beating inflation",
       "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-23T00:01:37+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "Double catch: SpaceX makes spaceflight history with first full Starship recovery - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQlpzcVYzcW5HZGNmUHlUMjJUS05WUEhUUHpsNF9wbC1TQXZMYk45YmhSX0dJRy13bVUxQVpaOXJnQTRuSXc4V0NtcFk0LS1uM1lkMzgwWF85cnIxcWdSVHAzeU9wbXM0bUJwU0dTN3dZTFJuc3hHUW9VdHZENEF2RGtwMTZtZWltUlNoZ09tYUNVZWdkZDYxWS02cTNpS0kxeWw5ejBqeDdrUkhUd3RRVUNYXzg5TEpueGxuZ2J2T0vSAdABQVVfeXFMT3FGeG9sVWxBZWJaR256aG1qT2lKYzc2UkxOaVhYTE1PeGd0bVNOZ1NjZjAxTWVRTmhCd3gzQUNKb3J2YTk3Q2gtY3drV1Y2ZkxsU1dUYnh2cjNGYmtnUE9TWVlFMEd4V2k3SVdUSW9CcUlVMFBJb2I0S19zS1o1TUIzdU5hYlFLYjVkQU1sQXQ3eWxKMTgtOFdOZ3BFbXlQVlEtOTZuY0lHOUVKLUhmSENMSWlDNHIyNFBEWkhkYWVLalo2V0xVclE4X3lGMk1qWA?oc=5",
-      "published": "2026-12-22T23:59:52+00:00"
     },
     {
       "cat": "tech",
