@@ -1,6 +1,48 @@
 {
-  "updated_at": "2026-12-26T15:22:17.184551+00:00",
+  "updated_at": "2026-12-26T19:44:55.627997+00:00",
   "stories": [
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T19:03:59+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T18:27:47+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T18:18:43+00:00"
+    },
+    {
+      "cat": "business",
+      "source": "BBC News",
+      "title": "Boxing Day sales footfall down 11% year on year",
+      "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T18:08:04+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T16:48:08+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T16:14:23+00:00"
+    },
     {
       "cat": "world",
       "source": "BBC News",
@@ -18,21 +60,7 @@
     {
       "cat": "world",
       "source": "BBC News",
-      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T13:50:26+00:00"
-    },
-    {
-      "cat": "business",
-      "source": "BBC News",
-      "title": "Boxing Day sales off to steady start, early data suggests",
-      "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T13:45:48+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-26T13:05:14+00:00"
     },
@@ -58,6 +86,13 @@
       "published": "2026-12-26T07:05:51+00:00"
     },
     {
+      "cat": "uae",
+      "source": "Khaleej Times",
+      "title": "Saudi Arabia scraps tourist visas' profession requirement for GCC residents - Khaleej Times",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeTVxM2pZelF1clA2cDE0N1pvSFNmQjlzaUxpSUtMSUpoT3k3MU1PQ0xXMUREN1p6OG8yZEFZeGtWWVdlN09YaHJHODZ3VzczNTRCZDVsSjZxU0U0d2N0NHF6WFJnTFJSMVdSQW1SWGtnMlFwdHJlUG8zaVEtTTJrdTZYWDBXTkVNS1EzdWYzelVzelU4WnhTNlFUUDdpQW1ySENqVFlfQnhiOW1iMDdVUGUzX2s1QdIBvgFBVV95cUxNaWtlanB2YXJmNXltTzlaZ3docVhLQjFQd1JPRmJFZUd1aERrR3FyclFueW9mZzVFcEo2a0NSY3dVeGxTUEhCZ0dQZ0RHVVVTVHpFNnh2YllXQVA1S1RHUGplX05iWTB1ZXE0dWhnWHdadVptdklXU3M4dzBtQTZ3cVJJeWVYdnJOXzRKTmtuM1FsQldpQlFWVy1GNC1LRkU5YlhiLWlvTXY1bHhUZnRMMVZ3MGctN0VYRE10TjdB?oc=5",
+      "published": "2026-12-26T05:24:32+00:00"
+    },
+    {
       "cat": "world",
       "source": "BBC News",
       "title": "Japan's defence minister admits failures over soldier's death",
@@ -66,10 +101,24 @@
     },
     {
       "cat": "uae",
+      "source": "Gulf News",
+      "title": "How a 22-year-old Dubai resident is taking on travel booking giants - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbHBKUHZjcUpKMUhFR0lfeVpRd19CeWtEc0NWTGJKMGZJYngxV3ZVZDYzQXQzNXB2MWVrM3pCMVVxRXlQNUlld216bFFxUW5tOXVEWURHWnl4VTBqSThzVWdOYWdEclZzeFYtOUdHS3RtQnUzS3JDWEEwSzdmdUxIWXpmRnhqRGNEM0R1b3RWVFFiYnZ0blNKM2xWMm1WdG9GdFl6cW5MU0ZHa2JoalQwTjROVUlLeWdMOTdzN21OUWVRcHhN0gHXAUFVX3lxTFA5MGQ3TWtwb3E0STB0Mjd5T3Nvb2dmV1JwRHZOc3NiUmZoekFxNFBDanFadXFXLXdyQmk1ZFhldnM4MWt1NkZPTi1CUm9YVHU3MVZ4MTNIbU01bEdFVi1lV1Z4ajJ1cEhDZGtNckRuMWJ0aUtvcE9NMXJJUjMwbUdfa29tYVBIUG40dWVOdGxsQzZSclZsYkFMbUJZZWdDdVpPRHFkeE12M0RENUMxakN5QXZHRC14cVlEYXp4aDVueWMxN3ltOUlSLU9sM3UwNDEwRF8zUjFr?oc=5",
+      "published": "2026-12-26T04:00:00+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "Saudi Arabia extends tourist visa stay to 90 days, eases rules for GCC residents - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYjNTOVVsbUJzZjNoZElJN3IyYjZOei1vRmhUczhOeXNnTnJhd2s2RVYwcjRUQklUZThsX1hzMmhXU1lqSXJ1MDQ0UXJ1UXNlWjdCVlFuY3RDX0g1Zi0zdk0wSTBvTGxvcjA2NHlPY3JBZnUwSDJ3UDRnQ3B0d05Ub1lzektZcFRzTm5IbHBHaTJCWW1VTEYxUzRQdmhGb0xWclNUaEpMQ1UtYkNVb0ltTE1OUTJIMjlpVHBpMjVBQ25WZDJxdUdpWNIB3gFBVV95cUxQNzZORWh5d25hRXJ4TUtnbFZHRzBGYy1qZkMtejN4cFl5aTM5N2J5aXlJRTFXUlBMWGttQ1MwanJ0SkpoZF9DSmljamdLTTBPak9mRWN6TGZ2NllveFAwdmhfZVVKNjU5X19PVjBxZTA3VEFURHRwY1RrN0JzT3hJdnZGeTh2MzRIY2VMeVJUY0NaRGp5dVhMWlBETVo0eHRvTGdMa1BXckZ2Vk5EQWRnUjFJVTFYaVhjb284VGxPbXFOOThiWVRqbXdYc3VKTGVyZE54azl6M3pLa09wNWc?oc=5",
+      "published": "2026-12-26T03:22:41+00:00"
+    },
+    {
+      "cat": "uae",
       "source": "Khaleej Times",
-      "title": "Khaleej Times - Dubai News, UAE News, Gulf, News, Latest news, Arab news, Gulf News, Dubai Labour News - Khaleej Times",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5fYk8tWjBWRG9iZzVYQWtsRTQxaXpwVDY4OHVmV3ZDd055V2ptWVQzcURXVlN0WGFyUE4xdlFBYWxBcTQ?oc=5",
-      "published": "2026-12-26T02:15:17+00:00"
+      "title": "UAE petrol prices: Will fuel become cheaper in January 2027? - Khaleej Times",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZnZTQ0x4MjdlcmxPMFlSMnhkMzUyQ3ZYY3drbW9ucjluX3NNdFZVRlZtNW43VlE3azFDcDlSVF90UEZ2bzdLaXF2VnVGWEx2TXNvbm80V3R1Yl9LbFljZGFwQy1ka0xCLWlGd0RiS1JRNEpTR0Y2U2RHRmh2ZW42WG91dkRadGpYYWNhbHFqMmpzNG9Qd3hTeDBZQk7SAaQBQVVfeXFMUE92ZHg3VW5LUWdzWkV0MGNNOEcwdVp3WHdkd1dMQ3luWHh4cE9HWlJ0SDdkVVo3UjVHeC00ejBBYUJ6T3lLQXFKRzBWU0d4OUFHMldRX0xma2tUbzBMY2Nyci1odERwbUNYYktJTjJhcC1kZkJOMERtZ3lkejlQUUdsWGVzS3l0VmtaaUo0ZnpSNkRLMGY0NmF0ODdoNGFHdGFuaUY?oc=5",
+      "published": "2026-12-26T01:59:00+00:00"
     },
     {
       "cat": "tech",
@@ -121,13 +170,6 @@
       "published": "2026-12-25T16:18:07+00:00"
     },
     {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-      "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-25T16:09:00+00:00"
-    },
-    {
       "cat": "uae",
       "source": "Gulf News",
       "title": "Middle East war: 11 things UAE residents need to know today (Dec 25, 2026) - Gulf News",
@@ -142,23 +184,16 @@
       "published": "2026-12-25T14:03:22+00:00"
     },
     {
-      "cat": "world",
+      "cat": "business",
       "source": "BBC News",
       "title": "China warns of global economic chaos over US chip law",
       "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-25T14:01:20+00:00"
     },
     {
-      "cat": "adx",
-      "source": "Gulf News",
-      "title": "ADNOC L&S to buy four giant gas carriers in Dh1.93 billion fleet expansion - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSzdUR3JWSGFzQ29GM2RPZjdZdkV0b3V0VHRxMmxFeVV1bUo2NzJRSUJwNXlQSnF1Um96YzA1Q0ZCR2c3Qk16aVRtS1FpNzF6WlBMeGJmbmhJMFZ0TTdJOEw2WW40alJ3U2c1UzlabHYxZFB5U0NPRjRodG5lbi1QQjNmcWFobW45NEtfUU9hYTd1emhiQy1JeVFQc2NjMDExUTFsUjd1QmUwVkZ1UzdfZlRub3BfM1IwbTVlbFhB0gHQAUFVX3lxTE83b1VwYUNvdkdUcEpkWlp0b0lieThTelpKRllkbEk1RWV0TlJvcDV3ZEhHMTlMRTVwN3ZzaVV6M3Q0MHREVjQ5cGxrRUJLOGdUVUx6aVBlclVMVldmU2NSa0laTExBcjRFUDZkREY1S0Jqa2lBb3JLdnhLTjJGLUtDQmZRektKNnVMZFEwSFlGSGlkdHRLVXpsUzFjZ0ZRR0VjeWNpSWxrdDF1YmhYWGIzckVRZC1SbkJuNi1tUDVGNHZkc3VvblQ0eVhHY3ViQUc?oc=5",
-      "published": "2026-12-25T11:37:52+00:00"
-    },
-    {
       "cat": "uae",
       "source": "Khaleej Times",
-      "title": "Dubai mandates lease registration, shifts rental disputes to judges under new laws - Khaleej Times",
+      "title": "Dubai shifts rental disputes to judges, allows 90-day notice period for eviction - Khaleej Times",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQXJLMDhETFpSQjRGMXZaX3ZQaE9CWkNxTmxadUprSDloUGNqNFNiNjlRUTB1STZGS3BsTVBkaWJmT0JIWnVBeUVRbWhZTVhUR2ptd1VROE1hNklmcTBXNmh4NTcyRHVSdTlmb0FiZ0Y2cUN1YzNSMW92TnZvUGlHejFTWVlmdERuWl9kRVhrYl81OVRZdW1RUdIBoAFBVV95cUxONVR6S3pzQldRQkI1Uk1sQmcxMXRXVWl3YU9ReGdheHlQcDZqYm81ODVCSXpyUFdQY0h0X2dDd2I0VHJpMDVIMFNlUXBkcmYzUjNXV25sYmR1RTVpYnpTWGdRODM2YVdVVnplVzIxVnI0dnJUalVUUHlHZ0tGNGJzWjhfQTkyYkprVlEteGV4TjE5cU9taU9RcjFOODVMaGJ2?oc=5",
       "published": "2026-12-25T11:12:03+00:00"
     },
@@ -193,6 +228,13 @@
     {
       "cat": "uae",
       "source": "Gulf News",
+      "title": "UAE warns Emirati travellers against wearing valuables abroad - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV1RsUWJhdUw4U3hlSVlWRW5XTmZtMnBDbmdNS2xnYzVkZzZENV84Qm84cTQzQ1FQaWEwWjVBZkh5V2NQRnlJbE9lZktTcDEySkNUb0p6S3ZlVDV1R3p1TllVbTlSY2RuaFI3OURRb3FwNzBGVHhlaGdqS3AyNmRHcFhkVk44QVhvMWVUb0RCVUVpSDdmYXpWcTZDVU9PODVHMGViX3h2RTBHeE1PcXfSAcABQVVfeXFMTzNoYXhQWU1VUkpORFZTM09xMUZqMEhLTHYxbFhobFNHUkdUblZMUEJ3cTNCMDJLNmdtSHdKVXc5dktuOU1xYUwwRjZ3OUVWVXN4cE9ZbXUzV3JSVHNkZk56UHVRaGxQYjIxLVdNTTIzV3A4b2tZZ3VJSVRsVFhJM0FlWkszR29rMUphNlk5YTNyZmxHd2FrWWwxc3NtTHNLbVRGM2NnOFF5WUlOX2EtbjJJMVh0MHVpNzlOT0xkT09s?oc=5",
+      "published": "2026-12-25T09:23:11+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Gulf News",
       "title": "MS Dhoni eyes new Rs 400 million property purchase in India - Gulf News",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdUFMcEZiWkt0MHdSM2JkdXFlMUI0MjlPZl9NZ2gxU0h3dFI0RHJjd3owYXZPQUhzcUpaTExkWFlxRXpxMWl0YkhfNGZZS3BSV1B1dzBSLWg4ZUxHeUtaem91ZHA5akhkXy1oaWxiREFwZ25xTUZXdmRjMTlLZFpUUDFhT2x5bWMyazllMjI2cnRqZVdfV0FVRHcxazczd0nSAa8BQVVfeXFMTUhKUG8tSEpEWW5MS2t5R2VYbHE3WHdEbmxnOWx3T2hISXhWM3NrOXBuZjBnSXZaTmd4NWY1WnNyU3pFMHUyVjdPSXA3Q1F5a2tmdjBRbkZpMHNlZTFjRkxJamNCRnMxdlVtSXFRRFNONjhPVi1Xb05vU2JCVGpZZGVPTVE2bVhOdENLekc4QmVUaW5iaVdtNUZsVllTY0xXaDVGckVIbEhZXzM4TDhaYw?oc=5",
       "published": "2026-12-25T09:17:00+00:00"
@@ -212,46 +254,11 @@
       "published": "2026-12-25T04:06:14+00:00"
     },
     {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "Trump orders review of US companies moving white-collar jobs overseas - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWF80dVR6RGRVLXVLRnZtNVpWS0lLX0h4eGtzNWNLM29TcTBIUV95aTVtOVhGN3BCcElzOWJqUk5wNmZrMkdiM19UZGoyZXBFU1d0aDMtdzVaM3F3RmRTd1lpMzAwcS1hNXRkMVA3aXRya0FabHV4UXZBNnk4NXRxM3FtUVlHTW1ZQTJSWjhjWU9SMGk1WFh1elJYMWJzUnlqOUtFS1BheGdTdWhORWVMc3pEN0pXRVFS?oc=5",
-      "published": "2026-12-25T03:36:42+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "Imran Khan and Genelia D'Souza reunite in Adhure Hum Adhure Tum, 18 years after Jaane Tu Ya Jaane Na - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORTZuVkozNDlhUmJKdGc3NW1QNzdrWk9TZENub1JJWFlPRnFlVmM0WGpLWU5ZR1J3Wkc2bnpTVjBTOWpDNU1ydUlVaEZucnpmdFJnX2xzOVQ2a1lNWC03SGVuUnNMR1VYNFh3YnRKVlFhYUNkRndKZ1VIMC1kODN5ZGlBTjl5RUtOdS1ITnEtMEplZVZwbVAwaHdUZGNRWkREbmFuUjF1dTgwS1FQNUZyWksySGg0SnNhT21jM1cyYnN4eE1oQ3lQWFduZUNWSXZ6Sm9wOWRNSkU1RVBGZFHSAe4BQVVfeXFMTWd0emxVclZZSHFQSjIwYlJTRkU5bkNKdGd1NUpBMVRIbFZnWEFNNXRWVXFjbGMxYzVuT3V5ekpibkFDTmVsc3pxaEY1dm9TaEFaY2t3a1RYRmN6eDBRRllOR2pPenNkSEhzVWg0S2xBVmxLeC1qcGIxT0JDb1RBMWNjUkliUW9Zc05lOHZyWGpGY2d2Q0J2MUpTX2NVZnpleGRydGo4c1ZUZERMQ1RHM0lrZVRWZUVsb0NrRkNsNFpRemkteWN3SWlCc1RHdmhHalJaZ0FrcFJpdDlmcVV2eWszSVVHT09YMW9YbEVqdw?oc=5",
-      "published": "2026-12-25T02:52:29+00:00"
-    },
-    {
       "cat": "world",
       "source": "BBC News",
       "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
       "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-25T00:22:28+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "Iran claims 3 US drones downed in Gulf as tensions escalate - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRlhNSndGNkFaZllHQXpmVVd1d0tZWlZYWFNES00zOVV1Yk83MEs0RDVHeU9ETkliNTZONXN0ZnRXWDJhRzIzUW53OFQya25zQUI4UzQwQVB5NTJMa0lfRlFLQ0h1eTVXaVhZY09EV1NwdE5pLTN2NFBFV2ZUZkJuVl80ZkY4ZjB6MVVDQmlPTVAzV3F4QmVHY0dHOUNPVTNZaktYZldn0gG4AUFVX3lxTE0wcDhXanJqNWJlazdvVGJBcmlIUEJfTWJVZHpCSmgwSWdLRWJybXZSTEVkaG5VS21TX3M3SGZCdjk4U25TOGhRZG13X1RXcnJHTkwyQjRLcXhXaVlzaWxPeDNCcHktYnlyVjduR3FHWG1XSEFtZk1FbkpOdzBoZmVOeVA3VUN3R0lsOGZhZkJqVGk2ZlhXOTViYWd1cHJjdTNCaFFSOTU1blUyak1RM0VJcFBhMEh0dmo?oc=5",
-      "published": "2026-12-25T00:07:22+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "DR Congo floods kill at least 115 in Kinshasa",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T23:14:26+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-      "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T20:54:43+00:00"
     },
     {
       "cat": "business",
@@ -280,13 +287,6 @@
       "title": "US and China agree to extend trade truce by six months",
       "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-24T14:25:11+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "Sheikh Mohammed attends luncheon in Al Marmoom celebrating UAE’s world endurance championship victory - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVWlBM3N2bldxSFY5cTBmWUFmTkV3Y0VQR3otRGJmV1ZtbllMVnVXLUpsN3BabkNSWFFlMFFVRTFmM0JnOF9TUHZjZmhUbHA2VEVZNnJKaFkzTUlUZC1TWi1SaHk4bWI2NkY4dlF0QkFWRVliUTdtalZjNnI1NmZHc2dnVXA1UDE2aVNtUDdJZU1XR2xUd1EtNERXTGNpSmpuN214azlSbnMzN25faUdjWl9aRmhYc0ZEUzRYX056NFlJaFBiLWs1NVpsNGxhZml3V0NYUHRTb3BzUUNLUkNSNGVB0gH0AUFVX3lxTE05T2lGNmhCWmpmTXFuUk9rNlUwWDhFRGVSZEtoSlBKVFVWRExkcS0zMmQtTnJBbl8wdndnX0k1eVhIUW52dmJVT2RSdHpjWU1fUFhIMHRJYzR1eUZpaU9oQ3YtLW5IUnpIRGtVVTRQdEsyajFYVUVhTF9EU05BSDFBRWd2bGlhOFYzbkx3MkJjNkFhRG9MZm5mR05YU19tU3RUZEJKeENCdjNEbjZkTUs5RHg1aUZTT19ZUGU1MGdWYTgwVUUwUkZ2ejdlbjNDN1h0aFNVX1dYbTNjcnBDc2dGbGVMb1ZxMEIzbm1vUXRjOFp4NDM?oc=5",
-      "published": "2026-12-24T14:09:36+00:00"
     },
     {
       "cat": "business",
