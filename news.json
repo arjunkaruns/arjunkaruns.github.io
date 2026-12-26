@@ -1,12 +1,47 @@
 {
-  "updated_at": "2026-12-26T01:50:05.775025+00:00",
+  "updated_at": "2026-12-26T08:44:40.148460+00:00",
   "stories": [
     {
       "cat": "world",
       "source": "BBC News",
-      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T08:34:20+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T01:15:47+00:00"
+      "published": "2026-12-26T07:32:20+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Al Jazeera network banned from operating in Pakistan",
+      "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T07:05:51+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
+      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T05:23:39+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Japan's defence minister admits communication failures in soldier's death",
+      "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T05:10:00+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Khaleej Times",
+      "title": "Khaleej Times - Dubai News, UAE News, Gulf, News, Latest news, Arab news, Gulf News, Dubai Labour News - Khaleej Times",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5fYk8tWjBWRG9iZzVYQWtsRTQxaXpwVDY4OHVmV3ZDd055V2ptWVQzcURXVlN0WGFyUE4xdlFBYWxBcTQ?oc=5",
+      "published": "2026-12-26T02:15:17+00:00"
     },
     {
       "cat": "tech",
@@ -30,11 +65,39 @@
       "published": "2026-12-25T19:26:38+00:00"
     },
     {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "Pakistan withdraws Al Jazeera's permission to operate in the country - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNmRfWEZ1Q1VRLTJibnVHU1NvQXBLVmtaeHROc3ZqZTF4YVNwYU1hTTBmLWJKWnZWc3Y1SjAzOFRjaVJGSFJZb05IeWs4dDZCT1J5emEzUU41R21GZWVjLW4xd3dRQUFfT0EwLVBoR3FFTS15NjN4azZuSWdPajRoMFBqcDJYWmt0M19IWm1DYlpYY0ItZnVMVHIwcm1NM0JoXzJJUFctaWduelhHN094X3Fac2E5ODRqWUhaaNIB0gFBVV95cUxQYWpWcUwtLTl5M01fQVl0eXRza0JIQXZPb1djTkFyY1Z6OTNMd3QwUXFheXZaVTZ2Rkd1dE1UdkNRRHFxekhvY1hlR2sxUS1rXzllYmhXRnFCRUpjSkpaNFV0dk1kakM4bmZ3dkFiMHVKTHk3Y181V1V3OEZWRk1tdFpPMGo5bEtWMnBFUHVOal9yN3NNUC1nRzVlZ1gwVVpvVVRnaWFUVERsR25FSkFoOGJBc0lOSjlsVnpfa3FnSTJZdkMtSlBIbUsyYjNtaGZfTmc?oc=5",
+      "published": "2026-12-25T18:42:29+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Harry Potter fans and critics give their verdicts on new TV show",
+      "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-25T17:42:42+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Khaleej Times",
+      "title": "Death sentence, revoked passport: Can ex-PM Sheikh Hasina return to Bangladesh? - Khaleej Times",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSGNTV3dGOWZELVFLSDB0TG1QZjNGbUhHTHNBdEdkSGszZGtoRmNfZHpfUlhheE5TUFlVa2xoTUtzSGJPbnZnY29ZaWFYS05NQ1pQcjBneW9GQzB0OHlxVTdyOEUxVkoyelByZm1NVzlYLUFaLURLcHFtODk5ZURJU19zdE5oOFlEZ3cxeFlQYk9idklIN296SFc2MFFEVDV2ZnfSAaoBQVVfeXFMTURIcGxJdXFRODNMQTk1VjRnVzJfamQySHZOOHlRZWJ2TzY2dk93dmtEd0pyLS1JeENGaHpYUWZyVkNkaTZERWtnalNFbGNuczNwX3ptbVRMUUNWRGp6dzVkTlJvcHNZRHhDZXJkMFRNTVo1TkNKTmREaE9BWE10OGZrSmdDY1lUelZyaHVyUWhVQ2VKc1lvSnZVUmJINi1MVEtySWhod09waUE?oc=5",
+      "published": "2026-12-25T16:18:07+00:00"
+    },
+    {
       "cat": "world",
       "source": "BBC News",
       "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
       "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-25T16:09:00+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "Middle East war: 11 things UAE residents need to know today (Dec 25, 2026) - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV2FhUTZGWnY1WEFHUFo2VG1HMVJLMVkxLTFpeDUwQi1IbWo0RGRqRjBhdEtKS21jcVhIVUtEZ0hfelBDLUZyZ0RZNzlLV0s0bVNaWVFydTVBV2NBUlM0NmFnLWVzaHVnd3lJWnVUbUR1OGdsU0FFLUpzTUV0dDhpYUZSWjBnM0VGN3YyVGlqWVRDZUpwTVY1YVl3MHJCOVJsZmVFX3lZMHhld2_SAbsBQVVfeXFMUHRPS2JEYmtDZmNYZ3lIZHRyNUFqLW51VkNJQ19naEp2akNHb19DYUUzMHQwY1hHNTRLb2sxR082QmwzMkxrd2otcFowUElfc0JoejVndU1Ga3djZ1BIMnlyMThOcTFXZ2hNdVFXNHZ1SzMyVFA2bW9ZT01kd2dFOXpmZGpKcUdVdjYtaFFDODV2dlhiRURGNXdMRFBwaFJBVkoyZW5Xd2wxWVhSSWpyYXdoZkoxX0pYbkUxdw?oc=5",
+      "published": "2026-12-25T15:34:05+00:00"
     },
     {
       "cat": "uae",
@@ -95,6 +158,20 @@
     {
       "cat": "uae",
       "source": "Gulf News",
+      "title": "MS Dhoni eyes new Rs 400 million property purchase in India - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdUFMcEZiWkt0MHdSM2JkdXFlMUI0MjlPZl9NZ2gxU0h3dFI0RHJjd3owYXZPQUhzcUpaTExkWFlxRXpxMWl0YkhfNGZZS3BSV1B1dzBSLWg4ZUxHeUtaem91ZHA5akhkXy1oaWxiREFwZ25xTUZXdmRjMTlLZFpUUDFhT2x5bWMyazllMjI2cnRqZVdfV0FVRHcxazczd0nSAa8BQVVfeXFMTUhKUG8tSEpEWW5MS2t5R2VYbHE3WHdEbmxnOWx3T2hISXhWM3NrOXBuZjBnSXZaTmd4NWY1WnNyU3pFMHUyVjdPSXA3Q1F5a2tmdjBRbkZpMHNlZTFjRkxJamNCRnMxdlVtSXFRRFNONjhPVi1Xb05vU2JCVGpZZGVPTVE2bVhOdENLekc4QmVUaW5iaVdtNUZsVllTY0xXaDVGckVIbEhZXzM4TDhaYw?oc=5",
+      "published": "2026-12-25T09:17:00+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "King Day 1 worldwide box office: Shah Rukh Khan film nears Rs 1 billion, trails Ramayana, Drishyam 3 in India - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPeUk0Y05KOVl2QjM4WGhSNWtZSGlIeDVUZVdwT2RhWDVOMDItQnJIRXh6dFMzWTMzd255elFYQUFDTnpqMFROeEhCWXM3eFdFa0xzeWZfdGhydjFkb2dsM3BMbkJ0cGFPUFV4clkzWVpTQjI2UXpDNm9UWmQxbXpGOFdBTmRoelJvQVEzY0hhWWRrdXN1LS0wZUx1a293Wk5Gb0VPSXRsdERSX00tYmtKckRwaWkxcGtMWjJ4WTkyc21LYWp0OFN2SFVHbW9JTllxblZuVzBSMnZvemFVYVo3VWpkbi1yRzRE0gH4AUFVX3lxTE1ocWJXUFlXNGdMU3hxVnBhejJ1TmNmVGZxV3NaQ19yVGYtQWZGRlBsWURCNzJkN2gzbVpKTWhMSmtvTlIwdThzdzFkMGNnS1FvYy1ERGRKM19pbzRYMmhwWUxHYS1ZRHBINm5JbTRYXzdDSkVvZDEzMGJ0U1dGWTRsek8xZHJqU3AycENtckFhd0ZXT19hZEFpd3ZjLXQxWTBoQ2podkpXYmRhUEkyc2ctdE1SMU05c3o2U19iRWZDVlg3bnVXYnM4eUpESjhqRHl5Tnp2cVlPZUc5RWJnM3Q2SFhQLTdlbUF2cWJJRGFFdTdyZVhIUDR1?oc=5",
+      "published": "2026-12-25T05:21:40+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Gulf News",
       "title": "US winter storm disrupts Christmas travel: 7,338 flights delayed, 1,300 cancelled - Gulf News",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN3JFY0kzN3pLeW80ZlJ0WXRvemJOaG1KcFlQajhEZEFuS0M4LWtPMXkxa3c5OUtyV3RZWE93d3BtOERYYmFLTVRuZll2Z2NyUFVVRXl3bFh4Zlh3ODlyQURiNlJkMUFTUEcwdFRqTkhNRF9LRXFpaC1SZUl2bUhSY0kyWWtDYmxISHNOb25tQWQzUVlUN0NzdC1KZkRYMllGZ3gtNlhxNWVIclMxUmhKS2xHUldCQW5jMG9zR2xCVE81YzjSAdYBQVVfeXFMTzBFYnl1Vm5kRWxpcEg4U3d1d0pPQ0JOcnhKZ2JQUk9IV3VkbVo1OFFaUk1hS1R2cTdRdmZLenpTUEZOWGY0eDhybDlqa1NMTDg0bERfM05HSUVuR29ZTWJIOWR4eWZudUpSMXJKZm9ZSVZfc3VWR2s3bFpMRE56eFNESjhEVHliOUxqbFVJZ3gzSG5zcWJUWGgwM0VKUW1ubnhSTDdrQTEyb043d0JQUEctNzlaODFFLW1sN0FLdzJPZFoySEwzNFRvazhpVVVNemZLWEh2Zw?oc=5",
       "published": "2026-12-25T04:06:14+00:00"
@@ -130,23 +207,9 @@
     {
       "cat": "world",
       "source": "BBC News",
-      "title": "Australian mainland set for first white Christmas in 20 years",
-      "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T23:45:25+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
       "title": "DR Congo floods kill at least 115 in Kinshasa",
       "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-24T23:14:26+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
-      "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T22:55:49+00:00"
     },
     {
       "cat": "world",
@@ -156,25 +219,11 @@
       "published": "2026-12-24T20:54:43+00:00"
     },
     {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
-      "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T19:53:56+00:00"
-    },
-    {
-      "cat": "world",
+      "cat": "business",
       "source": "BBC News",
       "title": "Demand for cash jumps in Canada after cyber-attack warning",
       "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-24T19:16:27+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Belgium's king uses Christmas message to call for end to political crisis",
-      "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T16:58:08+00:00"
     },
     {
       "cat": "world",
@@ -240,60 +289,18 @@
       "published": "2026-12-24T11:39:34+00:00"
     },
     {
-      "cat": "adx",
-      "source": "Gulf News",
-      "title": "ADNOC Drilling wins $1.2 billion contract to expand operations across five Abu Dhabi oilfields - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUHBNeFN2RmU5YkpBeGpnTUpqd2ptdklVbWEydFlnZGV1UHJVamRkZ0c0TTNlV0dOXzc0eDdlczFLbmllWXd3OVlwX1gxQlVIUlZ0ZmtGQnNMNjk3eG5nZWdDU09MZmx5MURiU1ZHWS0wWG9Wa3hxZUQwaWpKd28xYTVBRTNrcVU0a0kySGM1Yy02OUxFbkJmakt2ajRyc3V4TnRjaHA5UzlNejF2WkxDUGFxb0JkYnQtTGhtaUIzRGp6UTFOcC00eEhvcG84R0dvQVRiNWdSenPSAesBQVVfeXFMT2xscU1pbjAyMkN6NXN3SG9LZXQwUW9IMHdBSHhGNHBZcnBCcTVlMnpWUUlsNjhXdXdNVldYalFaVVpoMlI2UU1xeU5oa0pKSFBBZVVRMWlKQ0pkcTJTUFFReXVLakExdktUS3NGQmFPRmdzU2h1ZG8ta3pqTk1RanY2UzhpeFZWR2lJRWtsVXQtV0gzaVlwcXRlWERIWmVQNlhtVlI5d2IwWE5jMzZjOHIzbGpNUm1YMXZSbElJaDJ1X0FpLTJDRjhMMkh5RVVFWFFmdHJ3bTk0ZFRCdHFLTWd6X1JOWWRGQ3BwRQ?oc=5",
-      "published": "2026-12-24T10:15:12+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "Nearly 11,000 Indians face removal from Canada - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQjFmV2ZWdWtuWGpPZF9WSDA0WVdNSF94WGtUOVRPR281a1drVmY5Z3c5TWZyZGhsUkZaRHJxSS1BQ1lXSGYzR25JLVRWcEdNY2xQOHBMVUVhSjhHbFpGaFhoay1MOTh1Yy1UMWIyNFJ4bk5XdmRhZHhCREtVeGp1NjRWRzQ1eHFvZGwwWFNpMzRYLWZUOTE5NkY5MNIBsAFBVV95cUxPV2RBbGNfXzdHdTRkeElBVHFzY3VhLWlaazB2c3RpTXdFejRuYWxCWF8zQU5NRlpxMGxvWEFHbHRkVUZRTTc2ajVQMVY5c25WSVRVUTEzWlJzMWNHamVqNHhTdE8zOHcxNmZYdS1hczlIQjdIV05KQlVCVWpYN21LR0pGVzlCNUk5NHIzY05Ub291NnVZbDVBZFhTUEVsZ0hudloybmNXbEhpM2pGengxYg?oc=5",
-      "published": "2026-12-24T08:03:19+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "King box office day 1: Shah Rukh Khan's film off to faster start than Dhurandhar - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeU9pZTNxUERMTXVPWkRibTJTQTVPYW9SVFVvc2VOVDg2dW9kOF9uMXpIZkpYVk9PWWtBMmhpdTl5TExzendvV0FWUjlnVl9sMGdFS2V1SXVRYllIX01FLTdUSHZwTVNUcmNOeVkwTWRnUnlHSUxzcVZVWW93aFQ4ZzVLdk1kQUE5WVJ4ZWNzdGhGMFdic1l6cDR6M2VaeXhxM3RFMXVSLTAxN08wajVBZzFXQTVpU25TRmtkWVFQMkJ3bU3SAdMBQVVfeXFMTWdPdDFOdXBjdTI5V21ISmhrTW9tNndQZ18weUVlR2NjdUNUektpdWhWUUZPY3k2VXJ5bGlTaHprSzR6TlpHT2dZcjBnRlRPV2ZJMkRpbjVZOWRtMVU4ZDJya3lVNHlyTVluaExrNFFhZVc3X0xmZHpNVXZuWkdpTG5kMnVwNkluZG5udWZ4RjZjd25OeFJSb3V6NjF1ZEVrOXlNa1VDQjY1SGx0dUVjbnB4b2toS0ZPQ3dFUHpiejhmeUI0MU1MUktyajNIUl9iSlNldw?oc=5",
-      "published": "2026-12-24T07:57:22+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "iPhone 20 leaks: Release date, price, design and what happened to iPhone 19 - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSmhBS1ZydEFWM3RITGgzck8teklqZmpRcm9UWGY3b0N1VExhT0Rhb000Szl3MGNHSVZ2a1lnOWxyY096bHp0WjlVbXVtX203VnZzV2tmdm5zSHU5NUhNdFN4c1dNN2ZjU0hteDkyX1hmdXFYMmRoRjI5Sm5EWF81ajhDeU1HMUw1d3pCUUV5cVNud3F0SkVnR0JhWHJhaDlJWGRJbGJlM3gyMVcyOHpZOFZqRDZJMmPSAccBQVVfeXFMT2JhUXh0bWo1LXhrM3JkTE1oZHhfQUR2WFExblVxYjlnU3djQkxqeHhXb3BDdDBTMmcxSUxCVkYybUJ6cUJBVDJZXzJ2UDM0Zy0tV2ZCY2ZZLXU0eGM5R19jUVZPWEVTbkdIcGo1WFhhRjhtSnNCREhIVk9IZUNoZzdHMkg4RFhRVGtJMFJlSGZhZXh0U2dlcFgyOVZTUEwyRlQ2T0ZXS0hRVU1KQm1wS1d0LS0xZmNPbEgxMlRjZ045UThkQzA2Yw?oc=5",
-      "published": "2026-12-24T06:44:54+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "Avengers: Doomsday director Joe Russo faces backlash for saying MCU appeals to '10-year-old in us' - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaV9DNzc3YmNxNVd6Z2RIQmlsRS11dFJ0NmF3T2xYTHBseFFDMXJUWVBFM0ZIYW12bURoRl9LdzA3bDQxTVRqOTgtbFJ2NHdNYVFtUGpxaHMxT0g4WTFGUDFHaVhkWW5CSFF0TTNad3BWWkNUU2gxSnJzZDJSZm1ucUNLNkxNOUprdE9maExYdGhTaWp4aUw3YjY1NVVEQVhKa1VXM29RWDhYS3dvaVo0aG44Z0UxQVRyQU42TVA0NGF0d2FMNThKLXZ6bG1lbGZoQi1lRk1NbnpZUdIB6gFBVV95cUxPTTRKVjBnWnpHbFluUTh0VktENF8zNnhwTXc3RWFrM0ZkTTFHSnkwOU05SVp6RWtsTXFUTXd2QVRfSHlPMzlLdFEzdk1BeDNXRVNvaWNJN2hjclFDYm5NdmtqSVJ6UWhTZktTQTVxNDhTT2xfdlJ2d1pJY25yckl6X2stZzduaHpYZG1FeFVPVU9ZRS1wQUQ5UE1uNHgtSEFCTTg5dEh0YkFYbzZRUjN0MDlUUGdVM3VVeXlFVnFwLWg3aHhfeFhDWkZKSGozMWhIdnJpTGhBNklZTVJUUXpHc2lSZjRnTGRVN2c?oc=5",
-      "published": "2026-12-24T04:33:42+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "King movie review UAE: Shah Rukh Khan is dishy, Suhana Khan tries hard, but this bloated spectacle lacks substance - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPSXhyX0xMb2xzV2FkUTZScXN3bGVjTjdHSDkyc2Y3Y2hsdFpuWW94SE9BNEdYaUdZdmp2aFluVzZ6aVkwaDd3UnFkc2l3THV4RWJ1WkFfNGhmRTdxd0RvSGxSZVQ3UzFTbFN4dEhwczVjbEcxMmF2dEFqMjlGTTB6OGN4N2ZOU2RDeVVNUXg4UmVfUk5jV0FsQlF2RXZYQnFlYnpJQWhYOHRqcVRQQTVEN05idm1TUDFlOWNDZG1McWIxRmFsNW95RldzT0d5Yl9GU2hzaTBsOXdMMUFVcWZWcGx2VV9vZnhYNzB6SXc3MNIB_wFBVV95cUxOY0VodVZ2bVE0RWo5NFZsRnE0ZFdJRnNSdlYyekhlVG1HNEVnVDNwS1hIb3ZLMjhXMFVuTXhfbndKNWNDTDkyX1NBS2JfS1pGYi1Qa0hILWJvYk1xN1RRX0w4azhaQjJmM2dvQlhMaGRIV1JBUHM3MlZWSU1vM2VnV3RZUXQyY2ZWV3FzaGtrWHktZXNnSkhFNWVYTnFraktpNlZLZFM1S2NLM1lMZU0yVDZPZG0tQkIwT1hId3UydTVSNmE5a0dYM2xsQTR2Uzh2ellOQlFyOFM2X2hrOHBsQWF4b1FCeTdscEdDbUdPNmQ4RVJ5SGNxbzB3Tjlrckk?oc=5",
-      "published": "2026-12-24T04:14:30+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "Chinmayi Sripaada calls out Anil Kapoor for not speaking English with Tamil actors: 'Lacking in social graces' - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTjZ4MWJuaWVGOUttS2ZkamZxemZkU3A2MzZlNDZpT0k2MXZBM1FkZDJnY0NxZDMzS1FOYkVQSXJWTUx6LU9DaUZYaEY4Qy1UTGNnenc5UmRTOG5nT19lY1Q0Y09LYkxOSWhjcTZ2RURMSnFfZ0pEejlYdzAwTXVHUjV3MG1IcWlJTUVQRmlXVkQ2cWM1Vk4xWHFRWlFxMTNQTHpneDFsRVhhTDBHbnJzN19pUmJfVl8zMFVGRVB3NXhvOGk5eWRaMDJlRHUxb3RQMDRwa19lWVR4dEczUXFFcXZEdDVOX0lYSWfSAfoBQVVfeXFMT1FnQjFxUGhfd2NjNHRuWklWRnZNRXg5bG41TDV2LUFLb3VHbWNIdTBXT1k3R1B2NEJxZWFKTGFOZ3d3NUhQZ25SX1J1ZDdDU3l1QlVuOFdsVjBVaG1VYUh0Y1RxZng4NXE2MUJ2SjJNVFlVNnNkTUxLUHU5NEpJZVdseXlrcTFSY2JRS2l0RXVWbUtxazVNSHB0b2dsU2N6Z2FRNF9vanVzd0RpWWNQUHJxWVhvM1pUN3VkbGZYS2ZUYWtGanhnYkJJYlhBb1R5ZXdzaXRrbk9rTHRKdWphZ1FERkx6UGxLWFQ1Z09zM0RnNkpDNmpjSnJoZw?oc=5",
-      "published": "2026-12-24T03:49:59+00:00"
-    },
-    {
       "cat": "business",
       "source": "BBC News",
       "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
       "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-24T03:20:17+00:00"
+    },
+    {
+      "cat": "adx",
+      "source": "BeInCrypto",
+      "title": "Abu Dhabi Opens Crypto ETF Market to Grayscale, But Investors Face Familiar Trade-Offs - BeInCrypto",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ORXlZMXAwdTl4cHIyX0s1dnF6ZzRlc2E5SGlaZl9NYkl3NlQ0U2V5SnFXRWh1QmhXWm5paUhRTElmV2dlNWdvanVQd3pCVDIySnlkdERjSFhtUFV1eTZkNlgxUmpmMTZNTVE?oc=5",
+      "published": "2026-12-23T18:52:38+00:00"
     },
     {
       "cat": "business",
