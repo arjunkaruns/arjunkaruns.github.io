@@ -1,26 +1,40 @@
 {
-  "updated_at": "2026-12-26T19:44:55.627997+00:00",
+  "updated_at": "2026-12-26T23:07:14.466872+00:00",
   "stories": [
     {
       "cat": "world",
       "source": "BBC News",
-      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T19:03:59+00:00"
+      "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T23:03:13+00:00"
     },
     {
       "cat": "world",
       "source": "BBC News",
-      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T18:27:47+00:00"
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T21:38:10+00:00"
     },
     {
       "cat": "world",
       "source": "BBC News",
       "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
       "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T18:18:43+00:00"
+      "published": "2026-12-26T20:45:16+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "US repositions 19 tanker planes to Florida as Cuba tensions escalate - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcEhvOGp0LXdpeThKeFdzYnJKOHV5ck1SaDFQcFRZN2RpeEd1SGI4YTNJMnZyVUpTU25PT2FBaFc2QWtyQ2VkdWxKOTd3S3NUdTlzd3dVWmpWV1pETHAwR2RJWFNTWExycnlwVjBrSDE0bnoySzU5c3JuRXMzUWFuRVFwU0RTOGVDajBjMnJpYTZGRTJVbmd5Tm5sSGRLWjFQMUxVVzZkT1BHY0xLRGp3TTRUcXVTWE3SAcoBQVVfeXFMTTNJMlY2ZTRReF9MWXh4R09WS0VGOGM5Q1NfeWlDLTNOVURhYTd0cmNlc3p1NU9WNWRqVEpDbmVfWGpTVkRCVEd4c0tDWERIUDJjTjBFaGt1VDRGdktWQ0pJWnFwNjBHLWk3VXhfcVBRRkZZVEtyM3VqUDRNMzlDQjJPcW90UE14ci1fTXo2bmJuODdKMk85U0xMeUFCSGtlaUs3Z3VtT2M0bTlxY21Ma1U3dFhMc2VWaGI3VGZJOXpQNF9RSTNhQ2JNdw?oc=5",
+      "published": "2026-12-26T19:28:54+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T19:03:59+00:00"
     },
     {
       "cat": "business",
@@ -102,6 +116,13 @@
     {
       "cat": "uae",
       "source": "Gulf News",
+      "title": "Khabib Nurmagomedov breaks silence on divorce rumours - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTTgzWGFHaDNOSC1jTnVnTkpTNkdOVXp2dzlIWlh0NkNzUGFRWnpkNE9lODRJWGgzbzhGM0dSdDF0UGxoZXhjek1ZbVZWdXcyTnJYcWdLNmVuQWpjdU8xVkNrVVl1MUtERUxGWkh5cFhMMzg3VUxKQ3dGSFN1ZW15Z1VRb3hZRk5hQk44QzBobUsyaDEzT19V0gGnAUFVX3lxTE1zZU1yVnNiQVd5VWM4b2xuUVJpTThZMU9BU011MER2RGZEc2YwbnZ2ZV9UYm5Fa0V0SGFkaVYzZUM1VV9aZ3FpZXBoblFkejhFcDhVUjhRQjNWMFkyd0dsZFg5RS1KRkNaYkxaRnRyNWZnRDhMZ0ZsaTg3cjY1QW5jQURaTVdKNlotZExtYl9zUVZYdHkzU2VVSmVVUHVNVS01dEJSbU1B?oc=5",
+      "published": "2026-12-26T04:37:00+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Gulf News",
       "title": "How a 22-year-old Dubai resident is taking on travel booking giants - Gulf News",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbHBKUHZjcUpKMUhFR0lfeVpRd19CeWtEc0NWTGJKMGZJYngxV3ZVZDYzQXQzNXB2MWVrM3pCMVVxRXlQNUlld216bFFxUW5tOXVEWURHWnl4VTBqSThzVWdOYWdEclZzeFYtOUdHS3RtQnUzS3JDWEEwSzdmdUxIWXpmRnhqRGNEM0R1b3RWVFFiYnZ0blNKM2xWMm1WdG9GdFl6cW5MU0ZHa2JoalQwTjROVUlLeWdMOTdzN21OUWVRcHhN0gHXAUFVX3lxTFA5MGQ3TWtwb3E0STB0Mjd5T3Nvb2dmV1JwRHZOc3NiUmZoekFxNFBDanFadXFXLXdyQmk1ZFhldnM4MWt1NkZPTi1CUm9YVHU3MVZ4MTNIbU01bEdFVi1lV1Z4ajJ1cEhDZGtNckRuMWJ0aUtvcE9NMXJJUjMwbUdfa29tYVBIUG40dWVOdGxsQzZSclZsYkFMbUJZZWdDdVpPRHFkeE12M0RENUMxakN5QXZHRC14cVlEYXp4aDVueWMxN3ltOUlSLU9sM3UwNDEwRF8zUjFr?oc=5",
       "published": "2026-12-26T04:00:00+00:00"
@@ -112,6 +133,13 @@
       "title": "Saudi Arabia extends tourist visa stay to 90 days, eases rules for GCC residents - Gulf News",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYjNTOVVsbUJzZjNoZElJN3IyYjZOei1vRmhUczhOeXNnTnJhd2s2RVYwcjRUQklUZThsX1hzMmhXU1lqSXJ1MDQ0UXJ1UXNlWjdCVlFuY3RDX0g1Zi0zdk0wSTBvTGxvcjA2NHlPY3JBZnUwSDJ3UDRnQ3B0d05Ub1lzektZcFRzTm5IbHBHaTJCWW1VTEYxUzRQdmhGb0xWclNUaEpMQ1UtYkNVb0ltTE1OUTJIMjlpVHBpMjVBQ25WZDJxdUdpWNIB3gFBVV95cUxQNzZORWh5d25hRXJ4TUtnbFZHRzBGYy1qZkMtejN4cFl5aTM5N2J5aXlJRTFXUlBMWGttQ1MwanJ0SkpoZF9DSmljamdLTTBPak9mRWN6TGZ2NllveFAwdmhfZVVKNjU5X19PVjBxZTA3VEFURHRwY1RrN0JzT3hJdnZGeTh2MzRIY2VMeVJUY0NaRGp5dVhMWlBETVo0eHRvTGdMa1BXckZ2Vk5EQWRnUjFJVTFYaVhjb284VGxPbXFOOThiWVRqbXdYc3VKTGVyZE54azl6M3pLa09wNWc?oc=5",
       "published": "2026-12-26T03:22:41+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "Unaccustomed Earth Netflix review: Siddharth sears, Freida Pinto blisters in diluted Jhumpa Lahiri tale - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdUpLUjROYkJtdzFKUWZUUjVMZ2JKbHRLZWM5bHAyUGhseTJEbnZoQU9rOGZDaDNZckxNMUhvQ0JHR1RHd1dkUE1tNW1od1ZZM2wyek52MklvT0tYdi1mN25HMUx2cl9LSWFfeFpCSy1JOXJBT0tSRWN4NnJ2S1NEN0xlRnFGYmFveDRTb2tCcl9BQmxuMFBQeWV5NDRabjlnQUJQRFBJSmROMmZia1lBSmxaWG5TZVI0bl94bzRNcVVuMW5JQTJTYkRJem5CVGg2NkFwUlBqeTlySEV1ZXRuV0RR0gHyAUFVX3lxTE9feEtoRG51V2ZCbVVKamlXV19zTFIyWjY1OTZzTVZXek9QN1c4Zy0xd0YyZFlGWmJCQm9aTmNpR1ExZVNSVGtNSWhKSHlheUVwTXNFOG11SUY1Z1pOanoxaWtsLWlEUGZUTWhzYVFQVjBmYzVYV09fczJQN0tRQjlLaFM5WEtJcklPUmNwd3lsYzhtTTFybzJIdGxnVHVTRnpWeUJrRWYtMVhWaXFoZDBoeEZGQUZubl9zSWFZQ0ZpaFFadk40YW1taDBQTS1sbU5TVjdQZ3BaUWowS0w4QVRSOGk5UnNQSmx6WktXTXRLZXln?oc=5",
+      "published": "2026-12-26T03:00:00+00:00"
     },
     {
       "cat": "uae",
@@ -150,20 +178,6 @@
     },
     {
       "cat": "uae",
-      "source": "Gulf News",
-      "title": "Pakistan withdraws Al Jazeera's permission to operate in the country - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNmRfWEZ1Q1VRLTJibnVHU1NvQXBLVmtaeHROc3ZqZTF4YVNwYU1hTTBmLWJKWnZWc3Y1SjAzOFRjaVJGSFJZb05IeWs4dDZCT1J5emEzUU41R21GZWVjLW4xd3dRQUFfT0EwLVBoR3FFTS15NjN4azZuSWdPajRoMFBqcDJYWmt0M19IWm1DYlpYY0ItZnVMVHIwcm1NM0JoXzJJUFctaWduelhHN094X3Fac2E5ODRqWUhaaNIB0gFBVV95cUxQYWpWcUwtLTl5M01fQVl0eXRza0JIQXZPb1djTkFyY1Z6OTNMd3QwUXFheXZaVTZ2Rkd1dE1UdkNRRHFxekhvY1hlR2sxUS1rXzllYmhXRnFCRUpjSkpaNFV0dk1kakM4bmZ3dkFiMHVKTHk3Y181V1V3OEZWRk1tdFpPMGo5bEtWMnBFUHVOal9yN3NNUC1nRzVlZ1gwVVpvVVRnaWFUVERsR25FSkFoOGJBc0lOSjlsVnpfa3FnSTJZdkMtSlBIbUsyYjNtaGZfTmc?oc=5",
-      "published": "2026-12-25T18:42:29+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Harry Potter fans and critics give their verdicts on new TV show",
-      "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-25T17:42:42+00:00"
-    },
-    {
-      "cat": "uae",
       "source": "Khaleej Times",
       "title": "Death sentence, revoked passport: Can ex-PM Sheikh Hasina return to Bangladesh? - Khaleej Times",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSGNTV3dGOWZELVFLSDB0TG1QZjNGbUhHTHNBdEdkSGszZGtoRmNfZHpfUlhheE5TUFlVa2xoTUtzSGJPbnZnY29ZaWFYS05NQ1pQcjBneW9GQzB0OHlxVTdyOEUxVkoyelByZm1NVzlYLUFaLURLcHFtODk5ZURJU19zdE5oOFlEZ3cxeFlQYk9idklIN296SFc2MFFEVDV2ZnfSAaoBQVVfeXFMTURIcGxJdXFRODNMQTk1VjRnVzJfamQySHZOOHlRZWJ2TzY2dk93dmtEd0pyLS1JeENGaHpYUWZyVkNkaTZERWtnalNFbGNuczNwX3ptbVRMUUNWRGp6dzVkTlJvcHNZRHhDZXJkMFRNTVo1TkNKTmREaE9BWE10OGZrSmdDY1lUelZyaHVyUWhVQ2VKc1lvSnZVUmJINi1MVEtySWhod09waUE?oc=5",
@@ -177,25 +191,11 @@
       "published": "2026-12-25T15:34:05+00:00"
     },
     {
-      "cat": "uae",
-      "source": "Khaleej Times",
-      "title": "Watch: Abu Dhabi Police warn of Dh400 fine for tailgating, misuse of overtaking lane - Khaleej Times",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVHNNdVFvMUItZl8zRXNSMjZvZ1BFNThrTFZuWU83T1FtdVpEM1lXamVDek9wQUVvdVJCcTFGR0FPSjh6QVFsQWx0TDdEX2lhQTV2cXRoSm5pNXB4ZUEwbGhmZmJENzBfY2VfSGNBRjV5UGdGcktqYmw0eDM2SWZvc0ZuVFZkdGpLTDN0ODVLalFWVl85U0ZBUV9UN0xMc1HSAacBQVVfeXFMTk4tLU5IZHl3QnNVc1dHLTNJWWJrZFZVcDRwT1h1WmhOcVQxRzBnUUxuTGdNRnZvSTNjYjlJemZ2NHM3dkZvaFJHQktPRkFaS3B2VFVhMVU3ckRhdC1zdGs2ckRuRHdzTTFhblNsbFpwSVRFeWpRX3d1MjVnN0xmSWRyQ3poNzA3MkQ1bHMyOVpzQmtHaTdLS3VwUm1yeGVfRWx4NEhyV1k?oc=5",
-      "published": "2026-12-25T14:03:22+00:00"
-    },
-    {
       "cat": "business",
       "source": "BBC News",
       "title": "China warns of global economic chaos over US chip law",
       "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-25T14:01:20+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Khaleej Times",
-      "title": "Dubai shifts rental disputes to judges, allows 90-day notice period for eviction - Khaleej Times",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQXJLMDhETFpSQjRGMXZaX3ZQaE9CWkNxTmxadUprSDloUGNqNFNiNjlRUTB1STZGS3BsTVBkaWJmT0JIWnVBeUVRbWhZTVhUR2ptd1VROE1hNklmcTBXNmh4NTcyRHVSdTlmb0FiZ0Y2cUN1YzNSMW92TnZvUGlHejFTWVlmdERuWl9kRVhrYl81OVRZdW1RUdIBoAFBVV95cUxONVR6S3pzQldRQkI1Uk1sQmcxMXRXVWl3YU9ReGdheHlQcDZqYm81ODVCSXpyUFdQY0h0X2dDd2I0VHJpMDVIMFNlUXBkcmYzUjNXV25sYmR1RTVpYnpTWGdRODM2YVdVVnplVzIxVnI0dnJUalVUUHlHZ0tGNGJzWjhfQTkyYkprVlEteGV4TjE5cU9taU9RcjFOODVMaGJ2?oc=5",
-      "published": "2026-12-25T11:12:03+00:00"
     },
     {
       "cat": "uae",
@@ -220,10 +220,17 @@
     },
     {
       "cat": "uae",
-      "source": "Khaleej Times",
-      "title": "'I wish her every success': UAE's Lana Nusseibeh congratulates interim UN chief - Khaleej Times",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZnNOTm5MS0pHV3VYb3ZhRnZEc1RnTGoyV0Vlc3NpNXFPb2JNN24wYU5BM3NvWC1wVzFfOElzQl8wU3VEanZfbnpNNnhranlFZzZMbWxLXzVKcTJ6anRpQlU2MTdaSkZWUDlUTXgtdWxXRUV5LUVrNDRqT1VYNUxvSTdwN1Q4WjVLdHdzNHktMmJ4TG1MSVBOMUR3ejZCa0M2Smh2RkZneW43V0s0TVMw0gG3AUFVX3lxTE9XQkk0VkRqUm1qTDZudFE0dkZQUDk0eUgxM1p6SXFQZE1iOWRjSWdtUEhYTXVQNDJXTmtmOVhtZi14VmpKdGlNdHlVbkxkWUlXVUZpaE9sNGJSV0JySGVoSkhsNWNtZjdrN1Vwak1WUi1HdWhoZmJGNk5wMGtjc1laVlNHcGI1MHFreEZkcGl3UV9MNklCQlhyajlITGhHeGRueXhoQ1U0Si1zcS1SZVZuTnliekluZw?oc=5",
-      "published": "2026-12-25T09:44:30+00:00"
+      "source": "Gulf News",
+      "title": "UAE in January 2027: 9 new rules, important dates and updates to know - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMHUxdkRXZUVCRWEyVkJtTmtScVpWNlY4SDZ2NUJKVjJhRDdZZHd0dmpnSEFocEt1dS1ZcmFkT2t0QjlFMnRHckNwUVRUX0t3b2FVOHRTalh0QUliRWJKeXR5QkRWRGxTcWR0Umlhdk00QjJhOHJ6TmJJaTdpbElzYmRQb1ZtOE9uMGFBWmVGRFQycUhOMHpXZm5rYndhck5SUXVWN2FoM3LSAbsBQVVfeXFMTi02RVZKRFlScDkxU0I4a0tUbnE2b2hyVjJlNzBUUEtDSExxYl9YQkxMbWkwTnpDa2lIWHpjQWFZcC05T2ZXamhuUFd4NmtVOGtmenV4dzFiYVdvdEVvYmtZbXpsbHIzV1ZNOUtvaGNGdnFkRW9QMmJGelAyZTRNSlhINWk4ODNTb09rMHo0RllFQ3ZSTjRGS0dfTV9KSDVxY3NHcUZOUk4wZm5acUQ4eWNRT3h5bTduYkVnQQ?oc=5",
+      "published": "2026-12-25T09:58:27+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "Christmas 2026: How Rihanna, Kim Kardashian, Jessica Alba and other stars celebrated - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRWFrS2thbkh0aDN6TnMzd1dwMlA5WmdnQVloMklyaFctVFRvM3F0UldYcmNuUlJ6RTlrVi1VUmFNd01xX0dpdjJOaFBLMWtjVlh5R3dsMGZYbVlnclFVdDBjbFB1YUZEZ0lOTzkxNEhMb0ZGR0c3U2hTbEg0b2xiZXhJQlhDb0J1STI0eWpRVkhnR2dDUGJFbEJSU3JhcjduMlpCQk5ONE9Bbzg4NU9hYktLSy14VFNNUmFlckwyY243dEJWckRv0gHXAUFVX3lxTE5EMzRMQWNJcmlKRGtaOTB1LThpU2FMaThrOFpxS3BwdGxncy1LTTdlLUNocWRycU1OVE1POThXSzZIMWIxOUNTN2tVc2xWSEp1NEZaVG9YbkE4VElmZkJuaG50QjBwTFdaV1VDOTF1TTRuZmVEOEQzOUpxNU5mU3A4MzFlb25ZNGw5Y0pGTWlES09ocjh4R3hacUZZWE84UzR3WG5ZZlJUcmYycXI4dzJ4d242UWZiN2xybGg2RnZoOWVCMUdURkl5RHI0aUtFVFY0OERyNW9V?oc=5",
+      "published": "2026-12-25T09:28:18+00:00"
     },
     {
       "cat": "uae",
@@ -245,13 +252,6 @@
       "title": "King Day 1 worldwide box office: Shah Rukh Khan film nears Rs 1 billion, trails Ramayana, Drishyam 3 in India - Gulf News",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPeUk0Y05KOVl2QjM4WGhSNWtZSGlIeDVUZVdwT2RhWDVOMDItQnJIRXh6dFMzWTMzd255elFYQUFDTnpqMFROeEhCWXM3eFdFa0xzeWZfdGhydjFkb2dsM3BMbkJ0cGFPUFV4clkzWVpTQjI2UXpDNm9UWmQxbXpGOFdBTmRoelJvQVEzY0hhWWRrdXN1LS0wZUx1a293Wk5Gb0VPSXRsdERSX00tYmtKckRwaWkxcGtMWjJ4WTkyc21LYWp0OFN2SFVHbW9JTllxblZuVzBSMnZvemFVYVo3VWpkbi1yRzRE0gH4AUFVX3lxTE1ocWJXUFlXNGdMU3hxVnBhejJ1TmNmVGZxV3NaQ19yVGYtQWZGRlBsWURCNzJkN2gzbVpKTWhMSmtvTlIwdThzdzFkMGNnS1FvYy1ERGRKM19pbzRYMmhwWUxHYS1ZRHBINm5JbTRYXzdDSkVvZDEzMGJ0U1dGWTRsek8xZHJqU3AycENtckFhd0ZXT19hZEFpd3ZjLXQxWTBoQ2podkpXYmRhUEkyc2ctdE1SMU05c3o2U19iRWZDVlg3bnVXYnM4eUpESjhqRHl5Tnp2cVlPZUc5RWJnM3Q2SFhQLTdlbUF2cWJJRGFFdTdyZVhIUDR1?oc=5",
       "published": "2026-12-25T05:21:40+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "US winter storm disrupts Christmas travel: 7,338 flights delayed, 1,300 cancelled - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN3JFY0kzN3pLeW80ZlJ0WXRvemJOaG1KcFlQajhEZEFuS0M4LWtPMXkxa3c5OUtyV3RZWE93d3BtOERYYmFLTVRuZll2Z2NyUFVVRXl3bFh4Zlh3ODlyQURiNlJkMUFTUEcwdFRqTkhNRF9LRXFpaC1SZUl2bUhSY0kyWWtDYmxISHNOb25tQWQzUVlUN0NzdC1KZkRYMllGZ3gtNlhxNWVIclMxUmhKS2xHUldCQW5jMG9zR2xCVE81YzjSAdYBQVVfeXFMTzBFYnl1Vm5kRWxpcEg4U3d1d0pPQ0JOcnhKZ2JQUk9IV3VkbVo1OFFaUk1hS1R2cTdRdmZLenpTUEZOWGY0eDhybDlqa1NMTDg0bERfM05HSUVuR29ZTWJIOWR4eWZudUpSMXJKZm9ZSVZfc3VWR2s3bFpMRE56eFNESjhEVHliOUxqbFVJZ3gzSG5zcWJUWGgwM0VKUW1ubnhSTDdrQTEyb043d0JQUEctNzlaODFFLW1sN0FLdzJPZFoySEwzNFRvazhpVVVNemZLWEh2Zw?oc=5",
-      "published": "2026-12-25T04:06:14+00:00"
     },
     {
       "cat": "world",
