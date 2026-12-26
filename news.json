@@ -1,19 +1,26 @@
 {
-  "updated_at": "2026-12-25T21:39:18.471132+00:00",
+  "updated_at": "2026-12-26T01:50:05.775025+00:00",
   "stories": [
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T01:15:47+00:00"
+    },
+    {
+      "cat": "tech",
+      "source": "BBC News",
+      "title": "German voice actors who fear being dubbed out of existence by AI",
+      "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T00:15:05+00:00"
+    },
     {
       "cat": "world",
       "source": "BBC News",
       "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
       "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-25T21:15:05+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-25T21:14:34+00:00"
     },
     {
       "cat": "world",
@@ -67,16 +74,23 @@
     {
       "cat": "adx",
       "source": "Forbes Middle East",
-      "title": "ADNOC L&S To Buy 4 Gas Carriers For $525M - Forbes Middle East",
+      "title": "ADNOC L&S To Acquire Gas Carriers For $525M In Fleet Expansion - Forbes Middle East",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNd21zOEdKbjU5Mm92VXl2bkdIQzhpVFpmUjNILThDb1lKbnN2S3N3dTVuTGVWcEtVTTZKdk9xZHpOLTVXQnh0cHdnQ1hnVm1DZ2hKOXZkN1Z0MWd0cVZlX1FadzYzbWZQVVFrZHNRNmM5ZmFELTZDY1dFM2VQMWNic3IxYjh3cGQ2eEMza3RyUmxuZkNrWjMwY3lRSEpKZTQtX0FnNw?oc=5",
       "published": "2026-12-25T10:06:24+00:00"
     },
     {
       "cat": "uae",
       "source": "Gulf News",
-      "title": "Adhure Hum Adhure Tum movie review: Imran Khan, Bhumi Pednekar's messy romance is more frustrating than endearing - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNaW5SWElRemFiSVRPTkFMZkUzd1EtOGQ0d0VuRjlXbEs3OVpnVEp1WDcxY0t6SGtDU0RqWVg3N3dSUXctQXVFWWg3a1VwSEJVbjYwNDgwR2dNN3hDYVZSSDdDWFM5dWhXMXdKOHlIM1FWVk43SGlNMzY5bmFPUnRkOFdGcHFST0FqS2s2VWd0VXQyUThiYWdIdGtGNjRzX29PZ25vVGlJM3pHNVh4M3BPbE9naVFkMHdzLVBvSUE3N3c5cWU5Q3RrUTFvQ3l4N0VRdktHU2k0UE1NQzhjZ3NPNDZTaDg1NzJsYlBqaGhR0gH-AUFVX3lxTE9FV1lHUEUxeEJ4SnNxeTU4enVGNUF4WmZxbDdEYjIyQmI5bzZOVkhtcXRWUDVJZW1GMjUzRkU5ZFQxejFEQWZoMHhOdVVfMGJHX3JPWFFnUlN1LVFFbGR4ZDBUaTNaZmcxM1U3c21DbWFZYUZkejd4TF9zT2dMTWVkaEFqbm9ibnNfR0otV0tGZFdGZHBTakpoeWd1UzlpN1ZBVGpONE5FQnV6Z1lCczNUekFTd1BzdkFYdGg5QWZudGRNLUdpVzZqeWZXVFRJRmVMY09GbnVzNHNObEhuMHNHOTZ0S05hcVM3ZENxMHZ0WFRyVU9GWUFaYUxrS0F3?oc=5",
-      "published": "2026-12-25T09:43:00+00:00"
+      "title": "Virat Kohli enjoys Kabini Safari with Anushka Sharma, greets fans from jeep - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQ3NuUWJMN3F1VldJbll2cFUxVFJwd203OE1rSDl3SkJ0OFZaaGc5bzFWVmZ5YnRhajZDLWhGeGhTSkxtbFRWalVCT2x2dVIzVUNkZHpkWU1YRmV4OExaZms2S0pVWUtLRUtZb1JfOVNub0phaldDMlU0N0FKdV9jLVNFenR1aV9VM01Cb2N2UHlEZVFpdmJvNUhKX2lqSkVSaUVhMGNvZzZMSnZ3ZnlRbTVrc9IBwwFBVV95cUxOekxGNUZSUUNKNWFNUWJBODc5MHNPRVRlUXQ1b1hFNXBQQlRZMTBRaXV1cU56a3dmdDVpZmZHc1puYjlsT0dUX3lCS2tmTjVuaFh2bEQ4VmZZQy1LeDE4MjRwSGFBNHQ0VVBTREJHX2hBNGtnNkZKSURrZndqaHZPU25UYXZCNnZhVi1mNkVyTU1IX19HN2h6U1Y2VGgwNDJOTV9hQ0s2MlhqS3N5NUZvVWMxVWxUNkpSdUs4aXVCZmR4UVE?oc=5",
+      "published": "2026-12-25T09:59:56+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Khaleej Times",
+      "title": "'I wish her every success': UAE's Lana Nusseibeh congratulates interim UN chief - Khaleej Times",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZnNOTm5MS0pHV3VYb3ZhRnZEc1RnTGoyV0Vlc3NpNXFPb2JNN24wYU5BM3NvWC1wVzFfOElzQl8wU3VEanZfbnpNNnhranlFZzZMbWxLXzVKcTJ6anRpQlU2MTdaSkZWUDlUTXgtdWxXRUV5LUVrNDRqT1VYNUxvSTdwN1Q4WjVLdHdzNHktMmJ4TG1MSVBOMUR3ejZCa0M2Smh2RkZneW43V0s0TVMw0gG3AUFVX3lxTE9XQkk0VkRqUm1qTDZudFE0dkZQUDk0eUgxM1p6SXFQZE1iOWRjSWdtUEhYTXVQNDJXTmtmOVhtZi14VmpKdGlNdHlVbkxkWUlXVUZpaE9sNGJSV0JySGVoSkhsNWNtZjdrN1Vwak1WUi1HdWhoZmJGNk5wMGtjc1laVlNHcGI1MHFreEZkcGl3UV9MNklCQlhyajlITGhHeGRueXhoQ1U0Si1zcS1SZVZuTnliekluZw?oc=5",
+      "published": "2026-12-25T09:44:30+00:00"
     },
     {
       "cat": "uae",
@@ -84,6 +98,13 @@
       "title": "US winter storm disrupts Christmas travel: 7,338 flights delayed, 1,300 cancelled - Gulf News",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN3JFY0kzN3pLeW80ZlJ0WXRvemJOaG1KcFlQajhEZEFuS0M4LWtPMXkxa3c5OUtyV3RZWE93d3BtOERYYmFLTVRuZll2Z2NyUFVVRXl3bFh4Zlh3ODlyQURiNlJkMUFTUEcwdFRqTkhNRF9LRXFpaC1SZUl2bUhSY0kyWWtDYmxISHNOb25tQWQzUVlUN0NzdC1KZkRYMllGZ3gtNlhxNWVIclMxUmhKS2xHUldCQW5jMG9zR2xCVE81YzjSAdYBQVVfeXFMTzBFYnl1Vm5kRWxpcEg4U3d1d0pPQ0JOcnhKZ2JQUk9IV3VkbVo1OFFaUk1hS1R2cTdRdmZLenpTUEZOWGY0eDhybDlqa1NMTDg0bERfM05HSUVuR29ZTWJIOWR4eWZudUpSMXJKZm9ZSVZfc3VWR2s3bFpMRE56eFNESjhEVHliOUxqbFVJZ3gzSG5zcWJUWGgwM0VKUW1ubnhSTDdrQTEyb043d0JQUEctNzlaODFFLW1sN0FLdzJPZFoySEwzNFRvazhpVVVNemZLWEh2Zw?oc=5",
       "published": "2026-12-25T04:06:14+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "Trump orders review of US companies moving white-collar jobs overseas - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWF80dVR6RGRVLXVLRnZtNVpWS0lLX0h4eGtzNWNLM29TcTBIUV95aTVtOVhGN3BCcElzOWJqUk5wNmZrMkdiM19UZGoyZXBFU1d0aDMtdzVaM3F3RmRTd1lpMzAwcS1hNXRkMVA3aXRya0FabHV4UXZBNnk4NXRxM3FtUVlHTW1ZQTJSWjhjWU9SMGk1WFh1elJYMWJzUnlqOUtFS1BheGdTdWhORWVMc3pEN0pXRVFS?oc=5",
+      "published": "2026-12-25T03:36:42+00:00"
     },
     {
       "cat": "uae",
@@ -163,13 +184,6 @@
       "published": "2026-12-24T16:40:54+00:00"
     },
     {
-      "cat": "uae",
-      "source": "Khaleej Times",
-      "title": "UAE Lottery website temporarily unavailable; December 26 Lucky Day draw postponed - Khaleej Times",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPekdQUGx4Ui1XWEVoWmg1akRYdUoyeTZLcnlrZk5iTVpvbW9PNGk0TlNDdFBYWTE4ZmVmTEJOSEU2UzNmM0F4SHpOeUZ6NXcxMXprWlVhUjJzM2cwMG9zTExYS1ktRC1HX3NEMXp3UEJnLUlYa1AycU9ncVBUMnlCNGFJSWhDOUpHNnF2OWRIZ1k4ZzJEX2lQal81Ukx2cWlqWUExUURtX2paV0Z2TEZIM2ZxaG1tQdIBvgFBVV95cUxQNjlMdjdsYTVjVG9CNkVYcFZNQm40eENUM2ZvTVBTc2tMYzVTRlRPbFJrRGJTcDNzQmdnQmZBUFhDU0ZxLW9kX1F4MGxfZ0NVV0hpQTZlQ3V1LVVkTWJmQkdDN1JIRm5uVXR5RmF3UklDal9MUUdWNVNGRzdmS0N6RzhDWkRkWnBHQmJ4RUFTQnlTdEViNlBzMFNjS1pfNnBscmVvRVlyaS15dUNRaTJCUHFxMDJWQms3TFpRVUd3?oc=5",
-      "published": "2026-12-24T16:35:57+00:00"
-    },
-    {
       "cat": "world",
       "source": "BBC News",
       "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
@@ -226,11 +240,11 @@
       "published": "2026-12-24T11:39:34+00:00"
     },
     {
-      "cat": "uae",
+      "cat": "adx",
       "source": "Gulf News",
-      "title": "Wedding vows, kisses and jealousy: Inside OpenAI's bizarre AI experiment - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaEpKTzV1RlIwSnBmdWZsM0hIN1V2VWotaU91ZTBmbldvcTZFNVlCaEpxUktjZUNqR2lGalFEclBOVnJ6Z2VVdmhSZVNIZ3BBM0pkQUV6cFQxRWFRUTBKU0c5M0xoWk9SclJWdlZlSDRUYk9qM25YSVRodVpleF9CQ0lFUHBuTWNNckNZclZBZ3k1a3ZhUWVWVy1ET1dSUGszMjA1QVZsZU8tM1dqRWUtWTJ0ONIBwwFBVV95cUxPZ2NJQm1MelRjb0oxVnpXZi1jUmdaTVdGS0VPQUhmakNIZnYxcUptamI4aERtVXZCekdQS1N6cmstWng0RkxBTFlRUHRWbTNlempTeThvTGRaUm1ETjF3akc1U013VkZUVE9CNHJIVVhzZUlDSnZOMG9VelNvckQzdXEtMFFTX3o2RDdfN0VNMXF0OE16SnZxOWVVdjdtUVRQZlZCSmZMMVhjZmR3RTVqWVAzb2l1MlRhQ2p3UE1jN0Q4aGs?oc=5",
-      "published": "2026-12-24T09:25:13+00:00"
+      "title": "ADNOC Drilling wins $1.2 billion contract to expand operations across five Abu Dhabi oilfields - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUHBNeFN2RmU5YkpBeGpnTUpqd2ptdklVbWEydFlnZGV1UHJVamRkZ0c0TTNlV0dOXzc0eDdlczFLbmllWXd3OVlwX1gxQlVIUlZ0ZmtGQnNMNjk3eG5nZWdDU09MZmx5MURiU1ZHWS0wWG9Wa3hxZUQwaWpKd28xYTVBRTNrcVU0a0kySGM1Yy02OUxFbkJmakt2ajRyc3V4TnRjaHA5UzlNejF2WkxDUGFxb0JkYnQtTGhtaUIzRGp6UTFOcC00eEhvcG84R0dvQVRiNWdSenPSAesBQVVfeXFMT2xscU1pbjAyMkN6NXN3SG9LZXQwUW9IMHdBSHhGNHBZcnBCcTVlMnpWUUlsNjhXdXdNVldYalFaVVpoMlI2UU1xeU5oa0pKSFBBZVVRMWlKQ0pkcTJTUFFReXVLakExdktUS3NGQmFPRmdzU2h1ZG8ta3pqTk1RanY2UzhpeFZWR2lJRWtsVXQtV0gzaVlwcXRlWERIWmVQNlhtVlI5d2IwWE5jMzZjOHIzbGpNUm1YMXZSbElJaDJ1X0FpLTJDRjhMMkh5RVVFWFFmdHJ3bTk0ZFRCdHFLTWd6X1JOWWRGQ3BwRQ?oc=5",
+      "published": "2026-12-24T10:15:12+00:00"
     },
     {
       "cat": "uae",
@@ -392,20 +406,6 @@
       "title": "China vows measures against US laws to restrict AI chip exports",
       "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-21T15:54:41+00:00"
-    },
-    {
-      "cat": "adx",
-      "source": "Gulf Business",
-      "title": "EFG Holding reports 5% revenue growth to EGP6.7bn in Q3 2026, net profit falls 15% - Gulf Business",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObHgzR0ZxTVk2OTJ0Y0ZucUJYMHhxc01VTjc0RlhhaXljZ0J1MVM4QjRVa194WjdVdURWNWJDM2JKSkRvY3AyLTZ6TUZscWZLcHBXcHVrb1llTVo2OERCZ1dPNnZjSXBnMDBtdDk5RTZCamMzQUpLWi0wTy1LNGVlZnZ0blB5R1FjS0VDUGM1dTBnVG41dFJiUk9lT0NsQVlWTHJsOWd6VFZXV3FRSUxzWkZvMmQwdw?oc=5",
-      "published": "2026-12-20T08:00:00+00:00"
-    },
-    {
-      "cat": "tech",
-      "source": "BBC News",
-      "title": "I asked an AI bot to make my phone calls. Here's what happened",
-      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T00:40:33+00:00"
     }
   ],
   "notes": "News headlines are aggregated from publisher feeds and Google News search results; links open original or aggregator pages. Not real-time stock data."
