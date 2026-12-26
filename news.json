@@ -1,19 +1,54 @@
 {
-  "updated_at": "2026-12-26T08:44:40.148460+00:00",
+  "updated_at": "2026-12-26T15:22:17.184551+00:00",
   "stories": [
     {
       "cat": "world",
       "source": "BBC News",
       "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
       "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T08:34:20+00:00"
+      "published": "2026-12-26T15:19:58+00:00"
     },
     {
       "cat": "world",
       "source": "BBC News",
-      "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
+      "title": "US storm continues to disrupt holiday travel",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T15:12:08+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T13:50:26+00:00"
+    },
+    {
+      "cat": "business",
+      "source": "BBC News",
+      "title": "Boxing Day sales off to steady start, early data suggests",
+      "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T13:45:48+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T07:32:20+00:00"
+      "published": "2026-12-26T13:05:14+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T12:10:29+00:00"
+    },
+    {
+      "cat": "business",
+      "source": "BBC News",
+      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T09:50:53+00:00"
     },
     {
       "cat": "world",
@@ -25,14 +60,7 @@
     {
       "cat": "world",
       "source": "BBC News",
-      "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
-      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T05:23:39+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Japan's defence minister admits communication failures in soldier's death",
+      "title": "Japan's defence minister admits failures over soldier's death",
       "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-26T05:10:00+00:00"
     },
@@ -53,9 +81,16 @@
     {
       "cat": "world",
       "source": "BBC News",
-      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-25T21:15:05+00:00"
+      "title": "Love Is Blind South Africa fuels debate over paying bride prices",
+      "url": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T00:02:20+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Bruce Willis' wife calls for US dementia registry",
+      "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-25T21:01:04+00:00"
     },
     {
       "cat": "world",
@@ -226,18 +261,11 @@
       "published": "2026-12-24T19:16:27+00:00"
     },
     {
-      "cat": "world",
+      "cat": "business",
       "source": "BBC News",
       "title": "Sale of Meta smart glasses banned in Netherlands",
       "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-24T16:40:54+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T15:31:12+00:00"
     },
     {
       "cat": "business",
@@ -252,13 +280,6 @@
       "title": "US and China agree to extend trade truce by six months",
       "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-24T14:25:11+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
-      "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T14:22:48+00:00"
     },
     {
       "cat": "uae",
@@ -366,18 +387,11 @@
       "published": "2026-12-22T14:38:28+00:00"
     },
     {
-      "cat": "business",
+      "cat": "tech",
       "source": "BBC News",
-      "title": "Roblox sued for 'empty promises' over child safety",
+      "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
       "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-22T11:56:42+00:00"
-    },
-    {
-      "cat": "business",
-      "source": "BBC News",
-      "title": "UK government borrows less than expected in November",
-      "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T10:32:49+00:00"
     },
     {
       "cat": "adx",
