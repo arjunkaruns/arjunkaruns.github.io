@@ -1,12 +1,40 @@
 {
-  "updated_at": "2026-12-27T16:40:00.870486+00:00",
+  "updated_at": "2026-12-27T21:06:06.073136+00:00",
   "stories": [
     {
       "cat": "world",
       "source": "BBC News",
-      "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T20:57:47+00:00"
+    },
+    {
+      "cat": "business",
+      "source": "BBC News",
+      "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+      "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T19:16:26+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+      "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T19:07:14+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T18:18:37+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T16:28:24+00:00"
+      "published": "2026-12-27T17:51:10+00:00"
     },
     {
       "cat": "world",
@@ -18,23 +46,9 @@
     {
       "cat": "world",
       "source": "BBC News",
-      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T16:00:48+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
       "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
       "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-27T15:37:15+00:00"
-    },
-    {
-      "cat": "business",
-      "source": "BBC News",
-      "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-      "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T14:00:47+00:00"
     },
     {
       "cat": "world",
@@ -70,6 +84,13 @@
       "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
       "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-27T08:33:11+00:00"
+    },
+    {
+      "cat": "business",
+      "source": "BBC News",
+      "title": "Record rush to court before no-fault evictions ended",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T08:03:38+00:00"
     },
     {
       "cat": "uae",
@@ -149,6 +170,13 @@
       "published": "2026-12-26T16:48:08+00:00"
     },
     {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "Shah Rukh Khan addresses 'King' backlash, confirms removal of Durga Puja scene - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQzRSY21YMEZ5YWU4MHhTYUs0SVlGTHF1QUVhbnJvWlMzWHN2THZHQncyUDlTV2FlQ0EzS2JIV1E5ejFhRkM4UXluN0Q2bGk4SkVvUXZ6M3k4b2RZV21DOXFxblhNSUlSSHEtRDJRZWNOclJ0QWk0VW1EUUFoNC16ZVI0bUFMaFlpdFpVb3RySmpDejhWNFFKcUhqNzVFZl9uNXZaT0FJczNlcFpYU3ozOTZfM1BpSTl2R0F0UnZsTVpseldkbGt3RzhpWUnSAd8BQVVfeXFMT2owdGNncGs4akU4N1BBbUd2eHY0a3VncTVhWmo4ZVVud1lnYS1FLThfbnRYdUx5YXk1eWZZcDVpbklTRUxpblRxR2dIM0VXS09ZNXVXN01zc1VRM2JrU0wxMHpUNmZWSU1CN1RCR0N3NmVsbUp6b00wc1VDN0pTQ3loX1dCaDlKMUlINUgxdlhJc1RaS2JtVERENzRSM2NZU3ZoSDlyRDJlTEVtd25ETkdkcVhabEdtcUFLajR2eHZqWnJ6V2lNd1E1LXBCbm9VV1V5Zm9ra0dFc3R3ZkZxVQ?oc=5",
+      "published": "2026-12-26T16:45:44+00:00"
+    },
+    {
       "cat": "world",
       "source": "BBC News",
       "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
@@ -177,13 +205,6 @@
       "published": "2026-12-26T14:45:21+00:00"
     },
     {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T13:05:14+00:00"
-    },
-    {
       "cat": "business",
       "source": "BBC News",
       "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
@@ -205,13 +226,6 @@
       "published": "2026-12-26T05:24:32+00:00"
     },
     {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Japan's defence minister admits failures over soldier's death",
-      "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T05:10:00+00:00"
-    },
-    {
       "cat": "uae",
       "source": "Gulf News",
       "title": "Khabib Nurmagomedov breaks silence on divorce rumours - Gulf News",
@@ -224,13 +238,6 @@
       "title": "How a 22-year-old Dubai resident is taking on travel booking giants - Gulf News",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbHBKUHZjcUpKMUhFR0lfeVpRd19CeWtEc0NWTGJKMGZJYngxV3ZVZDYzQXQzNXB2MWVrM3pCMVVxRXlQNUlld216bFFxUW5tOXVEWURHWnl4VTBqSThzVWdOYWdEclZzeFYtOUdHS3RtQnUzS3JDWEEwSzdmdUxIWXpmRnhqRGNEM0R1b3RWVFFiYnZ0blNKM2xWMm1WdG9GdFl6cW5MU0ZHa2JoalQwTjROVUlLeWdMOTdzN21OUWVRcHhN0gHXAUFVX3lxTFA5MGQ3TWtwb3E0STB0Mjd5T3Nvb2dmV1JwRHZOc3NiUmZoekFxNFBDanFadXFXLXdyQmk1ZFhldnM4MWt1NkZPTi1CUm9YVHU3MVZ4MTNIbU01bEdFVi1lV1Z4ajJ1cEhDZGtNckRuMWJ0aUtvcE9NMXJJUjMwbUdfa29tYVBIUG40dWVOdGxsQzZSclZsYkFMbUJZZWdDdVpPRHFkeE12M0RENUMxakN5QXZHRC14cVlEYXp4aDVueWMxN3ltOUlSLU9sM3UwNDEwRF8zUjFr?oc=5",
       "published": "2026-12-26T04:00:00+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "Saudi Arabia extends tourist visa stay to 90 days, eases rules for GCC residents - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYjNTOVVsbUJzZjNoZElJN3IyYjZOei1vRmhUczhOeXNnTnJhd2s2RVYwcjRUQklUZThsX1hzMmhXU1lqSXJ1MDQ0UXJ1UXNlWjdCVlFuY3RDX0g1Zi0zdk0wSTBvTGxvcjA2NHlPY3JBZnUwSDJ3UDRnQ3B0d05Ub1lzektZcFRzTm5IbHBHaTJCWW1VTEYxUzRQdmhGb0xWclNUaEpMQ1UtYkNVb0ltTE1OUTJIMjlpVHBpMjVBQ25WZDJxdUdpWNIB3gFBVV95cUxQNzZORWh5d25hRXJ4TUtnbFZHRzBGYy1qZkMtejN4cFl5aTM5N2J5aXlJRTFXUlBMWGttQ1MwanJ0SkpoZF9DSmljamdLTTBPak9mRWN6TGZ2NllveFAwdmhfZVVKNjU5X19PVjBxZTA3VEFURHRwY1RrN0JzT3hJdnZGeTh2MzRIY2VMeVJUY0NaRGp5dVhMWlBETVo0eHRvTGdMa1BXckZ2Vk5EQWRnUjFJVTFYaVhjb284VGxPbXFOOThiWVRqbXdYc3VKTGVyZE54azl6M3pLa09wNWc?oc=5",
-      "published": "2026-12-26T03:22:41+00:00"
     },
     {
       "cat": "uae",
@@ -264,8 +271,8 @@
       "cat": "adx",
       "source": "Forbes Middle East",
       "title": "ADNOC L&S To Acquire Gas Carriers For $525M In Fleet Expansion - Forbes Middle East",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNd21zOEdKbjU5Mm92VXl2bkdIQzhpVFpmUjNILThDb1lKbnN2S3N3dTVuTGVWcEtVTTZKdk9xZHpOLTVXQnh0cHdnQ1hnVm1DZ2hKOXZkN1Z0MWd0cVZlX1FadzYzbWZQVVFrZHNRNmM5ZmFELTZDY1dFM2VQMWNic3IxYjh3cGQ2eEMza3RyUmxuZkNrWjMwY3lRSEpKZTQtX0FnNw?oc=5",
-      "published": "2026-12-25T10:06:24+00:00"
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVXl5RUxZOWZ5YnFhRXhGM1QxTzVfV2pCRFJHYmc2d3RKeTdMd0FKbFl2ei1CZHdwYUNNNE1pLVN4TzgzOEtOblNnRlgybUJOZVJKNk40aWZ6aC00NXNYakNGbmo4dm56NkZ1RWxMU1o0N2hHbVMzNER6aGV0UkM4WjRrREN1UEdLTW5mbnRLYXowMmdmT3FIZEt3WUs5RzNPb3FTd1JMVDlaZUFP?oc=5",
+      "published": "2026-12-25T09:50:10+00:00"
     },
     {
       "cat": "business",
@@ -359,14 +366,7 @@
       "published": "2026-12-23T09:57:01+00:00"
     },
     {
-      "cat": "business",
-      "source": "BBC News",
-      "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-      "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-23T03:03:02+00:00"
-    },
-    {
-      "cat": "business",
+      "cat": "tech",
       "source": "BBC News",
       "title": "Why TV prices are beating inflation",
       "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
