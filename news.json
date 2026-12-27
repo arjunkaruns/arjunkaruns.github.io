@@ -1,19 +1,26 @@
 {
-  "updated_at": "2026-12-26T23:07:14.466872+00:00",
+  "updated_at": "2026-12-27T02:38:32.150784+00:00",
   "stories": [
     {
       "cat": "world",
       "source": "BBC News",
-      "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
-      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T23:03:13+00:00"
+      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T00:40:13+00:00"
     },
     {
       "cat": "world",
       "source": "BBC News",
       "title": "Hezbollah's top military commander targeted in air strike, Israel says",
       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T21:38:10+00:00"
+      "published": "2026-12-27T00:38:41+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T23:03:13+00:00"
     },
     {
       "cat": "world",
@@ -93,6 +100,13 @@
       "published": "2026-12-26T09:50:53+00:00"
     },
     {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "Lionel Messi turns heads with $1.2 million watch at Rodrigo De Paul’s wedding - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeFNLby1HdVpNTGZPRnJwMjItS0kxWm5hTS1ZdFJvUE5wMENfRUF5RzRyejFjTTZ4UUR1T19aMW03dElKa2QwMlo3UWFKZC1vdWVOQWY5QUJuN0NTbTRnSHAybTM2Q2lFaEhvUkxQWG1iT3BrSTA3WjFhWFY2blUwSlgxcXVMdk9Ya05zLVBGc1ZwTnZHd3d4S2RUNzc5aFhOWGJ1WVN0UzJZN21TbkZSQlJwa9IBwwFBVV95cUxPanczLWt4VlZ5R3lrWndrRkZIelBSRlNYYm5YM1U0bm5LZno4YmwzbGlYSXBmNzdSc0RrLUc3ZGlLRlluY2dacVBaUWdpYWd6RnFybnFVRGlabDVnTFR5bWx5UEk5dnJBZWtfV0FhMHZfeHBBM2x5aG1sREttUWVaekhPQW93Ri01NjVzNWZlQmFYazJSdk1aM0FZODlEQnF6S2xtb0oyV0FVSlpUWWlISWxjN3dKazR6RmFxUHdnSkJEdTg?oc=5",
+      "published": "2026-12-26T07:38:28+00:00"
+    },
+    {
       "cat": "world",
       "source": "BBC News",
       "title": "Al Jazeera network banned from operating in Pakistan",
@@ -170,25 +184,11 @@
       "published": "2026-12-25T21:01:04+00:00"
     },
     {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-25T19:26:38+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Khaleej Times",
-      "title": "Death sentence, revoked passport: Can ex-PM Sheikh Hasina return to Bangladesh? - Khaleej Times",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSGNTV3dGOWZELVFLSDB0TG1QZjNGbUhHTHNBdEdkSGszZGtoRmNfZHpfUlhheE5TUFlVa2xoTUtzSGJPbnZnY29ZaWFYS05NQ1pQcjBneW9GQzB0OHlxVTdyOEUxVkoyelByZm1NVzlYLUFaLURLcHFtODk5ZURJU19zdE5oOFlEZ3cxeFlQYk9idklIN296SFc2MFFEVDV2ZnfSAaoBQVVfeXFMTURIcGxJdXFRODNMQTk1VjRnVzJfamQySHZOOHlRZWJ2TzY2dk93dmtEd0pyLS1JeENGaHpYUWZyVkNkaTZERWtnalNFbGNuczNwX3ptbVRMUUNWRGp6dzVkTlJvcHNZRHhDZXJkMFRNTVo1TkNKTmREaE9BWE10OGZrSmdDY1lUelZyaHVyUWhVQ2VKc1lvSnZVUmJINi1MVEtySWhod09waUE?oc=5",
-      "published": "2026-12-25T16:18:07+00:00"
-    },
-    {
       "cat": "uae",
       "source": "Gulf News",
-      "title": "Middle East war: 11 things UAE residents need to know today (Dec 25, 2026) - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV2FhUTZGWnY1WEFHUFo2VG1HMVJLMVkxLTFpeDUwQi1IbWo0RGRqRjBhdEtKS21jcVhIVUtEZ0hfelBDLUZyZ0RZNzlLV0s0bVNaWVFydTVBV2NBUlM0NmFnLWVzaHVnd3lJWnVUbUR1OGdsU0FFLUpzTUV0dDhpYUZSWjBnM0VGN3YyVGlqWVRDZUpwTVY1YVl3MHJCOVJsZmVFX3lZMHhld2_SAbsBQVVfeXFMUHRPS2JEYmtDZmNYZ3lIZHRyNUFqLW51VkNJQ19naEp2akNHb19DYUUzMHQwY1hHNTRLb2sxR082QmwzMkxrd2otcFowUElfc0JoejVndU1Ga3djZ1BIMnlyMThOcTFXZ2hNdVFXNHZ1SzMyVFA2bW9ZT01kd2dFOXpmZGpKcUdVdjYtaFFDODV2dlhiRURGNXdMRFBwaFJBVkoyZW5Xd2wxWVhSSWpyYXdoZkoxX0pYbkUxdw?oc=5",
-      "published": "2026-12-25T15:34:05+00:00"
+      "title": "Pakistan withdraws Al Jazeera's permission to operate in the country - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNmRfWEZ1Q1VRLTJibnVHU1NvQXBLVmtaeHROc3ZqZTF4YVNwYU1hTTBmLWJKWnZWc3Y1SjAzOFRjaVJGSFJZb05IeWs4dDZCT1J5emEzUU41R21GZWVjLW4xd3dRQUFfT0EwLVBoR3FFTS15NjN4azZuSWdPajRoMFBqcDJYWmt0M19IWm1DYlpYY0ItZnVMVHIwcm1NM0JoXzJJUFctaWduelhHN094X3Fac2E5ODRqWUhaaNIB0gFBVV95cUxQYWpWcUwtLTl5M01fQVl0eXRza0JIQXZPb1djTkFyY1Z6OTNMd3QwUXFheXZaVTZ2Rkd1dE1UdkNRRHFxekhvY1hlR2sxUS1rXzllYmhXRnFCRUpjSkpaNFV0dk1kakM4bmZ3dkFiMHVKTHk3Y181V1V3OEZWRk1tdFpPMGo5bEtWMnBFUHVOal9yN3NNUC1nRzVlZ1gwVVpvVVRnaWFUVERsR25FSkFoOGJBc0lOSjlsVnpfa3FnSTJZdkMtSlBIbUsyYjNtaGZfTmc?oc=5",
+      "published": "2026-12-25T18:42:29+00:00"
     },
     {
       "cat": "business",
