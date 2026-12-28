@@ -1,6 +1,62 @@
 {
-  "updated_at": "2026-12-28T01:16:16.560118+00:00",
+  "updated_at": "2026-12-28T08:21:19.271659+00:00",
   "stories": [
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Japan executes man who stabbed 19 people in a care home",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-28T07:15:27+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-28T07:07:03+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-28T03:37:58+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-28T03:10:33+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "New travel updates in 2027: 12 countries changing visa-free rules, fees and entry requirements - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRnpBNU5YeFhxYXZFT3RhZXlIcloxRFBTcWxMNjV2UjBQN1RpWGtCazZ2WmVCaHdaR0VHR2MxcnNVSDluRGNVczF0cVQzdmtfNlMzS3RnbUxpeGp0bFAxWmhRZ1VfWHZzVzhYajMyMXQxWjFYMHNqc1A3dVZ1S2R0MjE3X2dPWE03R3lXdkx3LXJSY3Zzd2ZUd05n0gGqAUFVX3lxTE5sVmY3UzZWNUNCNEdIRGhXNXlMUzZ6MmE1a09hdlBEa0l2NFJKYlU3TEEzZmI4cXotMzBERG5tbzJhb2FqSDRwQUVTbXJ6dVlXRXFrV0VJSkppNmxBZnViVUNPUHdqX2llSlpwbjFQSkdKX25fWV9GQkloMEp0T0RkQUF0c1J1QzR4SzJ3cGM1MDdSZUhGd2xRdG1LN0I1QWJBQzBTblZHUEh3?oc=5",
+      "published": "2026-12-28T02:00:00+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "UAE speed limit changes 2026-2027: Full list of affected roads, dates and new limits - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcnctRXVkb1V6SmNWWFFtUDcta0FVVnFleEFMYUZLQUNmM3ZObVdEdGZubWJpaGtMbmFRcTdZal94WTk2RHRkazQ3N29vU1Q4TnE0ejlyRmcxV1duc00tRkhyakxrLVNJSWZlYnNxY2JYZkFfWExKVVFnSHhQckIxVGxNNGg4eXJySzZLX19CME5QdWFlQ2FYa0RNZ9IBrgFBVV95cUxObmJIWmtYeTE0LXVlRlliWGdxY3hiXy1OTkVvekF3bWV1Zmlhc0Nic1cyN2F4OTlOSVMwMFo1dEdyZ1ZxUmdCaEdxYXpURnBqTlhMSEVhb1NrTzdMYllYUDN3WkUyVVNMQnRFVlJhZ1hXandSR2JGVno1WHI3VnFnMy1UMEVtcVFkdkhCeHg1aFNpcGh3YXFXTEdrXzd2VDZOdjJtU3A1ZGs0MFdFbEE?oc=5",
+      "published": "2026-12-28T02:00:00+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-28T01:13:42+00:00"
+    },
+    {
+      "cat": "business",
+      "source": "BBC News",
+      "title": "You don't need a receipt - your rights to return Christmas presents",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-28T00:45:30+00:00"
+    },
     {
       "cat": "tech",
       "source": "BBC News",
@@ -9,11 +65,11 @@
       "published": "2026-12-28T00:20:31+00:00"
     },
     {
-      "cat": "business",
+      "cat": "world",
       "source": "BBC News",
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T22:57:46+00:00"
+      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T23:05:52+00:00"
     },
     {
       "cat": "world",
@@ -21,20 +77,6 @@
       "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
       "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-27T22:37:54+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T21:55:31+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Serbia's student-led movement declares victory in presidential election",
-      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T21:08:48+00:00"
     },
     {
       "cat": "business",
@@ -51,6 +93,13 @@
       "published": "2026-12-27T19:07:14+00:00"
     },
     {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "Saudi Arabia’s desert turns white as rare frost blankets golden sand dunes - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWmZLNENjdVZKMzhjX3NPbmJFNGVCcW5GQ0VJRGJ5QkUwNWpjOGRSa056bEp2TWdyak9MR0RMX0k2UzZiQVdVdXl1VEU4cXNoMnZzTFNJay1DYWlReEVTWGhMRkVvVGJ3eG9GbTNhLWJLc0JPOGZFSnBWTkdIMUt0bTNVOUNhTHIzVjFpN1pMWHlSZlR4N1BmejNWdUZ4cmJ1eFM1dk15NUFjVzZuaHIxcDE2UG9Uc3dCdkIwMWNreEbSAdYBQVVfeXFMUG1NS0ozVEtoS0k3Mm9fTWdBeTl1VHRULVVaZHVoNl9Id3RvOWtieE9ZNXBlX0NJTGI4OE52Z3I4Z21CUWZxekNrQjNwc3FyVVIzdTBuckx3UnFvSWtyM0w2dTlTMTNiNUNHaEJ0NWExM043NWd0cGxFY2tiRDFOLVZmOFktUUc2dEJtV0NNbndaYXlJWUNFWWY4bVZoMmpyWnN3T3EzUC1IN1JQZkdnRlFTeElrX2FRSE5JSXM3c3gzREppRlNEQkl0Z2ZHSThnQUZfaUxSZw?oc=5",
+      "published": "2026-12-27T18:57:07+00:00"
+    },
+    {
       "cat": "world",
       "source": "BBC News",
       "title": "Funeral held for Hezbollah commander killed in Israeli strike",
@@ -58,11 +107,32 @@
       "published": "2026-12-27T17:51:10+00:00"
     },
     {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "NYE 2027: UAE targets world records with 70-minute fireworks, 4,000 drones - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONncwUjQxU042SVFnNDdZVWRzbTNCeVFldi0xb1diUkxKX3BmX0hSMk9RbUNNMXpuM2t1OG9VRHluUlFMSmd0eG93V1Q5REtzRXlidTM0cndDSkt0cm5zTVJjaFFMZ2tsR2VMMmxxUkUxT3gzM1NHR0ZNN1NlUVFJYUhBcHdya0JvT0g5bTB3QkpGWmxVS1JmR2swYWlOSE93dW4tbW9zdWVseG510gG8AUFVX3lxTE02OWZPT3J3NGQ2S2tTYi13dlBMQVFiQy1pYnpLZzFwOWZGRlNRSVRJZ3VzczRPNEJsNlRla0d5ci1tU2plR3ZGckk0RmM4aWY1b1VmY285X1N0TFBtbDVVbllSSFZTTVBmSzRlN2JFWlJUQjVlam1yRVBMMWw3ckpiQmE4N0lORGNGamxqSENfVUlucFNhcW5TcVBxSGZxVlBrZ01nQXJQN1UyNkxaS2FwNFBCaHEzdEFxYndX?oc=5",
+      "published": "2026-12-27T17:32:23+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+      "url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T16:40:24+00:00"
+    },
+    {
       "cat": "world",
       "source": "BBC News",
       "title": "Historic Paris BHV department store closes after 170 years",
       "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-27T16:09:39+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Khaleej Times",
+      "title": "Sharjah bus crash: 5 bodies repatriated, 8 more to be flown home on Monday - Khaleej Times",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRHpLUFh5Uy1KNHZlT0xpRmVCVGpmUkhYc3B6RkRDWmlpOVhUcWZadFZvYlJ1ZXNrMnFtLVotSGFKc0VhOTd2VFNsMnFCRkRuTVNkM0tHZ0lPS3c1cWNHak5zNkFhOE5tYk1xYXVsemhXRTh0THFuWjJQbHdtXzdHbXZfeUhLeC1aSUUtRzJOZWtDN1YtdVFCT1BSeldNQm9PSl9JLUI3Y0_SAbABQVVfeXFMTmxqaS1pVTRBUXdwdklET3BabE04ejl4aEVoSW81TzdjZy1tdV9FTzJKamI2VUt3a3ItRW9LRUZjeGVsYzZmMHRBaEpaTHZUc1dFalFFVkE5UU12NzE1c2pURnhyN2ZrOFE2ZnNGUjNEbWltMjBDdGJOTXlxSDRmbEtCR0lNcndvblFPaU1ucGJpOFY3YWZkTnA3bmZNTC1PU25zd2ZqT1lwQzdqSWFMbGo?oc=5",
+      "published": "2026-12-27T16:07:02+00:00"
     },
     {
       "cat": "world",
@@ -79,11 +149,18 @@
       "published": "2026-12-27T12:01:12+00:00"
     },
     {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Beirut flights to resume after street protests stopped air travel",
-      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T09:18:03+00:00"
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "Kuwait introduces electronic work permit cancellation for final departure from January 1, 2027 - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQ3UtYjVwanBDVjJzQmVxYWM4a1I5elhlSlBOY0JYaTVULXhwd29zSWhUeTJWSTlwSkZ5cno2MHZPZl96RVFXYnVPWnBabWtGVmxVZnRBU0V0RG9ybjNuYWtaY2ZtM1dlekd5SEVJamVucHlld000WDJwX0owaXRQVkNuT08tMXdqbmIzdkJqOHBZeDR5N1o3dm5BVHFrSVUxb3JuLWNycEVRMk85dmFad2pMTjZIRExSVU43VFdUelhyMkxkc1RqUTg5ZExNZ1M5LWxJaU0yeElYeWxD0gHyAUFVX3lxTFBKTktKRVNuZURMRzJJQ1p3R3pfVnFqeUJURWFpcWxiMFg2OFBpczllMzBrTVZ1dTlzVXRCM2RaVXRUNlNYNmN2Zm1hcUE3VEZQQ1lPSTJGTVo4bkdPTzNaeUZHY3Bxd3VUT0l4M1RoNFNnOVFBSjRxZUVsWHlEakZydjRab25GQ0hWWFh2ZEdYUU11S1pkcXZJc3dscENZcUVRY3I4allOeC1BSk92RHNpYThjTXFSVkdTaDhBLXhMSWdUdHJmTDB3YUN0a2dFQ3J1UUhSLWx6am9zdU43MnoybXRSTzV0Z093VDhra1A2WTJn?oc=5",
+      "published": "2026-12-27T11:37:58+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Khaleej Times",
+      "title": "Dubai Police honours 5 residents who returned lost jewellery, money up to over Dh20,000 - Khaleej Times",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQODJ2OHZxa2RxWkQxUF9lLS1vTjlLbERHS2Y0RUtTTVZBNFNNOGlScHo2M3lEa3o3UFJQZ19Qb3djMFZiTjZXdnlxM24zMDJveW1KSzJBTVFJaHBoUS0yMXc1NlhteEFIWURzYnhucU1LNlI3Rm9rN0kwY25kTUZMZ2h3WXdmeXhHemktZ1JxMVlHekJRM1J5c3J5VdIBowFBVV95cUxOdG1sOW1MMEppOEFRd05Hck1senBEdmlTbTNoVU1XWFJsb3IwcThUT29GRDdwZmoxb3JMeW5wdW1uZWxTUlpSODB6cGtVMWQwbnJJVFhORjhGc2Y2eTZObGVYVjdiSDNFMU1wdHBBdkY5M0RNbXhvZXlhRms4NF9OZkpkUkRDbURlc0c3dmFPdm55VTM4cGx1ODgtaWJvbnJBRkY4?oc=5",
+      "published": "2026-12-27T10:43:37+00:00"
     },
     {
       "cat": "world",
@@ -91,6 +168,13 @@
       "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
       "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-27T09:13:58+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Khaleej Times",
+      "title": "'Respect our privacy': Kohli hits out after fans scare family on holiday - Khaleej Times",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPakYycVFTS1FzMjlQWmFESF9Sd29yZ2t6cFI0czFhcHhqM1BqQ3Z1cTZBYnBoWUktR1l2M0xiMUdpSVN1UFJpLUpNWVkxbWNHdlMyOElfVnlfYmxQYkNYc3lwVW9RNWxXbzNnbGN2RUlTTDFlbGdYUzlLVG9HSEdLdXRoNENPbC10ZGhsZmZjWkdVUmxCRDVnQ3JfSlVzWVRWUE9iS1VCb2dSWE4yN1lmYnVBZ9IBuwFBVV95cUxNaVVHellRRkF4cjF4QmlmUThGX3RaSWExc0ZPcGt0ellIazZSR1NWdk5EMHgtbWlEZkRnQldjcmNsZW5vZGNFdzNNZVNzTndUNHhndk0yTkM4X1VKem41eUNUOUk3cDhGM0wxMHhJRG1yYnpLWk9nOHR4WXRHYW9ybTlTQkdmTnlGSHJkZ3ppQkVyZjZlVVNqXzdkWlpwRnpSd2stTnl1VjVpSzRRVmV4cjBLMnhjTkpfNkdB?oc=5",
+      "published": "2026-12-27T08:48:46+00:00"
     },
     {
       "cat": "world",
@@ -105,6 +189,13 @@
       "title": "Record rush to court before no-fault evictions ended",
       "url": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-27T08:03:38+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Police use stun grenades and water cannon on Tel Aviv protesters",
+      "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T07:58:57+00:00"
     },
     {
       "cat": "uae",
@@ -122,13 +213,6 @@
     },
     {
       "cat": "uae",
-      "source": "Gulf News",
-      "title": "Saudi Arabia deports 9,085 illegal residents in a week - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSHAxOUduVlJnRWFPdDNQZE1adW4talJMc3NCbzdzSkFORmNnY2tTb3JlLWU4SEFVaklJczVZTS15UXJsZ21ldjhBdEg3QXJ0UnkwQzhqcVZadGFXREJpQTJOVlFKRVhSMVFDSjE5QXpjeGloT0RhVG04cnh4Q2VfcG1YTG5ySGVoZXR6VDVkSFJEeFd3eXk3RnJnUkdEazJOcS1IamtR0gG7AUFVX3lxTE1KODVIN0RvNl9yc2NhUkRhUEJMUE8tdloxWHVtVktZYXgzblgzWHJteGVPOFVFQU5UU2J2dmRQcUhFbnR0Z2NINDVId2lIVGMzaFNuSXZyOVRGeG8zZ0xKNV9vNWFreXpKLUFjUExhcWRndkVUeTFxOHF2eFBZMVF3bElHZGwyVlFscmt2dHZTdElyelZEMjlXWWJscjIyMlNrWTRBek5MaF9YLUtnaHpzMHZ6X2NHSHRxNXc?oc=5",
-      "published": "2026-12-27T02:15:52+00:00"
-    },
-    {
-      "cat": "uae",
       "source": "Khaleej Times",
       "title": "Dh5,000 fine, jail: UAE parents can be accused of neglect even when child is with nanny - Khaleej Times",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSDFGRXRlYVJLbm0xWlFsVWhWMlJ4b0tnR3laMjFhUGdlTGtGVXVpNEtnSnVzdE9Vc000MFhTNTBEb1VsSXkyMGhHc3ZwQ0FGUUpLV2U5dGdXTGNjczJoRTk3MkJFOUVHcndNQmpMWjVuUHJoeHZ1b2NtclpBQnZKYnNqUkpYdGxjRkRZMlo4cmNNYUXSAZsBQVVfeXFMTnF6dFZwZ3lyOGZfM0NFZGl6Mnh4amFfTHVKQlg2bkVDbTFKSDAwYWV1U0hsazRaYU5oNVBJQi1lTzlLdTI4U3R3V1J5c0NuQ2wtLWlWWXAzRXJJSTNQMlBmMmc0MVJrLVBUa3IzRlAyM3N2LWRoZHowSGltV3VNRC1jX1BNTU1xZEpqcGJyRjZRSDlUZXJHLTB1VUk?oc=5",
@@ -142,60 +226,11 @@
       "published": "2026-12-27T00:42:00+00:00"
     },
     {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T20:45:16+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "US repositions 19 tanker planes to Florida as Cuba tensions escalate - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcEhvOGp0LXdpeThKeFdzYnJKOHV5ck1SaDFQcFRZN2RpeEd1SGI4YTNJMnZyVUpTU25PT2FBaFc2QWtyQ2VkdWxKOTd3S3NUdTlzd3dVWmpWV1pETHAwR2RJWFNTWExycnlwVjBrSDE0bnoySzU5c3JuRXMzUWFuRVFwU0RTOGVDajBjMnJpYTZGRTJVbmd5Tm5sSGRLWjFQMUxVVzZkT1BHY0xLRGp3TTRUcXVTWE3SAcoBQVVfeXFMTTNJMlY2ZTRReF9MWXh4R09WS0VGOGM5Q1NfeWlDLTNOVURhYTd0cmNlc3p1NU9WNWRqVEpDbmVfWGpTVkRCVEd4c0tDWERIUDJjTjBFaGt1VDRGdktWQ0pJWnFwNjBHLWk3VXhfcVBRRkZZVEtyM3VqUDRNMzlDQjJPcW90UE14ci1fTXo2bmJuODdKMk85U0xMeUFCSGtlaUs3Z3VtT2M0bTlxY21Ma1U3dFhMc2VWaGI3VGZJOXpQNF9RSTNhQ2JNdw?oc=5",
-      "published": "2026-12-26T19:28:54+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T19:03:59+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "Viral Maha Kumbh girl Monalisa's husband arrested in Kerala - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOR3pjU1lvYWdQalU5OHl4OFB0a1JGMXNzTFNRSWVzTlViY0dyVzh0dGthdXpuaExQU0VzWlEyVW1IbndoQi04OE1ockpLUkVCcjJNQ3NJeXI1a04yaTM5SFE0ZmtqbjBlMDNubHVMbjdzREJESmNibnBrTTIxbl9PVDI3dFdScEhMVDYwTmdoNDc1cHdXQjhFYlpIMGQ5M3UyMWhvbjlPUVo4N2Iw0gHCAUFVX3lxTFBPY1VjN0oxd016ZFpvbTY0c20yWUhLV3JXcFZpeW5ZNlpPTzdueGhMZWc2bXloQ3pBSHJGWkp3NS1hQWQ0N1ZRN1pucUsyaHZqRTdObnV6bHNmOFBGb1hXY2dNcHRoT3RRRjJPN19TZUxBdm4tbDdJY1dJc0lDeC1TdThYN0NTeEJ3cUJjU20zMkRfbG93by16bm9JV01NZVZ1dHBYREw5YVdJZFZZWXJESE5ILTVteVVReTRaLWtLY1dB?oc=5",
-      "published": "2026-12-26T18:41:37+00:00"
-    },
-    {
       "cat": "business",
       "source": "BBC News",
       "title": "Boxing Day sales footfall down 11% year on year",
       "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-26T18:08:04+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T16:48:08+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "Shah Rukh Khan addresses 'King' backlash, confirms removal of Durga Puja scene - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQzRSY21YMEZ5YWU4MHhTYUs0SVlGTHF1QUVhbnJvWlMzWHN2THZHQncyUDlTV2FlQ0EzS2JIV1E5ejFhRkM4UXluN0Q2bGk4SkVvUXZ6M3k4b2RZV21DOXFxblhNSUlSSHEtRDJRZWNOclJ0QWk0VW1EUUFoNC16ZVI0bUFMaFlpdFpVb3RySmpDejhWNFFKcUhqNzVFZl9uNXZaT0FJczNlcFpYU3ozOTZfM1BpSTl2R0F0UnZsTVpseldkbGt3RzhpWUnSAd8BQVVfeXFMT2owdGNncGs4akU4N1BBbUd2eHY0a3VncTVhWmo4ZVVud1lnYS1FLThfbnRYdUx5YXk1eWZZcDVpbklTRUxpblRxR2dIM0VXS09ZNXVXN01zc1VRM2JrU0wxMHpUNmZWSU1CN1RCR0N3NmVsbUp6b00wc1VDN0pTQ3loX1dCaDlKMUlINUgxdlhJc1RaS2JtVERENzRSM2NZU3ZoSDlyRDJlTEVtd25ETkdkcVhabEdtcUFLajR2eHZqWnJ6V2lNd1E1LXBCbm9VV1V5Zm9ra0dFc3R3ZkZxVQ?oc=5",
-      "published": "2026-12-26T16:45:44+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T16:14:23+00:00"
     },
     {
       "cat": "uae",
@@ -205,18 +240,18 @@
       "published": "2026-12-26T15:41:12+00:00"
     },
     {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T15:19:58+00:00"
-    },
-    {
       "cat": "uae",
       "source": "Khaleej Times",
       "title": "Iran foreign minister calls for calm in Iraq after Kataib Hezbollah threats - Khaleej Times",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRFFsazdWT2E0b3BUakZrWUxlYzlueE1oNXd6WW9WRnFFek1ZLXB5LXRmaV9oUzlpZTgyc1JFb09nNWpyX2NmMm5aa1pRMk1FcFg4SEY3UXJaZ2VESUY4TTc3blZyVG1HQUxyZko0QnNsN2RqcklXOXBpcDhMeGxMQlZKYy1XaWNSVS1QWEY3dl83cUg0dTNqZVpSZ3JDYTjSAacBQVVfeXFMTk9fc2FBVWFvM3RPX1pwcnd5VzdkdjdYX3lYZ21XWFRnUXoxRzZLWF85YlpGZm92YXRkbzVrRk5GeFNCSVdIS0J4U2pwcmNjM1NuRUhLcVR1MURJLWRpZGlKLTdRcXdqZ0lXTWdWcEJhb3Z6Z1U3dXA4UVptV2NNV29ZblRjc2xZRl9YN0hzQ0R3czJKQk9FSU5HS29XeksxVkQ2OEVXazA?oc=5",
       "published": "2026-12-26T14:45:21+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "Shah Rukh Khan’s 'King' cuts nine minutes: Since when did paying audiences become guinea pigs? - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNFlENGhXZGphWWNhMkNqMnEwRzlnMFNsMVdfYmtUNEpGem1sRWpENUpyNENBUGFCOXpMQk96Z3ByM1RYWDBiVnktVTF2Y1ZYS3NRek5CRDM2aW1TT3N0c20wcGpuX1ZIUVAxbFgtSGtvdldaQjVveWc5eTJmSU13M3pCbElGbUJWbWVXdjlKMjU2LVBaS1RkbGhseUIyTF9wZnlFbkNqT3hGWGE5QVl6Y25SYldYSWZwdHlabktRNzk3WV9ROU1YLU5Edkx2LTdyU1c5TE9fR1pGa2dOaG9j0gHyAUFVX3lxTE8zcGRfZ1d2MlI5a0FGaFhVYU41WnYwV1hCWGtUT19ELVk3TjNzN184cHNlRWtvOWEtZ0tvZ3BrWGRhVnRTYlhXNUtKXy1nRklvSGxYdl9Ubm5DTlpKaWxSdVBRZWloU0RrWVEwSjhvZndHTm1OaHh5RHF1blpQaWswSFlKT2dJSmdfT0ZUUV9rT3RNVktwUGNYQV9LblpsUXJ3bWF0UTI5akdkNld3ZllkZ1pDcGxvd1FNOVFRU3AwWHZxTkFxWVN0OE9UMkhXOWtSSGJ0LUJ2VXM5Ni1YMHJ5TUVaZDN5eVRjOG1Yb0JVVU1R?oc=5",
+      "published": "2026-12-26T09:59:34+00:00"
     },
     {
       "cat": "business",
@@ -227,45 +262,10 @@
     },
     {
       "cat": "uae",
-      "source": "Khaleej Times",
-      "title": "Lamine Yamal enjoys Liwa Festival’s desert attractions, takes a ride on Etihad Rail - Khaleej Times",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWENMWW4xbHJJZWdpTEh3M0libDdXREpmNy15QVJtdVRZV3NfSFBHMVI0a0dGeVdxTlZzczIxVjNHY3EtNjQ4VzFYX25QZTZsZjE3REc3eURQLWtPTHpuZ2F6ZEV2bWh6N3NLRU9UeTBIUUlXa1NUZVQ0LU5CY0hPZzc3a21uNWRpTzNWZm85b21Mb0RB0gGcAUFVX3lxTE45RzEyQkJLdlo4bTJ3WWpqZ1B3VUFaS0xCOGN5WkpldnNwNW9DdVh1WEFEUm5TRHpxczZ0MElxWFRqMmJEbTM5WlZmRXNKeHNQcHVVNlVtZ3pwRlBiZHNua1dNa1U3QWFpNGdPaWxuY3dWTWhybno3VDFtWUYxZDd6cHBRUU5CSVRaLUFVbDk0aFhkWkxsZVpQajFlbg?oc=5",
-      "published": "2026-12-26T08:09:49+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Khaleej Times",
-      "title": "Saudi Arabia scraps tourist visas' profession requirement for GCC residents - Khaleej Times",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeTVxM2pZelF1clA2cDE0N1pvSFNmQjlzaUxpSUtMSUpoT3k3MU1PQ0xXMUREN1p6OG8yZEFZeGtWWVdlN09YaHJHODZ3VzczNTRCZDVsSjZxU0U0d2N0NHF6WFJnTFJSMVdSQW1SWGtnMlFwdHJlUG8zaVEtTTJrdTZYWDBXTkVNS1EzdWYzelVzelU4WnhTNlFUUDdpQW1ySENqVFlfQnhiOW1iMDdVUGUzX2s1QdIBvgFBVV95cUxNaWtlanB2YXJmNXltTzlaZ3docVhLQjFQd1JPRmJFZUd1aERrR3FyclFueW9mZzVFcEo2a0NSY3dVeGxTUEhCZ0dQZ0RHVVVTVHpFNnh2YllXQVA1S1RHUGplX05iWTB1ZXE0dWhnWHdadVptdklXU3M4dzBtQTZ3cVJJeWVYdnJOXzRKTmtuM1FsQldpQlFWVy1GNC1LRkU5YlhiLWlvTXY1bHhUZnRMMVZ3MGctN0VYRE10TjdB?oc=5",
-      "published": "2026-12-26T05:24:32+00:00"
-    },
-    {
-      "cat": "uae",
       "source": "Gulf News",
-      "title": "Khabib Nurmagomedov breaks silence on divorce rumours - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTTgzWGFHaDNOSC1jTnVnTkpTNkdOVXp2dzlIWlh0NkNzUGFRWnpkNE9lODRJWGgzbzhGM0dSdDF0UGxoZXhjek1ZbVZWdXcyTnJYcWdLNmVuQWpjdU8xVkNrVVl1MUtERUxGWkh5cFhMMzg3VUxKQ3dGSFN1ZW15Z1VRb3hZRk5hQk44QzBobUsyaDEzT19V0gGnAUFVX3lxTE1zZU1yVnNiQVd5VWM4b2xuUVJpTThZMU9BU011MER2RGZEc2YwbnZ2ZV9UYm5Fa0V0SGFkaVYzZUM1VV9aZ3FpZXBoblFkejhFcDhVUjhRQjNWMFkyd0dsZFg5RS1KRkNaYkxaRnRyNWZnRDhMZ0ZsaTg3cjY1QW5jQURaTVdKNlotZExtYl9zUVZYdHkzU2VVSmVVUHVNVS01dEJSbU1B?oc=5",
-      "published": "2026-12-26T04:37:00+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "How a 22-year-old Dubai resident is taking on travel booking giants - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbHBKUHZjcUpKMUhFR0lfeVpRd19CeWtEc0NWTGJKMGZJYngxV3ZVZDYzQXQzNXB2MWVrM3pCMVVxRXlQNUlld216bFFxUW5tOXVEWURHWnl4VTBqSThzVWdOYWdEclZzeFYtOUdHS3RtQnUzS3JDWEEwSzdmdUxIWXpmRnhqRGNEM0R1b3RWVFFiYnZ0blNKM2xWMm1WdG9GdFl6cW5MU0ZHa2JoalQwTjROVUlLeWdMOTdzN21OUWVRcHhN0gHXAUFVX3lxTFA5MGQ3TWtwb3E0STB0Mjd5T3Nvb2dmV1JwRHZOc3NiUmZoekFxNFBDanFadXFXLXdyQmk1ZFhldnM4MWt1NkZPTi1CUm9YVHU3MVZ4MTNIbU01bEdFVi1lV1Z4ajJ1cEhDZGtNckRuMWJ0aUtvcE9NMXJJUjMwbUdfa29tYVBIUG40dWVOdGxsQzZSclZsYkFMbUJZZWdDdVpPRHFkeE12M0RENUMxakN5QXZHRC14cVlEYXp4aDVueWMxN3ltOUlSLU9sM3UwNDEwRF8zUjFr?oc=5",
-      "published": "2026-12-26T04:00:00+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "Unaccustomed Earth Netflix review: Siddharth sears, Freida Pinto blisters in diluted Jhumpa Lahiri tale - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdUpLUjROYkJtdzFKUWZUUjVMZ2JKbHRLZWM5bHAyUGhseTJEbnZoQU9rOGZDaDNZckxNMUhvQ0JHR1RHd1dkUE1tNW1od1ZZM2wyek52MklvT0tYdi1mN25HMUx2cl9LSWFfeFpCSy1JOXJBT0tSRWN4NnJ2S1NEN0xlRnFGYmFveDRTb2tCcl9BQmxuMFBQeWV5NDRabjlnQUJQRFBJSmROMmZia1lBSmxaWG5TZVI0bl94bzRNcVVuMW5JQTJTYkRJem5CVGg2NkFwUlBqeTlySEV1ZXRuV0RR0gHyAUFVX3lxTE9feEtoRG51V2ZCbVVKamlXV19zTFIyWjY1OTZzTVZXek9QN1c4Zy0xd0YyZFlGWmJCQm9aTmNpR1ExZVNSVGtNSWhKSHlheUVwTXNFOG11SUY1Z1pOanoxaWtsLWlEUGZUTWhzYVFQVjBmYzVYV09fczJQN0tRQjlLaFM5WEtJcklPUmNwd3lsYzhtTTFybzJIdGxnVHVTRnpWeUJrRWYtMVhWaXFoZDBoeEZGQUZubl9zSWFZQ0ZpaFFadk40YW1taDBQTS1sbU5TVjdQZ3BaUWowS0w4QVRSOGk5UnNQSmx6WktXTXRLZXln?oc=5",
-      "published": "2026-12-26T03:00:00+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Khaleej Times",
-      "title": "UAE petrol prices: Will fuel become cheaper in January 2027? - Khaleej Times",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZnZTQ0x4MjdlcmxPMFlSMnhkMzUyQ3ZYY3drbW9ucjluX3NNdFZVRlZtNW43VlE3azFDcDlSVF90UEZ2bzdLaXF2VnVGWEx2TXNvbm80V3R1Yl9LbFljZGFwQy1ka0xCLWlGd0RiS1JRNEpTR0Y2U2RHRmh2ZW42WG91dkRadGpYYWNhbHFqMmpzNG9Qd3hTeDBZQk7SAaQBQVVfeXFMUE92ZHg3VW5LUWdzWkV0MGNNOEcwdVp3WHdkd1dMQ3luWHh4cE9HWlJ0SDdkVVo3UjVHeC00ejBBYUJ6T3lLQXFKRzBWU0d4OUFHMldRX0xma2tUbzBMY2Nyci1odERwbUNYYktJTjJhcC1kZkJOMERtZ3lkejlQUUdsWGVzS3l0VmtaaUo0ZnpSNkRLMGY0NmF0ODdoNGFHdGFuaUY?oc=5",
-      "published": "2026-12-26T01:59:00+00:00"
+      "title": "Virat Kohli, Anushka Sharma's unique rule for their Rs 320 million villa - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSnlXQVJpWUZjWDBld2g1b2dud0dOVVpBY2lWc3RrN21MNzBHNVhVeFBRVUNEQ3Q4QXhuYTNuZWNPQmVLdHFycFFVajR4TFlZTjhrT1BOUjFsWXdjRGtfZ1dRdG85dWtvVFEwRlZwTE5WeTZqMVB4ZHFjdm4xWGl2YzZveHZpVUFTX2JrSVNZdE5qc3gzRUU4RjVLRVoxTXVrWklubjhzbDV2eFc4aHfSAb4BQVVfeXFMT3ljc2h5c25tV2t4Zm8xN2lXS1ppdy1Wc3A2WkFQeDgyX0hRcFNZTUZ6Wm1IU0R3Tk4wSG4tb2hxYWlTaWFfT2h6SkVKc3otdmZJQ2hySWVxWlRoN0UydTlRV3Roa3BpU1l4QVBfQVI2Vm45VkgwVXNOLXNpeVFtXzZOVllKc1cxN3lZSXhJanRVeklwZjBmS0s5Q2l4a0w2cnZWcFloVzNfa2QxSmNBTWNvWnFYNG1mTTdrTDNXZw?oc=5",
+      "published": "2026-12-26T09:05:00+00:00"
     },
     {
       "cat": "tech",
@@ -373,7 +373,7 @@
       "published": "2026-12-23T10:44:09+00:00"
     },
     {
-      "cat": "business",
+      "cat": "tech",
       "source": "BBC News",
       "title": "Why new US chip controls will be all but impossible to enforce",
       "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
@@ -392,13 +392,6 @@
       "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
       "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-22T17:21:29+00:00"
-    },
-    {
-      "cat": "business",
-      "source": "BBC News",
-      "title": "Festive 1p supermarket veg sale causes farmer fury",
-      "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T15:02:11+00:00"
     },
     {
       "cat": "tech",
@@ -427,13 +420,6 @@
       "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
       "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-21T22:46:57+00:00"
-    },
-    {
-      "cat": "tech",
-      "source": "BBC News",
-      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-      "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T20:46:23+00:00"
     }
   ],
   "notes": "News headlines are aggregated from publisher feeds and Google News search results; links open original or aggregator pages. Not real-time stock data."
