@@ -1,12 +1,40 @@
 {
-  "updated_at": "2026-12-27T21:06:06.073136+00:00",
+  "updated_at": "2026-12-28T01:16:16.560118+00:00",
   "stories": [
+    {
+      "cat": "tech",
+      "source": "BBC News",
+      "title": "Indian courts have more than 50 million pending cases - can AI help?",
+      "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-28T00:20:31+00:00"
+    },
+    {
+      "cat": "business",
+      "source": "BBC News",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T22:57:46+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T22:37:54+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T21:55:31+00:00"
+    },
     {
       "cat": "world",
       "source": "BBC News",
       "title": "Serbia's student-led movement declares victory in presidential election",
       "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T20:57:47+00:00"
+      "published": "2026-12-27T21:08:48+00:00"
     },
     {
       "cat": "business",
@@ -25,13 +53,6 @@
     {
       "cat": "world",
       "source": "BBC News",
-      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T18:18:37+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
       "title": "Funeral held for Hezbollah commander killed in Israeli strike",
       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-27T17:51:10+00:00"
@@ -42,13 +63,6 @@
       "title": "Historic Paris BHV department store closes after 170 years",
       "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-27T16:09:39+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T15:37:15+00:00"
     },
     {
       "cat": "world",
@@ -345,7 +359,7 @@
       "published": "2026-12-23T15:14:00+00:00"
     },
     {
-      "cat": "business",
+      "cat": "tech",
       "source": "BBC News",
       "title": "Anthropic's internal AI agents could cheat safety controls, report says",
       "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
@@ -420,13 +434,6 @@
       "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
       "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-21T20:46:23+00:00"
-    },
-    {
-      "cat": "tech",
-      "source": "BBC News",
-      "title": "China vows measures against US laws to restrict AI chip exports",
-      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T15:54:41+00:00"
     }
   ],
   "notes": "News headlines are aggregated from publisher feeds and Google News search results; links open original or aggregator pages. Not real-time stock data."
