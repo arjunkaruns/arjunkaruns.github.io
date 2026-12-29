@@ -1,6 +1,27 @@
 {
-  "updated_at": "2026-12-29T18:07:12.136826+00:00",
+  "updated_at": "2026-12-29T23:44:34.058836+00:00",
   "stories": [
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T22:06:58+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+      "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T21:34:32+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T20:40:58+00:00"
+    },
     {
       "cat": "world",
       "source": "BBC News",
@@ -9,18 +30,18 @@
       "published": "2026-12-29T17:54:00+00:00"
     },
     {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
-      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-29T17:09:57+00:00"
-    },
-    {
       "cat": "business",
       "source": "BBC News",
       "title": "Discount retailer Poundstretcher on brink of administration",
       "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-29T16:18:28+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "Google confirms theft of code from two Gemini AI models in cyberattack; no customer data accessed - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOY0J4NWoxejRZWXI5RXk3N2NweV80UTROSU9TdDdlNFNaSmhlb1RQSDVmUlF5V01xOXpQeF92Yk1LbzlRZTIyWEgya0h2bnhMWnZhc2U0MzlkdDZiOU4yY1ZEeVcteFRJZ0RxRUtFbDFNcEpKSE9zUnZ1NWdGUnE4RUw5SUdHSUY3QlBUMzZFLVB5TFJQSmpYdVF3Tk9uZDQ2UHA2SkNEaE5tWnp2YWtCNDlVTEQxYl9jenoyNGktWmRtUG9rRnRaWnJMWXVrVndtX2RyYVlFVdIB5wFBVV95cUxNWXVIUThmTHlSTEFHbTY0bFhMZXhycm5XT245MDMtaHNtQUo1SjhyX2JzY0R5TnM4c2dzQzlubzVZdFlvZVh5TGxWNmpLWnlKSFV1MU40LUE2aUxXdkR0ZFN0c2NIN09yeWJ4SGd5b2E0bWlkWkM0dXUwMGxGRzgxekU3bTVMekhjZUVzSWc2bUM5eDlkMllsdzI3X0tFRmhvbTIxTThOTkU5c2szbFVZb0c5QTJ1MWIwVmFZNHN0aV9YY0tEdHBkM2pHdWtPUW1Sb19DeVpGZ0lVZVhzWllrbzZVVC1JakE?oc=5",
+      "published": "2026-12-29T16:08:03+00:00"
     },
     {
       "cat": "world",
@@ -37,11 +58,11 @@
       "published": "2026-12-29T13:52:30+00:00"
     },
     {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "US strike on Havana in maps and images",
-      "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-29T13:34:52+00:00"
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "Rahul Dravid called Anushka Sharma the 'best thing' to happen to Virat Kohli: 'Leave him alone' - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZy1tdTZSZmQ1SkFxSTZkRWpjVll6cmhidDJobW9HNVVqQmxOLU1XWWRKeTN5STFyWWh1ZkRLbmNqbE5xN2RmWjlwRU9GLUMzWk9UWWJ5Nnc1ejdRN3BHQzBHSUpYWmY5eWJlSmdTMjRTUno1Rk9IU1N0X3dEYXhjRDdFUXRqNnJRZW56WW5IYjV4Q2JEYWNwNFhhTXUwTUZEUGV1LUFmMVpvYlVkZU5BYWdtNnhZZ2pPSS14TThSdk1KaGlJVzYxZVUyZzhaNjJHbG840gHjAUFVX3lxTE8wcElydDdnOWJDVnRjdi11eGdnQk9nWVpudGJtdE1oUjBGUDJFSk90M2FDZG1uQ19uTVhEdkFwaXYxSUc1S0dQYzlxOFRxbnBFc0FKdUVFa3ZVZ3huU3lYOHN3OFlISTVPQjV4TldoMFV5bXpvMEFVQWZScm1pUzdxYzVwVVd5aldlcU5VeTA1ZWx4WkNRQnNLMWVFelVsNGpQLXRnUDRYM19aMmxsS3R5NndEcXBlb1QySkh0SHp4SlRteDgtaWpDQWxLWnlWVmEyQjNfa0JDS2JnZk1QeVI4dGpn?oc=5",
+      "published": "2026-12-29T11:46:02+00:00"
     },
     {
       "cat": "world",
@@ -63,6 +84,20 @@
       "title": "Abu Dhabi National Takaful Company hit by cyber incident, warns customers of possible data breach - Gulf News",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNemxXRDg3UVFuQ0VSU2dkcmdnMDFzV1NnUzhGUEhBczF4OERrMEdnSmUtckVlWHpCcDIySlQ0QVMtWnpJNTRfVFhJS2tha3lkM3pUM2QyMUxiT1JGN010LTNZOVY0aFAxVHU5MHNYZ2FxU3haenhEaklRcnBsSDFmQ1YtREh0TkJ5YmItVmVNLVdQSU1xVmRmQ18ybV8ta1pYOFh6c0J0cjFDVWxkZUN5S29HZkpGZWY1SFHSAcoBQVVfeXFMTk0xNS1oVzFXWTcwU0FYVEk1Qnd0VzVuRnBjWk9pdXczX2Z1cWliYWZOQWF1SFhFLWxDWDdWRzJrOXpZU002OEpXRmg0SjRnWm0yTk11TGVFRlEyVXZSWjF0cGk2RnBqeXRXUDhDWjNMMWVmaktDOGEzY1h6RFg0V2FJblFlQkV5ZktLaHF3akg5TE4xbFdfQlVadkhkM3lMTXhuRjhzRXZubjQtanJwdUVGaUt2aHVTelVvd0pPdnpacGdiYWY2VndFUQ?oc=5",
       "published": "2026-12-29T10:33:48+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Khaleej Times",
+      "title": "Abu Dhabi sets residential rent hike rules based on rental index from Jan 2027 - Khaleej Times",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPXzR2YS1sTHRPSHVOUGpFbW5xWTVndUZuOE1ST3BBYWUyV0NkTDZTN01xaHBfVXhTaUVMbnh3ejBzYlBMb3U3bWNzb3ZLcnVIMDVBSFZ4elNmVGxPZXl6M0lsZld3dEd5X2ZHRm9qRkNhanZoSldhREJET0N3cGJuU29wY3NfeGRIeThhQVdwaC1BUWhEUURLQUJZUjZQbnRCdzExdXozek43SlNORG4xWlNzNXRXczR2RHRMRUYxZzZybDjSAcsBQVVfeXFMTS1NNWc4bjJDQ0xrUHpyUHVYZGFuWk8xaEpyQi16Q3Y1Wlk4Tm83T3loeVN2aFFBV3RaU2tKaW1yenNhMWFKSXNXUm9MVzZyNlVLS2U3bDVWemN0V0w2Um5jUTc5MFFCNll5RnJjTkw3b0xxbmV6UlVDcS1QQjVXc2JjcWFZX1VBSlZRSExHMnFEdjVWbVFReV9UQjB5N0tBejZNMVBYaGt1Y09zUTRiZlpTcElIS2U5NGFLOFVXd29rcTRQQkx1bmlPUkk?oc=5",
+      "published": "2026-12-29T10:33:24+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "Does Cuba really threaten US oil exports? Experts challenge Trump's claims - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUURDa1BTdUduYk55Q19QTWxzS0VYS1RVNU1iOFMzRTdLNS1Bc0ROY3FaMW5Ic1E0RXBYMFd6dy1vV0xzeUpwX0lIcXJDbTZKQlF5OFJ2Ni1KV3l3UWtJQ0xVM25kYlNwT2RZVHU5VGhrczIxek50VHU0Z2xjMFJKcmhKNjlsNGFxX0c3aDVOTTJnVzV3VGt4cVN5QjJ5c3pkRWZYUGZtSnd1SzRfajNqdk9UcHhZNHA2RlZhcNIBzwFBVV95cUxNNEJzYTd0TFF6MHVpWHdIOEZWWjRLY1JrM3I5aE11b0xkMmxiNW1wZnVYa1dHekR3Z3kzTjFFeExwVTd3UGNLSkpWTkdNYVlyNF9mVngwbGZZUnNuN2IwQTR0R0ltOEx3bTBXTmxmb2x6dzRhbDNmLXVraDhoamM1dHJEYzZVbzNKZDZWUVdaUVk2QnNuSHZINnpfSzRGejZBUjdaQlh6UW5uZHo0ZkpENHZhWlFLQ0t2MTZUR3A1ckp6a3BwTkpnWHFCeFNsWkE?oc=5",
+      "published": "2026-12-29T07:45:32+00:00"
     },
     {
       "cat": "uae",
@@ -102,6 +137,13 @@
     {
       "cat": "uae",
       "source": "Gulf News",
+      "title": "'Secret' Iran oil deal: Reformist leader Marashi denies meeting US envoy in Turkey - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWm9IbTFXUmdPRzgwb2NvUmtUckx5V3NkeE16dUJmOE1BRllON19WZFIwemV3aUlzVUU1anpORXVkenB1clVTQnhjY1A2MGNqY3dDMkxabW1vcERWdmRpREo3dmh2MmpieV9GWDNlMktxYTBCSkRvYTkyRDJRYUIyTnAxT2pzdkdaQUFzaWc3RlZ6YUNRRHA3alBBbk9UNUU1MHMzT183cnlZakZuRldGQm9KMmh2aHY0b0RNTTVneEvSAdMBQVVfeXFMUDFvVHlyMVdkOENTWGhGSEtLMzFOT1VuRWJNbTFDT29JQ0NzOW9iaUJLTGZKQUR0eVlaS3dyd08xVU1CY0xUS19rblc0MWVpRVdYT0swdXp2LUEzT2d3SWNzMUhpMVVsRUtwcHdWeTFFVmZWbjBWWEpTN1FFZ05YUVM3ejVaME1mVnJyZFJRUlRib2VEZGVpcDlJOS1rMHFQYVRTTUhJWGtRYXRXLUp2WkN3MzBYSE1kdks2dlp6a2I5allqR3VNclJuRF8tdTBZLUdWNA?oc=5",
+      "published": "2026-12-28T23:04:39+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Gulf News",
       "title": "US winter storm brings travel chaos, power cuts and floods - Gulf News",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWkpISGxIR3JvRnFDLU03aG1Fejk3RlVPNmpZTlk2RWQySlNGLU4wMTZyYWFUWGtTLW9uTVNFQjdGeEVNRDkxX09wMlFFMFZyM1d6c3pyczFoR09uRWJqcVotV2E2UDJ0NWN3Qk1ncEdwalh0WFBOdnp5d1laUmpMVTU0LUh1R284TlR5SzZXUmpUTE5wSEpUM1ltWjZjaDVwLTVubVFqaUZJZw?oc=5",
       "published": "2026-12-28T19:33:09+00:00"
@@ -115,24 +157,10 @@
     },
     {
       "cat": "uae",
-      "source": "Khaleej Times",
-      "title": "Globe Soccer Awards in Dubai: Mbappe's childhood dream comes full circle with Ronaldo - Khaleej Times",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLVAtOVU2ZE55aWFuZ3B5dVczS01FcFVwU1NHRG1DeEd1TmlCenFzN29idUJsT1J4M3g3bWs4VV9ZbVd3M0xqRWU3WHlnbC02eENyWjREV2VRbkNlRlZvajkyT19WTkp1SFZSd0FCRzBEVjlQV2c5MlNCaHZmSEo3NW1xQ1hNR0ZycHZKWWgyN2Z1N2loTDJBMWRiZnBNT1NGc2JxUTdHQmxkR1lSd0lZ0gG3AUFVX3lxTE1nRWNDTkFhdUNEbEhNbVBYSFo5dU43Vy1hZFhncFdhVW1nSUdaRXhyYUxNUEd1eWZXM0UzNE84SzhFYTlHd2M2dnJlTE5LVkt4MjMtcldpQWIwbnJYMDJqb3NKUnN2TDh3RVg2N2ZlYWgydkNtcmxoT1U1Zl9xZmlxNjY2VVFGTXlwamtyV2ZIRGFRdHhwMDVnZjVJa1hXSVdLY3J2RTREV0tpYVNwVGxkVVZGVnNBbw?oc=5",
-      "published": "2026-12-28T16:29:40+00:00"
-    },
-    {
-      "cat": "uae",
       "source": "Gulf News",
-      "title": "Dubai brokers face Dh50,000 fine, three-month suspension over inappropriate ads - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZnlCTFo1YnZkTWJSRGl1aXhJX05ZaHZaNE5ZMG05TWpNakcydnBPX1JxdHBGYjBsY1dRcW5UYUY5d2dGUzNKRGxnbHdMYWtocWZackJnTktNaGctMS1xZVFpQVZiVkNReWNGUDFwTnRjTXh4c0otSWtNb2JZb09rZmE0UDdWR0pLbVNKUnVpRHRIZFhKNDVqa2U4M0tpMU5EZDZEQTg5Vm5fdjIxbkhFWmFwbXVhZzdQQWx6VVQyZTA4ajVOUUZF0gHaAUFVX3lxTE41SF9fOU5vaVZFUHUtTVFQRnI5SS1xRUhVendMbC1zM3VudGQyVlBZSElHMmhUajZObi1BM2l5VXo0eUw4ZTRPVjlyYWdSMzA1ZkxDVDU5TWxPU3B3N2R4Mzd4OW00MVV2aERMcnN2c0NQQ1VERWNLenk5S0R1WjFTd2Iya1Fta1N3MWxFUk9GNWlod2dETkxqbUxnMnFHaFFpQ1FJWG9VMEdrOUNWdkFzZWhkblZNQnlVeXZwMTRzREkyeU9sZVNxLWRLY2hlanRQSFoza3NMakRn?oc=5",
-      "published": "2026-12-28T14:19:33+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "UAE set to enter global pickleball league race with Sania Mirza - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVE9pOEQ3eGg3VkZMTHI1MW5TcEdZek11bmZWWU55TXdMbWZpU3VkWU5Fcmg0T0N6c0JHRm1EX1NPeGRjUEZNZW5abjAzNnhxUFBTNTkzcnd5dTdnLXo0WVJMV0ZUMDliTS1VdFZJU0tiakQ3aTdRaUUtS0dBdGN0TVpDeEl2V3NKU2Z1TmpyR2hDUjRWcmNWNlU2NkdTc0dFdVB3MtIBtAFBVV95cUxPMmo2T3otaGVocm54R1hHdG9kNTY0bGRieTg2NFJDVDFkdnlOcGRNM1Q0cm5qNXZmclNNaFZwQXF5eHpfaWtLT0V3MVNDVnBZMUo0N095NnA1MFlMcDVQaXE4VGN2eVRMeml3bTZmcml3MDI4bEZzMVZNTUtRWk0wa0xjRXZOM3Qza0NMcWtISFhPa1RXWFhObmstQ0JhSUZWZ3FNT3l4SWZSWHhYa19mbm1OLWM?oc=5",
-      "published": "2026-12-28T13:16:42+00:00"
+      "title": "Avengers: Doomsday memes rage on as fans say film 'gets worse' the more you think about it - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVUtQbmlMTXplb3JyNlJidTNqWGtzdXJGSHNxVHotUGFFZUZQTTdIamFKcFNLLTQ4MFpCWUp4dmlOYkpBcndmMjNnazhkRzkzUG5qMXc4bEVOOTdZSUEzb2VZTjYxQXBoWUdqMUhILWNZME5sQmdUWDFRZHY2MlJlOWRXUmlmZ1NDa2dWRnJ1dm9zUmpkZnU4QkxQVkxaSVdseUlGc2tBNEplS1p2OFl2UmhySzBlTGpjZWVmQWRmXzh6YUt2V2M4Nm16X0hMcU3SAd8BQVVfeXFMUFg2NktoRWtjMUtRRERKaTNqdDdvSjFOYWk4M2ZNcGgxaU82Z09aUXpJNXpHcWRHYUU1bndINjZrY0RoMnVoYmhSWUNfcVk3YUY5bnpYN053NkxQLVQzaDNkRkJDbHFadnBEaUIwZExqTGVwaEx5VFUwMnJuWDBDT2pzdjBUN2xzSFZVSko1a0NRVi1YTTlhTndtd0Fwd2I5a29ZUHFLSnA0ekpiUlJVUzFGUGZrbHdDckxhV2dJTVkzNlh3VmEwQmFSdWRJSTdHSGoweDZ0WlZjMXRsSUR1Zw?oc=5",
+      "published": "2026-12-28T11:35:14+00:00"
     },
     {
       "cat": "uae",
@@ -212,13 +240,6 @@
       "published": "2026-12-28T03:10:33+00:00"
     },
     {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "Trump sends Tehran 'secret, urgent' message: Report - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNME9zTkMtcVdjaUthZkROZ1ZGVzVsVEh0TGdwemx6WnN2SjJ2UTFORU5GWXRWOXlpVF9TQXJaSnR0UG5yRTNRUHh2a2RQYkJmcFlCVkdjWVJOZFZfTEJZaTJ2VzJRQmJoRmVQNEZGRnZ1Sko0VjUwQXdia19mQkstVzZGVVNpam1DOUJPS3hLRVVOaWtXdUHSAagBQVVfeXFMTnhPUVMydC1RNnlSSzA3LXplWTZzNnZiZnJSa1IyVkhORVpReFNyVnFmb0Y1Z2UwYnhZeTFNSVRDWUU3bWN3MFNOQ011cUdWWGxobUFTUnlsdTNPcGsyLUVjRUNQdEpzaWRWcVBzeUZNeU5xOTkxY1pzeEh5MlZHdTZONGE5TWhnX3hoSGFxTXEyc0lrS1BCb2lFaDRmZW1PTWoxc0tuSFRQ?oc=5",
-      "published": "2026-12-28T02:40:12+00:00"
-    },
-    {
       "cat": "world",
       "source": "BBC News",
       "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
@@ -233,13 +254,6 @@
       "published": "2026-12-28T00:20:31+00:00"
     },
     {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "US facilitated 105 vessel transits through Hormuz between December 24 and 26: report - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOc3N0bTBhWnc5b2ZJbkVIZV9Vb0FCNTVtSFplTnFRSy1vWGhxWjBERXFmcENMaXV0OFhNaUlaVU96LXdIN19XNzhFWVpXMXJ3eWVpUXdwVUtWYWJYNS1LSlN2MGk1ZURSYTBaMEdpOExjM1d0NzRvN3VJMU0zV1lHVURBOFh5VHpwWG9XaTF4MkxNU3llaGEtamVyTmdSelpSM1hpdmEwY21RS0hvYm1nWkxJZ3pFMlBlUUd6SjRRMFB3dmwxaFHSAdgBQVVfeXFMUDM4UWtTTVE1LUdacUxDQ3R2N2g5dXQyc3U1X0Q3alhBb011S1RJVm5mTFJzUGhIUV9rRk5aUWlGT25iYWtOR0dQdXlldmxSTnJraUplbnFrN3N4QkRuMFhmSFNNT2lpcDZDazNIYmpMUEhmVC1HS3BSZTVTV2FhUTFhQXVobVdKSXloc1VrT25nTENVNVZWb0FHXzViRUFtRVlma2haOXhPNU9hRzI0cUs1eFFfNnlPRFFCOHUxOVlfMUxQbTFCSkNUTm1XQkwwRDFxY1RyM3Ez?oc=5",
-      "published": "2026-12-27T23:26:56+00:00"
-    },
-    {
       "cat": "world",
       "source": "BBC News",
       "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
@@ -252,13 +266,6 @@
       "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
       "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-27T19:16:26+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "Saudi Arabia’s desert turns white as rare frost blankets golden sand dunes - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWmZLNENjdVZKMzhjX3NPbmJFNGVCcW5GQ0VJRGJ5QkUwNWpjOGRSa056bEp2TWdyak9MR0RMX0k2UzZiQVdVdXl1VEU4cXNoMnZzTFNJay1DYWlReEVTWGhMRkVvVGJ3eG9GbTNhLWJLc0JPOGZFSnBWTkdIMUt0bTNVOUNhTHIzVjFpN1pMWHlSZlR4N1BmejNWdUZ4cmJ1eFM1dk15NUFjVzZuaHIxcDE2UG9Uc3dCdkIwMWNreEbSAdYBQVVfeXFMUG1NS0ozVEtoS0k3Mm9fTWdBeTl1VHRULVVaZHVoNl9Id3RvOWtieE9ZNXBlX0NJTGI4OE52Z3I4Z21CUWZxekNrQjNwc3FyVVIzdTBuckx3UnFvSWtyM0w2dTlTMTNiNUNHaEJ0NWExM043NWd0cGxFY2tiRDFOLVZmOFktUUc2dEJtV0NNbndaYXlJWUNFWWY4bVZoMmpyWnN3T3EzUC1IN1JQZkdnRlFTeElrX2FRSE5JSXM3c3gzREppRlNEQkl0Z2ZHSThnQUZfaUxSZw?oc=5",
-      "published": "2026-12-27T18:57:07+00:00"
     },
     {
       "cat": "world",
@@ -280,13 +287,6 @@
       "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
       "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-27T13:34:38+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T08:33:11+00:00"
     },
     {
       "cat": "business",
@@ -329,6 +329,13 @@
       "title": "ADNOC L&S To Acquire Gas Carriers For $525M In Fleet Expansion - Forbes Middle East",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVXl5RUxZOWZ5YnFhRXhGM1QxTzVfV2pCRFJHYmc2d3RKeTdMd0FKbFl2ei1CZHdwYUNNNE1pLVN4TzgzOEtOblNnRlgybUJOZVJKNk40aWZ6aC00NXNYakNGbmo4dm56NkZ1RWxMU1o0N2hHbVMzNER6aGV0UkM4WjRrREN1UEdLTW5mbnRLYXowMmdmT3FIZEt3WUs5RzNPb3FTd1JMVDlaZUFP?oc=5",
       "published": "2026-12-25T10:06:24+00:00"
+    },
+    {
+      "cat": "adx",
+      "source": "iMarine",
+      "title": "ADNOC L&S to Acquire Four Secondhand VLGCs for Approximately $525 Million - iMarine",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5fYlVsSmRmNDFvUnU2VHB4emF4VkZjRzQ0V2N3bTUwZGVzUTl0UXZod2tpZVhQcE5jdmRFTTdPUHkwX2xVbjRPY2t5YTNlR0U?oc=5",
+      "published": "2026-12-25T08:00:00+00:00"
     },
     {
       "cat": "business",
