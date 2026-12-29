@@ -1,19 +1,75 @@
 {
-  "updated_at": "2026-12-29T10:05:39.316830+00:00",
+  "updated_at": "2026-12-29T18:07:12.136826+00:00",
   "stories": [
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T17:54:00+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T17:09:57+00:00"
+    },
+    {
+      "cat": "business",
+      "source": "BBC News",
+      "title": "Discount retailer Poundstretcher on brink of administration",
+      "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T16:18:28+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "One dead and five injured after California Sikh temple shooting",
+      "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T14:27:41+00:00"
+    },
     {
       "cat": "world",
       "source": "BBC News",
       "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
       "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-29T09:13:04+00:00"
+      "published": "2026-12-29T13:52:30+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "US strike on Havana in maps and images",
+      "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T13:34:52+00:00"
     },
     {
       "cat": "world",
       "source": "BBC News",
       "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
       "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-29T05:11:42+00:00"
+      "published": "2026-12-29T11:22:35+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+      "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T11:19:52+00:00"
+    },
+    {
+      "cat": "adx",
+      "source": "Gulf News",
+      "title": "Abu Dhabi National Takaful Company hit by cyber incident, warns customers of possible data breach - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNemxXRDg3UVFuQ0VSU2dkcmdnMDFzV1NnUzhGUEhBczF4OERrMEdnSmUtckVlWHpCcDIySlQ0QVMtWnpJNTRfVFhJS2tha3lkM3pUM2QyMUxiT1JGN010LTNZOVY0aFAxVHU5MHNYZ2FxU3haenhEaklRcnBsSDFmQ1YtREh0TkJ5YmItVmVNLVdQSU1xVmRmQ18ybV8ta1pYOFh6c0J0cjFDVWxkZUN5S29HZkpGZWY1SFHSAcoBQVVfeXFMTk0xNS1oVzFXWTcwU0FYVEk1Qnd0VzVuRnBjWk9pdXczX2Z1cWliYWZOQWF1SFhFLWxDWDdWRzJrOXpZU002OEpXRmg0SjRnWm0yTk11TGVFRlEyVXZSWjF0cGk2RnBqeXRXUDhDWjNMMWVmaktDOGEzY1h6RFg0V2FJblFlQkV5ZktLaHF3akg5TE4xbFdfQlVadkhkM3lMTXhuRjhzRXZubjQtanJwdUVGaUt2aHVTelVvd0pPdnpacGdiYWY2VndFUQ?oc=5",
+      "published": "2026-12-29T10:33:48+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "The psychology of choice - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5IdWxpR0lzYWVmd1ZwLWplWWg4T0RKZV9lVHRBZmM2bUJ1eEVTRklnamk3X1RxQ1dmWWIxVTRiT0dIeDRtdnlSdU4zdlAybS00SnlKSWZLTVRVcjUxNEZqNkg4MEJiZXNfandyaGRfNmthX3hZVlHSAYYBQVVfeXFMTk56TUlEVTdSN1o3ZWhlRWJJSWFZZTBienE4NzY0dlVCU2VqTnNHZkQwZm8zYUZDQW9rVWNtV0dEaHRXaFJsWDVFNk0tNFJ6LVJJam43MHZpWEJQWEhxbFpYVU1IWE84bXlieTdhNng0N3U5X3l1YXhPS2R5azNuMXBUNXluZHc?oc=5",
+      "published": "2026-12-29T04:43:01+00:00"
     },
     {
       "cat": "uae",
@@ -39,23 +95,9 @@
     {
       "cat": "world",
       "source": "BBC News",
-      "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
-      "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-29T01:01:47+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
       "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
       "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-29T00:02:30+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Putin admits Russian cruise missile entered Finnish airspace",
-      "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T20:03:17+00:00"
     },
     {
       "cat": "uae",
@@ -63,13 +105,6 @@
       "title": "US winter storm brings travel chaos, power cuts and floods - Gulf News",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWkpISGxIR3JvRnFDLU03aG1Fejk3RlVPNmpZTlk2RWQySlNGLU4wMTZyYWFUWGtTLW9uTVNFQjdGeEVNRDkxX09wMlFFMFZyM1d6c3pyczFoR09uRWJqcVotV2E2UDJ0NWN3Qk1ncEdwalh0WFBOdnp5d1laUmpMVTU0LUh1R284TlR5SzZXUmpUTE5wSEpUM1ltWjZjaDVwLTVubVFqaUZJZw?oc=5",
       "published": "2026-12-28T19:33:09+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
-      "url": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T19:00:14+00:00"
     },
     {
       "cat": "uae",
@@ -98,13 +133,6 @@
       "title": "UAE set to enter global pickleball league race with Sania Mirza - Gulf News",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVE9pOEQ3eGg3VkZMTHI1MW5TcEdZek11bmZWWU55TXdMbWZpU3VkWU5Fcmg0T0N6c0JHRm1EX1NPeGRjUEZNZW5abjAzNnhxUFBTNTkzcnd5dTdnLXo0WVJMV0ZUMDliTS1VdFZJU0tiakQ3aTdRaUUtS0dBdGN0TVpDeEl2V3NKU2Z1TmpyR2hDUjRWcmNWNlU2NkdTc0dFdVB3MtIBtAFBVV95cUxPMmo2T3otaGVocm54R1hHdG9kNTY0bGRieTg2NFJDVDFkdnlOcGRNM1Q0cm5qNXZmclNNaFZwQXF5eHpfaWtLT0V3MVNDVnBZMUo0N095NnA1MFlMcDVQaXE4VGN2eVRMeml3bTZmcml3MDI4bEZzMVZNTUtRWk0wa0xjRXZOM3Qza0NMcWtISFhPa1RXWFhObmstQ0JhSUZWZ3FNT3l4SWZSWHhYa19mbm1OLWM?oc=5",
       "published": "2026-12-28T13:16:42+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "Avengers: Doomsday memes rage on as fans say film 'gets worse' the more you think about it - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVUtQbmlMTXplb3JyNlJidTNqWGtzdXJGSHNxVHotUGFFZUZQTTdIamFKcFNLLTQ4MFpCWUp4dmlOYkpBcndmMjNnazhkRzkzUG5qMXc4bEVOOTdZSUEzb2VZTjYxQXBoWUdqMUhILWNZME5sQmdUWDFRZHY2MlJlOWRXUmlmZ1NDa2dWRnJ1dm9zUmpkZnU4QkxQVkxaSVdseUlGc2tBNEplS1p2OFl2UmhySzBlTGpjZWVmQWRmXzh6YUt2V2M4Nm16X0hMcU3SAd8BQVVfeXFMUFg2NktoRWtjMUtRRERKaTNqdDdvSjFOYWk4M2ZNcGgxaU82Z09aUXpJNXpHcWRHYUU1bndINjZrY0RoMnVoYmhSWUNfcVk3YUY5bnpYN053NkxQLVQzaDNkRkJDbHFadnBEaUIwZExqTGVwaEx5VFUwMnJuWDBDT2pzdjBUN2xzSFZVSko1a0NRVi1YTTlhTndtd0Fwd2I5a29ZUHFLSnA0ekpiUlJVUzFGUGZrbHdDckxhV2dJTVkzNlh3VmEwQmFSdWRJSTdHSGoweDZ0WlZjMXRsSUR1Zw?oc=5",
-      "published": "2026-12-28T11:35:14+00:00"
     },
     {
       "cat": "uae",
@@ -170,13 +198,6 @@
       "published": "2026-12-28T04:17:24+00:00"
     },
     {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "Imran Khan says daughter Imara, 12, now finds him 'lame': 'My friends shouldn't see you' - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeExrdEliZzdzdDRrcExFamFKMTZjaVJVblZzNnpDOGRZSzRpZjFmZnI2MW5DRnpYZDZURnlFNGJwNmZkc3dIUHltV011Z2NIN0RZdW0xRTgwTVgyTG43VFJGeWNXMDJwV3BSN0NHdkhaUHRYU0loMWxTXzg5b05pUklxbVJWZ2tsVDk1clk3aUtoZnAzeFhITjY3R2JVVjdkRGNrWGQ2dG5DV3pqLUpMUXZ0Z2hTakVsV25TS3AwXzNFUzlFbFHSAdYBQVVfeXFMUE1FbklkSlp3cGtnYnN5ZS1KWGhIRXdUYkktbTJMajh5UzNIR2ZKLTZmX1NPczFGUk1vckFpc3hfdlNzZ0Z0Yk9MU0ZPMkhMd2lnb3BHclNrQkpsRTY3cG9RaWl0TGl0TkY1MzhIY05XaHJFLUxmQ0g1Nlg5QXlQOVlpVUZDUS15Q1R2LXhXUzd0UjZLOC1PNUNwVVVpMUJwNVlYZGE1NjQ2U1ctZ2Z5em1kZWpEQWRZY0VTNk9YeVBXaHVWa2hWb0o4cW5lTmNKajR6aXdKZw?oc=5",
-      "published": "2026-12-28T04:15:00+00:00"
-    },
-    {
       "cat": "business",
       "source": "BBC News",
       "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
@@ -212,6 +233,13 @@
       "published": "2026-12-28T00:20:31+00:00"
     },
     {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "US facilitated 105 vessel transits through Hormuz between December 24 and 26: report - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOc3N0bTBhWnc5b2ZJbkVIZV9Vb0FCNTVtSFplTnFRSy1vWGhxWjBERXFmcENMaXV0OFhNaUlaVU96LXdIN19XNzhFWVpXMXJ3eWVpUXdwVUtWYWJYNS1LSlN2MGk1ZURSYTBaMEdpOExjM1d0NzRvN3VJMU0zV1lHVURBOFh5VHpwWG9XaTF4MkxNU3llaGEtamVyTmdSelpSM1hpdmEwY21RS0hvYm1nWkxJZ3pFMlBlUUd6SjRRMFB3dmwxaFHSAdgBQVVfeXFMUDM4UWtTTVE1LUdacUxDQ3R2N2g5dXQyc3U1X0Q3alhBb011S1RJVm5mTFJzUGhIUV9rRk5aUWlGT25iYWtOR0dQdXlldmxSTnJraUplbnFrN3N4QkRuMFhmSFNNT2lpcDZDazNIYmpMUEhmVC1HS3BSZTVTV2FhUTFhQXVobVdKSXloc1VrT25nTENVNVZWb0FHXzViRUFtRVlma2haOXhPNU9hRzI0cUs1eFFfNnlPRFFCOHUxOVlfMUxQbTFCSkNUTm1XQkwwRDFxY1RyM3Ez?oc=5",
+      "published": "2026-12-27T23:26:56+00:00"
+    },
+    {
       "cat": "world",
       "source": "BBC News",
       "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
@@ -240,7 +268,7 @@
       "published": "2026-12-27T17:51:10+00:00"
     },
     {
-      "cat": "world",
+      "cat": "business",
       "source": "BBC News",
       "title": "Historic Paris BHV department store closes after 170 years",
       "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
@@ -252,13 +280,6 @@
       "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
       "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-27T13:34:38+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T09:13:58+00:00"
     },
     {
       "cat": "world",
@@ -304,24 +325,10 @@
     },
     {
       "cat": "adx",
-      "source": "Gulf News",
-      "title": "ADNOC L&S to buy four giant gas carriers in Dh1.93 billion fleet expansion - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSzdUR3JWSGFzQ29GM2RPZjdZdkV0b3V0VHRxMmxFeVV1bUo2NzJRSUJwNXlQSnF1Um96YzA1Q0ZCR2c3Qk16aVRtS1FpNzF6WlBMeGJmbmhJMFZ0TTdJOEw2WW40alJ3U2c1UzlabHYxZFB5U0NPRjRodG5lbi1QQjNmcWFobW45NEtfUU9hYTd1emhiQy1JeVFQc2NjMDExUTFsUjd1QmUwVkZ1UzdfZlRub3BfM1IwbTVlbFhB0gHQAUFVX3lxTE83b1VwYUNvdkdUcEpkWlp0b0lieThTelpKRllkbEk1RWV0TlJvcDV3ZEhHMTlMRTVwN3ZzaVV6M3Q0MHREVjQ5cGxrRUJLOGdUVUx6aVBlclVMVldmU2NSa0laTExBcjRFUDZkREY1S0Jqa2lBb3JLdnhLTjJGLUtDQmZRektKNnVMZFEwSFlGSGlkdHRLVXpsUzFjZ0ZRR0VjeWNpSWxrdDF1YmhYWGIzckVRZC1SbkJuNi1tUDVGNHZkc3VvblQ0eVhHY3ViQUc?oc=5",
-      "published": "2026-12-25T11:37:52+00:00"
-    },
-    {
-      "cat": "adx",
       "source": "Forbes Middle East",
       "title": "ADNOC L&S To Acquire Gas Carriers For $525M In Fleet Expansion - Forbes Middle East",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVXl5RUxZOWZ5YnFhRXhGM1QxTzVfV2pCRFJHYmc2d3RKeTdMd0FKbFl2ei1CZHdwYUNNNE1pLVN4TzgzOEtOblNnRlgybUJOZVJKNk40aWZ6aC00NXNYakNGbmo4dm56NkZ1RWxMU1o0N2hHbVMzNER6aGV0UkM4WjRrREN1UEdLTW5mbnRLYXowMmdmT3FIZEt3WUs5RzNPb3FTd1JMVDlaZUFP?oc=5",
       "published": "2026-12-25T10:06:24+00:00"
-    },
-    {
-      "cat": "adx",
-      "source": "iMarine",
-      "title": "ADNOC L&S to Acquire Four Secondhand VLGCs for Approximately $525 Million - iMarine",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5fYlVsSmRmNDFvUnU2VHB4emF4VkZjRzQ0V2N3bTUwZGVzUTl0UXZod2tpZVhQcE5jdmRFTTdPUHkwX2xVbjRPY2t5YTNlR0U?oc=5",
-      "published": "2026-12-25T08:00:00+00:00"
     },
     {
       "cat": "business",
@@ -350,13 +357,6 @@
       "title": "US and China agree to extend trade truce by six months",
       "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-24T14:25:11+00:00"
-    },
-    {
-      "cat": "business",
-      "source": "BBC News",
-      "title": "Giant airship company goes into administration",
-      "url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T13:34:28+00:00"
     },
     {
       "cat": "tech",
