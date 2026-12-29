@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-28T19:28:02.649393+00:00",
+  "updated_at": "2026-12-29T02:37:31.118696+00:00",
   "stories": [
+    {
+      "cat": "tech",
+      "source": "BBC News",
+      "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+      "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T01:44:59+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T00:02:30+00:00"
+    },
     {
       "cat": "world",
       "source": "BBC News",
@@ -17,24 +31,10 @@
     },
     {
       "cat": "uae",
-      "source": "Khaleej Times",
-      "title": "'Freedom, freedom': Cubans in Miami's Little Havana celebrate US strikes - Khaleej Times",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaFFOMkE3bVRNcWdUN0oydThSY2pTd0t2NVplWGxmdFdoOXF1aVlzQVZZNzI5SDhvc0ZhR3pjanMtUjFEbkdaLUJocGZnWHBtQnVmVFN1S2NJcE5tNmJucEFLZXdxSVNNbnR5dDk1eDR5dTJia1kzWWZ5NG1WWmJhWWJNRTgtMWFlYm9BLUtOVkxQVFZLaHh4dUlVeFdKMTDSAacBQVVfeXFMTjlOcURnbGRKc3Zhb0dqVHFjMlh3cHJHQ1FjMnRSWVk2MFZNRjBDb0NMbDJwMzRxSThWaTNlekhTN01JYUFaLURqTjluQVNVUGJ4RmVSaGJIUzhuYWdiUnNPNW1OX010akprSy1lOGIxejFRRkx1MjJYejh2YlZiY3dwWlFDZnBIQ0NCSURhNlFGZ08tVkRVWFhaSDRXeEFIM2ExSkVCWWM?oc=5",
-      "published": "2026-12-28T14:06:52+00:00"
-    },
-    {
-      "cat": "uae",
       "source": "Gulf News",
       "title": "Avengers: Doomsday memes rage on as fans say film 'gets worse' the more you think about it - Gulf News",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVUtQbmlMTXplb3JyNlJidTNqWGtzdXJGSHNxVHotUGFFZUZQTTdIamFKcFNLLTQ4MFpCWUp4dmlOYkpBcndmMjNnazhkRzkzUG5qMXc4bEVOOTdZSUEzb2VZTjYxQXBoWUdqMUhILWNZME5sQmdUWDFRZHY2MlJlOWRXUmlmZ1NDa2dWRnJ1dm9zUmpkZnU4QkxQVkxaSVdseUlGc2tBNEplS1p2OFl2UmhySzBlTGpjZWVmQWRmXzh6YUt2V2M4Nm16X0hMcU3SAd8BQVVfeXFMUFg2NktoRWtjMUtRRERKaTNqdDdvSjFOYWk4M2ZNcGgxaU82Z09aUXpJNXpHcWRHYUU1bndINjZrY0RoMnVoYmhSWUNfcVk3YUY5bnpYN053NkxQLVQzaDNkRkJDbHFadnBEaUIwZExqTGVwaEx5VFUwMnJuWDBDT2pzdjBUN2xzSFZVSko1a0NRVi1YTTlhTndtd0Fwd2I5a29ZUHFLSnA0ekpiUlJVUzFGUGZrbHdDckxhV2dJTVkzNlh3VmEwQmFSdWRJSTdHSGoweDZ0WlZjMXRsSUR1Zw?oc=5",
       "published": "2026-12-28T11:35:14+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-      "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T10:58:53+00:00"
     },
     {
       "cat": "uae",
@@ -58,16 +58,9 @@
       "published": "2026-12-28T08:29:23+00:00"
     },
     {
-      "cat": "uae",
-      "source": "Khaleej Times",
-      "title": "UAE weather: Cold spell to ease after eight days of temperatures below 5°C - Khaleej Times",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaUw4QURsRGdYVUZBRS02NDZ0bEhoMThYZkl3UWN1RldSRXBOclItT2JrdkpZYjBQd3FsbXZtOWlsRllsR0c0cTFERFNXQU56NldmUS1BQy1KSTE4aFZGMFBGc2ZTWFdjdEJEV3F3SnRPNFl6ZXhrZmdqbTRmU21LQVJIYTczTUVwaHpxdWpQSHVRRU9YODFHSDVWM0xibEs3UmZPOGYzUUvSAbABQVVfeXFMUEJpdWZIZ1dOTk1jS1c3WkNqOWlONnRjbFpVMFk1dFd4dExNXzRwQ0NlMzREZjVneFEwdzRCTWJaV082OW9iaDc1OVY4N0prd0s4MXRQNDM1cG0wV3NUTmpBQlBGM3huVHBkN2JxMUtqUTlwZktBb3pJSTBwYmVJM1ZmaFJIbWp2Skg3YmlxMHdCci1yTzEtdm4zMndmaDA2blR0WU0zdmVCNnVNZnBrdGw?oc=5",
-      "published": "2026-12-28T08:11:32+00:00"
-    },
-    {
       "cat": "world",
       "source": "BBC News",
-      "title": "Japan executes man who stabbed 19 people in a care home",
+      "title": "Japan executes man who stabbed 19 people to death in a care home",
       "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-28T07:15:27+00:00"
     },
@@ -91,6 +84,20 @@
       "title": "Six injured in shooting at California Sikh temple, suspect detained - Gulf News",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcUNkSmJZd253WnI5SVhzRlN6Y0NqSWVwamNOeHJxQVJjbFVpZFlnRlgzdW5sZHdmZkYxZEZ0NlZxUklERURhbjNTcGVEdHNVTFE2cVBLeEhXMklTVlRZMEUzNU9tcTRaNXBKT09HNG45RGctZ280NktvOGJHZWUyelgzYlhwR3ZFZ2NqWDE5VDZHNXRYb0ZMTVpqOFBnNWc1ejVDVzd2aXhtdTFzYzVF0gHCAUFVX3lxTE0wXy1nNjYtMy1MQVluX1pERndnNE9hZ2ZDT2FPQUhuUXhMQjZXbG11b0E1WnR1aWFqaHYyWlI5RGE3a1FHbEZxQnZqcVJOenBBdkw5RDZHZmgwZ1RUWUVXVXBEeVU1d0RkclhwbnhuZnU5RXFhZ0dFZnpiWVd2bkR2STRVNUprSkstdEF3d09JYmhGcjhQRzYzWEhic3c3Y1Y1YjVpdXhRTnZUV0ZUdjd5OVE2a2VBNVZLa1RWQjZLS3Zn?oc=5",
       "published": "2026-12-28T04:17:24+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "Imran Khan says daughter Imara, 12, now finds him 'lame': 'My friends shouldn't see you' - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeExrdEliZzdzdDRrcExFamFKMTZjaVJVblZzNnpDOGRZSzRpZjFmZnI2MW5DRnpYZDZURnlFNGJwNmZkc3dIUHltV011Z2NIN0RZdW0xRTgwTVgyTG43VFJGeWNXMDJwV3BSN0NHdkhaUHRYU0loMWxTXzg5b05pUklxbVJWZ2tsVDk1clk3aUtoZnAzeFhITjY3R2JVVjdkRGNrWGQ2dG5DV3pqLUpMUXZ0Z2hTakVsV25TS3AwXzNFUzlFbFHSAdYBQVVfeXFMUE1FbklkSlp3cGtnYnN5ZS1KWGhIRXdUYkktbTJMajh5UzNIR2ZKLTZmX1NPczFGUk1vckFpc3hfdlNzZ0Z0Yk9MU0ZPMkhMd2lnb3BHclNrQkpsRTY3cG9RaWl0TGl0TkY1MzhIY05XaHJFLUxmQ0g1Nlg5QXlQOVlpVUZDUS15Q1R2LXhXUzd0UjZLOC1PNUNwVVVpMUJwNVlYZGE1NjQ2U1ctZ2Z5em1kZWpEQWRZY0VTNk9YeVBXaHVWa2hWb0o4cW5lTmNKajR6aXdKZw?oc=5",
+      "published": "2026-12-28T04:15:00+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "French rapper Tiakola cancels tour after 21 die in Cameroon concert stampede - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaTBKU1FCUERMUjZ3cWJZaXNmSDRzalVwaUdvNkY3U1BxRjc1VllQamFITEd4N2pOelMzOWdFYTdxM1AxVTdXdi15X3VLbngzUXJjYVgtMEhEczdWZmNQd1A0b0oxb2ZvRFIxamdrRXN1Q1pRQjE0dVRTUFR5X2RZQ1lWbjAwRlhveEtvVzk5cGlHOGF6cUgxMDk5RS1kU21CcldnVTRSNF9abklVdHl4QUxNbGJNTjRtNWpVNGdvdnHSAdABQVVfeXFMTUtTdlprbkwzUEZ6TWZLN09feVlYNW9tU1loODVYSnFhbS13VkpiLUtXR1dOVExEaFlxaUxXWTBMQmstQUdxQUNUT1BIT2dCWWJITUdMUzluVmJjUjVGQktabXo1LXBsb1NZU2x6QnNuSjhrU29IWjVBNEdjby10YzZpb1VYaEdpOTlFc0duVnIyTEJ3clZuYnZtTlZ5UzdMRzBhVm5xa0haZjRzck90djh3NG11Y1dtd3J4VVNpQ1BQNWNYaTB0OG1NQlhXTmRFZw?oc=5",
+      "published": "2026-12-28T04:01:28+00:00"
     },
     {
       "cat": "world",
@@ -220,6 +227,13 @@
     },
     {
       "cat": "uae",
+      "source": "Gulf News",
+      "title": "flydubai cancels evening flights to and from Beirut amid regional tensions - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdUVXTzN2SU1WOU9LbnFVb3NGM0NXMlowZlY2NHBCRmNHUHdqWlUxY2txQmNZTGx1X2plTEd5NU5EMlptV3JFaDFReTBsWTBUWGFhcUpmQXM1RDN4amZyRlp6cUFLRzkxZ0xQWmNVbkI1ZlFnRlk4YkRqTG45b2Z6SUVMUzdzc1d2UG5iRkZEYnlCcEdibTRkeE5tV0xQMTctY1pMMmdmQVo4UWVHU1BlTFRYa1NDaXRJdUFzX19fNmZuN1HSAdYBQVVfeXFMUEJxTXV5aXplSlhmNVFHSEgwZ1QtU0FaOWlhMDlwSkEtcWQxYWZlUnZhTVlmQ2lxS0JSSlBoMXBqUW93c1RMbVZBN2N0RFNsaENQSW90SUxmUEI5amVtU0hSWEszSG9DWlFPbVpqQTU3UlRmUkJUc2VjMVl2U2M1T0YydXkzUVVyVHB1OVd6SlFfWnBZMXlRcUNLLUtHV01jMGJ3VTk3WUJ0SFdnUU5teXgxVkp4cXUzWWpHNnBJX3ZVc1pONVlFM3ZXQ0Q0NjNrbE9uUHF3Zw?oc=5",
+      "published": "2026-12-27T11:37:31+00:00"
+    },
+    {
+      "cat": "uae",
       "source": "Khaleej Times",
       "title": "Dubai Police honours 5 residents who returned lost jewellery, money up to over Dh20,000 - Khaleej Times",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQODJ2OHZxa2RxWkQxUF9lLS1vTjlLbERHS2Y0RUtTTVZBNFNNOGlScHo2M3lEa3o3UFJQZ19Qb3djMFZiTjZXdnlxM24zMDJveW1KSzJBTVFJaHBoUS0yMXc1NlhteEFIWURzYnhucU1LNlI3Rm9rN0kwY25kTUZMZ2h3WXdmeXhHemktZ1JxMVlHekJRM1J5c3J5VdIBowFBVV95cUxOdG1sOW1MMEppOEFRd05Hck1senBEdmlTbTNoVU1XWFJsb3IwcThUT29GRDdwZmoxb3JMeW5wdW1uZWxTUlpSODB6cGtVMWQwbnJJVFhORjhGc2Y2eTZObGVYVjdiSDNFMU1wdHBBdkY5M0RNbXhvZXlhRms4NF9OZkpkUkRDbURlc0c3dmFPdm55VTM4cGx1ODgtaWJvbnJBRkY4?oc=5",
@@ -245,13 +259,6 @@
       "title": "Record rush to court before no-fault evictions ended",
       "url": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-27T08:03:38+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Khaleej Times",
-      "title": "Dh5,000 fine, jail: UAE parents can be accused of neglect even when child is with nanny - Khaleej Times",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSDFGRXRlYVJLbm0xWlFsVWhWMlJ4b0tnR3laMjFhUGdlTGtGVXVpNEtnSnVzdE9Vc000MFhTNTBEb1VsSXkyMGhHc3ZwQ0FGUUpLV2U5dGdXTGNjczJoRTk3MkJFOUVHcndNQmpMWjVuUHJoeHZ1b2NtclpBQnZKYnNqUkpYdGxjRkRZMlo4cmNNYUXSAZsBQVVfeXFMTnF6dFZwZ3lyOGZfM0NFZGl6Mnh4amFfTHVKQlg2bkVDbTFKSDAwYWV1U0hsazRaYU5oNVBJQi1lTzlLdTI4U3R3V1J5c0NuQ2wtLWlWWXAzRXJJSTNQMlBmMmc0MVJrLVBUa3IzRlAyM3N2LWRoZHowSGltV3VNRC1jX1BNTU1xZEpqcGJyRjZRSDlUZXJHLTB1VUk?oc=5",
-      "published": "2026-12-27T02:00:00+00:00"
     },
     {
       "cat": "business",
@@ -287,6 +294,13 @@
       "title": "ADNOC L&S To Acquire Gas Carriers For $525M In Fleet Expansion - Forbes Middle East",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVXl5RUxZOWZ5YnFhRXhGM1QxTzVfV2pCRFJHYmc2d3RKeTdMd0FKbFl2ei1CZHdwYUNNNE1pLVN4TzgzOEtOblNnRlgybUJOZVJKNk40aWZ6aC00NXNYakNGbmo4dm56NkZ1RWxMU1o0N2hHbVMzNER6aGV0UkM4WjRrREN1UEdLTW5mbnRLYXowMmdmT3FIZEt3WUs5RzNPb3FTd1JMVDlaZUFP?oc=5",
       "published": "2026-12-25T09:50:10+00:00"
+    },
+    {
+      "cat": "adx",
+      "source": "iMarine",
+      "title": "ADNOC L&S to Acquire Four Secondhand VLGCs for Approximately $525 Million - iMarine",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5fYlVsSmRmNDFvUnU2VHB4emF4VkZjRzQ0V2N3bTUwZGVzUTl0UXZod2tpZVhQcE5jdmRFTTdPUHkwX2xVbjRPY2t5YTNlR0U?oc=5",
+      "published": "2026-12-25T08:00:00+00:00"
     },
     {
       "cat": "business",
@@ -329,13 +343,6 @@
       "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
       "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-24T12:52:12+00:00"
-    },
-    {
-      "cat": "adx",
-      "source": "TradingView",
-      "title": "International Holding Company PJSC Market Cap – ADX:IHC - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE45M2pabURhM2dEcXpTWi1VRUpCOE85WVptelJHREEzektPSGlqUGxlZVlDamZIbWxKemxyMnVGV0pXSWhhYmU2ZWQ0dE96N1k2UnNOTkhSRlBBbmVmeVZuTFlSaDNYbGtmTUNYVXRoNnZLdy1K?oc=5",
-      "published": "2026-12-24T11:39:34+00:00"
     },
     {
       "cat": "business",
@@ -413,13 +420,6 @@
       "title": "US passes bill to ban prediction market bets on death and war",
       "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-22T02:55:57+00:00"
-    },
-    {
-      "cat": "tech",
-      "source": "BBC News",
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T22:46:57+00:00"
     }
   ],
   "notes": "News headlines are aggregated from publisher feeds and Google News search results; links open original or aggregator pages. Not real-time stock data."
