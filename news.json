@@ -1,12 +1,68 @@
 {
-  "updated_at": "2026-12-29T23:44:34.058836+00:00",
+  "updated_at": "2026-12-30T03:48:01.727950+00:00",
   "stories": [
     {
       "cat": "world",
       "source": "BBC News",
-      "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T03:43:45+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Khaleej Times",
+      "title": "Khaleej Times - Dubai News, UAE News, Gulf, News, Latest news, Arab news, Gulf News, Dubai Labour News - Khaleej Times",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5fYk8tWjBWRG9iZzVYQWtsRTQxaXpwVDY4OHVmV3ZDd055V2ptWVQzcURXVlN0WGFyUE4xdlFBYWxBcTQ?oc=5",
+      "published": "2026-12-30T02:33:51+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
       "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-29T22:06:58+00:00"
+      "published": "2026-12-30T02:28:36+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T02:07:07+00:00"
+    },
+    {
+      "cat": "business",
+      "source": "BBC News",
+      "title": "India's biggest corporate feuds that went public in 2026",
+      "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T01:40:10+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Cuba backlash puts distance between US and European allies",
+      "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T01:33:11+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T01:21:28+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "The end of the world? Why some experts are worried - and others aren't",
+      "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T01:03:49+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Adoption rights campaigner Philomena Lee dies aged 93",
+      "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T00:47:02+00:00"
     },
     {
       "cat": "world",
@@ -16,18 +72,11 @@
       "published": "2026-12-29T21:34:32+00:00"
     },
     {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-29T20:40:58+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-29T17:54:00+00:00"
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "Indian-origin Silicon Valley CEO admits to $5.6 million H-1B visa fraud in US - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQkYyTUQwS1hsSDRXT2ExekQxSWE0V0tMRXIzTk50TVhHVFFCdThDeUIwa0tQNzZxa2QzdVZrRUwwRkZiMlNpd2dPR21oSF80azdzTlhmZW9WdHE3aGFZYU04eHJQRmVEZUxBRTctSUZpOTJIWDFlWGdDVVRZTzRkVUVkWTdFRUN2cE5ySVlUeUFZN3ZNbkRBRlNUeEVSYzFUMDVDVl9pMWFLSEhhTU1yY3lfU01uUW52dHJLZE5BejTSAdMBQVVfeXFMTTlBOVNJVDV1MXZOZ1d1YnBzRDRFcWpsS2NuLVNCdGtoYnJjRzRvdDYzMTVsN0RwSnpPS3Q5OE1zVklGd25MQlZJR2xmeUVhMVBzLUZWX2U5N0VUUTR2M2drdTdWVzFMc002YjNyOE41T0hIYms3dG9IYV84WVU3RHZyVkYtbW92LVBzLXBCSjJFWmlUeWg0MXUySTg5VE13RnlLWVFPQTF1LVU5SUJ2NXhyWjNZRjlNYTNmMjh3d291cjM2N2RUR0tYWFQ3MG5RRnF1UQ?oc=5",
+      "published": "2026-12-29T20:19:51+00:00"
     },
     {
       "cat": "business",
@@ -114,6 +163,13 @@
       "published": "2026-12-29T02:00:00+00:00"
     },
     {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "Flight disruptions ripple across the Americas after US attack on Cuba - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNmwzV1QwY2F0VkUtZG1DRGd2dV9HbWtxdXJqQl93NjNDcUg2blJwdjhMbVgzd2k0bzdNM1VaZnMwdVNjeE9tX05EaTdfajhXbWo5RXFYRER5d042TnFRR2pHRHhrZ1RoLW0tX0tjSGs0THZuNzlSYUZncmF1R0RjdHBSUTZfTjBhRnhUM3FYTWtBRU90NUZQcndvaFJ3QmNkTDJUcHNyU2ctRklSYWNXVUJKN3dack5Z0gHLAUFVX3lxTE1QWC0xSHQxYXR4SkhDVlBwOHRrb0F2Tzhfdy0tWkY0bmpLVmQzUkFiUDdoQTZGUUNMbXZjMUV3ZTBLcGVTUnp1NWlfRE9aWXZHWGhqbVZ4aUJ3TEV5Yk9CcTlSZEF6d1ZFNHpTR3VqX0dKN3MwaVFaSGQ5N084TXRwTTNhYmVFeElhTXBSRG04Xy1abFl4eVc1ZnlqWFJ6OUdkbnRxVXVOMTduQXlBUXdVYVZsc3FmM1VIM3VUMGwzMHdkRF8tRUp5c3lJ?oc=5",
+      "published": "2026-12-29T01:53:01+00:00"
+    },
+    {
       "cat": "tech",
       "source": "BBC News",
       "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
@@ -126,13 +182,6 @@
       "title": "Democrats push war powers measure after Trump's strikes on Cuba",
       "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-29T01:41:10+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-      "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-29T00:02:30+00:00"
     },
     {
       "cat": "uae",
@@ -154,20 +203,6 @@
       "title": "15-year-old girl dies in Sharjah after fall from building; police investigate - Khaleej Times",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVTdCWFMweGZXUW53bGdGVGJ6VU93aWgxS2ctWU1xTnFlSkViTFZ3SDhUZ1pIaW85NTRCT29qX2FJRloyaHVRdVN2TU81SlBKNllIUU5vaEFMSlUwdnVyd2gxNDlSRlAwaTRxekVzblRVclFZN3h4eTcwcUhiakY5dW1tX0M1R0k4aHZ0eTJrUERLOXVUSDI2bzl0MzPSAaQBQVVfeXFMT1lja2lUTzE3Q0Q3WC1lTGs5QWtrcHVJN1ZPM3lTWHJ2S2ZZUGRaNnY5b1ZFTkZ2WUhPZDRPS1dhY25Xa2FZdVZURlVxSmoyQ2N6c01PTnRNSDh3TWktZnE5bjlqZkRrRzJzR2hSQ2dBcG8xYjQzMXdrc2ZNTEhQelNNNnNURURyS19KMHEtbDE3QjZCZ1BMVXhDU3l4dkdVR1dkNFo?oc=5",
       "published": "2026-12-28T18:58:51+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "Avengers: Doomsday memes rage on as fans say film 'gets worse' the more you think about it - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVUtQbmlMTXplb3JyNlJidTNqWGtzdXJGSHNxVHotUGFFZUZQTTdIamFKcFNLLTQ4MFpCWUp4dmlOYkpBcndmMjNnazhkRzkzUG5qMXc4bEVOOTdZSUEzb2VZTjYxQXBoWUdqMUhILWNZME5sQmdUWDFRZHY2MlJlOWRXUmlmZ1NDa2dWRnJ1dm9zUmpkZnU4QkxQVkxaSVdseUlGc2tBNEplS1p2OFl2UmhySzBlTGpjZWVmQWRmXzh6YUt2V2M4Nm16X0hMcU3SAd8BQVVfeXFMUFg2NktoRWtjMUtRRERKaTNqdDdvSjFOYWk4M2ZNcGgxaU82Z09aUXpJNXpHcWRHYUU1bndINjZrY0RoMnVoYmhSWUNfcVk3YUY5bnpYN053NkxQLVQzaDNkRkJDbHFadnBEaUIwZExqTGVwaEx5VFUwMnJuWDBDT2pzdjBUN2xzSFZVSko1a0NRVi1YTTlhTndtd0Fwd2I5a29ZUHFLSnA0ekpiUlJVUzFGUGZrbHdDckxhV2dJTVkzNlh3VmEwQmFSdWRJSTdHSGoweDZ0WlZjMXRsSUR1Zw?oc=5",
-      "published": "2026-12-28T11:35:14+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "John Abraham reveals mother no longer recognises him as dementia worsens, but still knows his father - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOV3BDZm5mcVRCN0xSRnl0WlMwTEtCUHU3ZVFoWmduaHRocmxLNUdvZUJ0MnRhVEtaZXJyTnRfTHFUVjg2MUdCRUtjSU5ON1Rqd21DRWlYSkdYUUdDVmtiWjZOUmFna3V4emdTamhFMDd6T1RUQzNDdmY0TXlUM1g5R25rdGlqZ0tQV1lmSXh3a09IemdXVGVvWmJhcGhSaGZGMENLaVBpNXQtVV9YUzNQZVBSSkZxazRUNVFqNHEyNTBaeDFuMmx0YlEzT2tDeTRObERZZjJvWlg5QmdCaXNr0gHvAUFVX3lxTE52ai12QlVxcGJqNktyRGd4alduVnA0MHp5ZXZlbTAyUk1OZ0NRNFFQNkZLWG5pNnhQTWt0MXNUOURmNEVvWXNYYllUNVljUDBTX0FoMnZVNGpqLTl1NGRjdThQODA1eW8yZFRYdnlsX1ZoNWNtTkliOEpPOE5rMUo5dXNtSUpON1RGQzljaHdHMG0waUNLUjNZRVdxTVFYMlNJUXZ1SGl6czd6WWg0OUpCT1d0TEp2aTFTNjY2VG91Ulo4MXFFUGpuMnBqU1hVVmFteXNBOTJpTm5aS2c3V29pRldZT3BoTFVobjEzSnB3?oc=5",
-      "published": "2026-12-28T09:47:04+00:00"
     },
     {
       "cat": "business",
@@ -198,13 +233,6 @@
       "published": "2026-12-28T08:03:32+00:00"
     },
     {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Japan executes man who stabbed 19 people to death in a care home",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T07:15:27+00:00"
-    },
-    {
       "cat": "uae",
       "source": "Khaleej Times",
       "title": "Dubai-based HR manager jailed, fined Dh2.14 million for embezzling company funds - Khaleej Times",
@@ -217,13 +245,6 @@
       "title": "JK Rowling defends Paapa Essiedu as Snape in HBO's Harry Potter series: 'We don't need an Alan Rickman tribute act' - Gulf News",
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPbXZocWRCZTVnd1BSaVpsQzdPaTdIeWNwYVkyTE1KQlpxYXlpUGtIZmstVEh5R3pEV1hfMzFBcDlnbzZ6NkFIS28tVWtxa3VNbEpQQ0xVQlFwTldsNUk3MnJ3WjFibU8td2ZLZjlKdDNqbmlONTBFX2JFVTlfVVRqT2pabjdrb0Z1OFRlYXA4ai0xRzdDYVVIbGs0Zzc4cjBjc0QyYjV0VHhCNXB1c2RwLUpiUTEtSUcxYXhCcnBBTHoxbHIyWjhZUmdSdWtZTU9CcllpdVNzRGJWcWhoYnZ4dkMwVFd5bENhV20xc0NB0gH-AUFVX3lxTE9BMGN0ZHZPVk82ME5rZ2hCQU5FdkV4X0tJZVJQRDRvelBGa0ZGbEluZkdrdjE4bzYwYzMtUkRiR053cUlvZUlZOXNrZGkyeTRadFk5MGZDdk9rNHFNMUJRd2ZpekR6b281eExab0UySlBudHlBWXlJbHVRVzZWWnA4LWZfZXdCSW5kUk5ReE10allyMGJJQUNmX3RmQUR0SFBRXzNGMW5MT3psY3JKUTVGekNINHQzMnJuUlAySUhXSFF3TkR0Y0FiYjg4VmFWZUpDWldNR2dGQXg5YmFtRW1obU1Bc2RQYjRxLXNsRTFJTWpIRE5NaFQtUmlRcWZn?oc=5",
       "published": "2026-12-28T04:33:23+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "Six injured in shooting at California Sikh temple, suspect detained - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcUNkSmJZd253WnI5SVhzRlN6Y0NqSWVwamNOeHJxQVJjbFVpZFlnRlgzdW5sZHdmZkYxZEZ0NlZxUklERURhbjNTcGVEdHNVTFE2cVBLeEhXMklTVlRZMEUzNU9tcTRaNXBKT09HNG45RGctZ280NktvOGJHZWUyelgzYlhwR3ZFZ2NqWDE5VDZHNXRYb0ZMTVpqOFBnNWc1ejVDVzd2aXhtdTFzYzVF0gHCAUFVX3lxTE0wXy1nNjYtMy1MQVluX1pERndnNE9hZ2ZDT2FPQUhuUXhMQjZXbG11b0E1WnR1aWFqaHYyWlI5RGE3a1FHbEZxQnZqcVJOenBBdkw5RDZHZmgwZ1RUWUVXVXBEeVU1d0RkclhwbnhuZnU5RXFhZ0dFZnpiWVd2bkR2STRVNUprSkstdEF3d09JYmhGcjhQRzYzWEhic3c3Y1Y1YjVpdXhRTnZUV0ZUdjd5OVE2a2VBNVZLa1RWQjZLS3Zn?oc=5",
-      "published": "2026-12-28T04:17:24+00:00"
     },
     {
       "cat": "business",
@@ -254,13 +275,6 @@
       "published": "2026-12-28T00:20:31+00:00"
     },
     {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T22:37:54+00:00"
-    },
-    {
       "cat": "business",
       "source": "BBC News",
       "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
@@ -280,13 +294,6 @@
       "title": "Historic Paris BHV department store closes after 170 years",
       "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-27T16:09:39+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T13:34:38+00:00"
     },
     {
       "cat": "business",
@@ -317,7 +324,7 @@
       "published": "2026-12-26T00:15:05+00:00"
     },
     {
-      "cat": "business",
+      "cat": "tech",
       "source": "BBC News",
       "title": "China warns of global economic chaos over US chip law",
       "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
@@ -329,13 +336,6 @@
       "title": "ADNOC L&S To Acquire Gas Carriers For $525M In Fleet Expansion - Forbes Middle East",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVXl5RUxZOWZ5YnFhRXhGM1QxTzVfV2pCRFJHYmc2d3RKeTdMd0FKbFl2ei1CZHdwYUNNNE1pLVN4TzgzOEtOblNnRlgybUJOZVJKNk40aWZ6aC00NXNYakNGbmo4dm56NkZ1RWxMU1o0N2hHbVMzNER6aGV0UkM4WjRrREN1UEdLTW5mbnRLYXowMmdmT3FIZEt3WUs5RzNPb3FTd1JMVDlaZUFP?oc=5",
       "published": "2026-12-25T10:06:24+00:00"
-    },
-    {
-      "cat": "adx",
-      "source": "iMarine",
-      "title": "ADNOC L&S to Acquire Four Secondhand VLGCs for Approximately $525 Million - iMarine",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5fYlVsSmRmNDFvUnU2VHB4emF4VkZjRzQ0V2N3bTUwZGVzUTl0UXZod2tpZVhQcE5jdmRFTTdPUHkwX2xVbjRPY2t5YTNlR0U?oc=5",
-      "published": "2026-12-25T08:00:00+00:00"
     },
     {
       "cat": "business",
@@ -387,13 +387,6 @@
       "published": "2026-12-23T18:52:38+00:00"
     },
     {
-      "cat": "business",
-      "source": "BBC News",
-      "title": "Pet owners given more information on vet costs as reforms kick in",
-      "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-23T15:14:00+00:00"
-    },
-    {
       "cat": "tech",
       "source": "BBC News",
       "title": "Anthropic's internal AI agents could cheat safety controls, report says",
@@ -434,13 +427,6 @@
       "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
       "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-22T11:56:42+00:00"
-    },
-    {
-      "cat": "tech",
-      "source": "BBC News",
-      "title": "US passes bill to ban prediction market bets on death and war",
-      "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T02:55:57+00:00"
     }
   ],
   "notes": "News headlines are aggregated from publisher feeds and Google News search results; links open original or aggregator pages. Not real-time stock data."
