@@ -1,6 +1,111 @@
 {
-  "updated_at": "2026-12-31T07:27:18.550509+00:00",
+  "updated_at": "2026-12-31T15:47:45.011983+00:00",
   "stories": [
+    {
+      "cat": "business",
+      "source": "BBC News",
+      "title": "Why has the US banned Chinese cars?",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T15:16:36+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T14:55:56+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T14:48:18+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T13:29:33+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T12:33:17+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "Trump signs 15-year ban on Chinese cars in US, sparks backlash from Beijing - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTWc5QURBQ3hOT2lWTlE1UUVhNDlHTkROSTRFcFFBcXdTSmFqRUhsYTYwcVVRNFQyaXdMLTc4SndPZmo3dUdNVnBoTVUxbFphXzVyYzhSNWhCOUg5UEhwenljMzRJeFpXS2VEdl81N0hMVUt6ZHEwTDRvQ2t6MkUxYmtRSGx0bk1oRHlrUXpMX0ZNSTRYb1RYVWtFTkJTeW00WHJFN0dYZ0hua0tZLW9UWXMwZlhhS0XSAccBQVVfeXFMTmx3aURZU2kwUUFtZnJKWGxtMzgxRWY3SEQydlZqWE1YTUxaVExjZHNxYTZCOGlYdWhTNTUtR1NSeVBxQk81QVBqb1FDZ2RiRVFLcVVLaUg1QjV5ZUh2MXhUaFpFVkNDOHRwVEpidlhmR2IxNDRRSVFsMDFfY3RpV3lQZnRSVlRuX19nUGNRRUtHcFh0WFFvazB5M2JGU2dTODZPMDRDNnhTZUROWnRmZE42Wnp5WUphNFhSa1lzUHQtWEF6bGw0cw?oc=5",
+      "published": "2026-12-31T12:26:21+00:00"
+    },
+    {
+      "cat": "business",
+      "source": "BBC News",
+      "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+      "url": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T12:06:55+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+      "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T11:08:35+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T10:52:37+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "Indian, Chinese soldiers sing Shah Rukh Khan's 'Tujh Mein Rab Dikhta Hai' in viral video - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQX2Q1VjktVzZKTmJmc2VSTjV0WVlrWGUyOTdIT3dTZmltRnJkZXdLYzJUeDYySWx4X0NqeDF2enJnWVYyOGtDNzNCb2lUTUEzRHpGaVhWWkF1N1lzQ21YcnFOUS1mUlAwTXM1ZG83dERwTjl6RmhBb1c3NHo3QjF4RlNxQjZzQkI0cjNBMDU2amdBanJna3JDcDdsRTJQQVpDUHBVVWFWMTZCU2JxeWhDXzdZZkRTQjItSUduRFMtNEI4RVp3MzRFWVRFMGpDcnotY0xMZTlURFHSAesBQVVfeXFMT19MRFg5cDJqeFV3Yl9tMFgtQXEwbUI5VWpSNWkwZE9XbHRLaENpZzI3cU9ZbV9WaUtYODlOOEo2MVRiMjlqSTgxS0xTVEdQUjcxWkM4ZE13Nko4ZFZPVVZIVjdzVDU5eVE2QVBoSlJVdFE5M3FoUEltaTgybmo2VGNqN0M4V1RPczR3anFQSVFjSXk1bUhJSW5pMFNwM1BTbUo1enl6ZlJfSURYMG5SM2lSUXViblg4TnE3MjFNOVVFNkI4T0pydm5NbS10T3V5UnBtMEFjbFlwamJTYjlXS0RzS3plOGE2SnRHVQ?oc=5",
+      "published": "2026-12-31T10:27:13+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T10:26:02+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+      "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T10:11:44+00:00"
+    },
+    {
+      "cat": "business",
+      "source": "BBC News",
+      "title": "Household energy bills forecast to fall in spring - but by just 1%",
+      "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T09:21:59+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T08:35:33+00:00"
+    },
+    {
+      "cat": "business",
+      "source": "BBC News",
+      "title": "Bet365 boss gets £276m payout but profits fall",
+      "url": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T08:11:04+00:00"
+    },
     {
       "cat": "world",
       "source": "BBC News",
@@ -11,30 +116,9 @@
     {
       "cat": "world",
       "source": "BBC News",
-      "title": "New year ceasefire between Russia and Ukraine appears to be holding",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-31T06:49:42+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-31T06:32:41+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Khaleej Times",
-      "title": "Khaleej Times - Dubai News, UAE News, Gulf, News, Latest news, Arab news, Gulf News, Dubai Labour News - Khaleej Times",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5fYk8tWjBWRG9iZzVYQWtsRTQxaXpwVDY4OHVmV3ZDd055V2ptWVQzcURXVlN0WGFyUE4xdlFBYWxBcTQ?oc=5",
-      "published": "2026-12-31T06:27:14+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-31T02:19:56+00:00"
+      "title": "Former Liberia vice-president ordered back to prison over drug charges",
+      "url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T06:48:52+00:00"
     },
     {
       "cat": "world",
@@ -42,6 +126,13 @@
       "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
       "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-31T01:52:39+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "Trump mulling new attacks on Iran: Axios and NYT - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbFRNeE9CVHVwUjRPSTZYRlJEd1hIMldVTXlnSnpac0FoVE1GN1ZWX0NNaS1xNGJHaEJ3MnFoNG54SVRSazFZelpLTTFDVWJ0UGhhSkdvT2FNSG1fLTZHR0hGY0xBcV9TdFJ5cjc0MWMtSENHQ1czcURzdmFiX2lXN1BVcS1pejVROXRPVGMwOVFsYWYwMUHSAagBQVVfeXFMT2tQOG9xRzdLQXV6OGk0TGhiRFNnZ05qVTA1dFpibG15Ml9GMGJsLUphQWtFOGFmNjVUdnVHdGV6LU4zU2o0bVIxcF9Lck9mRno1UEgwVENYNXRsT1BSc19IRUw0SU5qT3EwYXRsS0gtQnI4ZmpOZUNpcC1ETWoxU3ctc1RFXzFQeEFLMEJWRkRRUXRnMGFTMWtoN1d5VU95Y1hhWkZNQnRu?oc=5",
+      "published": "2026-12-31T01:45:08+00:00"
     },
     {
       "cat": "world",
@@ -67,16 +158,16 @@
     {
       "cat": "world",
       "source": "BBC News",
-      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-30T18:49:24+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
       "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
       "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-30T18:02:06+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "Israel welcomes UAE's decision to advance criminal trial in flydubai terror case - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRzdWT1ROX1p6QzZnZ0hmY3d1eEJaOWdWRFduSWtqSzF3V3ZWMFIwcjB6YjVIU1V2em9EMEF2ZFp4UXZLT3NNUGVOQ3kyOUtPRGdYNGZUUnMwVXF3STlQYzNUbTZjWXBfV243STd4LVN5OXVxX1hVWXM4NXFYQWhJX1RiYWNYLUozU1p3a2hKQXlpSllHdGw2V0NIelFiWEtwdllYemtwcXNMaU1LbEVEcEZXaHptUEnSAccBQVVfeXFMTTJTZnZUdmFlS3JLQ1RzTXp4TVFnb1lVRjN2TEJQMkI5WUpUNW5fRFZ5cHptaTFFclNVeFR6Y3JQNGI2cUlRaGZtSG84dEdBeEdsNWJkTEZTT2hTdnItSjh0U0VWUkVEakFpOEdiOENxTGVRM3ZNNlBDT003UUg5T1FqOXpmdy1WdGFOM0hwd1VHU1ZSdUxKVXRfYWxQcEo0YWpHa2txUk9OMjJlS282TVVpNmhnWHlzZ0VJdFU1a3Rmd1hZeWNGMA?oc=5",
+      "published": "2026-12-30T17:00:56+00:00"
     },
     {
       "cat": "uae",
@@ -107,18 +198,11 @@
       "published": "2026-12-30T16:12:12+00:00"
     },
     {
-      "cat": "world",
+      "cat": "business",
       "source": "BBC News",
       "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
       "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-30T15:32:19+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Khaleej Times",
-      "title": "UAE weather: Scattered rainfall likely on New Year's Eve; lowest temperature 7°C - Khaleej Times",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56cmFLU2hZSWFzQTFTNU5FeVhUVDAtRGZSRFRBbjg3SHRQT2hPWDlhMzkxRzJMQUJQUDFDV3NMMGFDMVI3clhsZ3d4aGQwWnRhTzNpVGRlOXU0V21hM19fX2trMTM3ZmUx0gFwQVVfeXFMTmZlZEdXNWFaa18xLTVLZHZsbG5SRjNnYWtfWFFIMUt5TnBhUTVSRXFVWkVGLThxYlkwLVBjUDdFaEJidHVZZXVqQkF4dXhVaVhpWVV2TWREXzB2REp3NEtYRmxWaW1mNWhDX1V2dHAyLQ?oc=5",
-      "published": "2026-12-30T14:42:59+00:00"
     },
     {
       "cat": "adx",
@@ -135,32 +219,11 @@
       "published": "2026-12-30T13:17:20+00:00"
     },
     {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "New Dune film to be released in China despite cancellation of premiere",
-      "url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-30T12:51:21+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Corsican crime figure shot dead in French Riviera",
-      "url": "https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-30T11:50:23+00:00"
-    },
-    {
       "cat": "uae",
       "source": "Gulf News",
       "title": "Neetu Kapoor sings Pakistani hit with Humayun Saeed, enjoys Rahat in Dubai - Gulf News",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWlJsSXg1S1M2VDJpMzgwaDNvR1ZjanZDRndvejZBdkpCQWpGVDMtdW0wX1pmXzZLNjFvdzNNdE04UFYwRG1EM3R5Wl9CcFJ0ZjV5cllsRnFWMUFaZnJzeGZNUnlKV1dWbUxoR2Q1dUVsaFY2aUYwZG13cXpLdGt1eENKSG9XOFJwWmJFTDczcnpPdFpDMkI3T0pNOWtabnRmUnhoYnh6VkwzbHI2UGFxcVRWcHpvQUhoamhzSzQtc001TXVpay04S1RR0gHcAUFVX3lxTE5HODdjUE5TbDdIOFMzVGhLc0VHcXVlWmd0MXZBZDVQQXBGcl9pX2ZVdHdwU2I5TzNDNzlnMzBFM0FSMllRWjJZNXhrYU9jMHRiLTg4aVl1cUxXVjNDMzBFTDRaaDhlWExGT2lKa0hYR0M4SHdOdUtjRUo1bXdPdXJhQ0ZPZ2V4US1sejIzNEdaYWRiR1BJb085eEw1Vy13QjN2SFk0bWMwQzlOeG0walhPVE5id0lBcHVSNDRrWjc5UXZOLWdUdXpzcDlNR2p2Vk8ydXprNFgteWxwVlU?oc=5",
       "published": "2026-12-30T11:32:36+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Resident investigated after eight killed in German building collapse",
-      "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-30T11:30:30+00:00"
     },
     {
       "cat": "uae",
@@ -175,13 +238,6 @@
       "title": "Google says cutting-edge AI code stolen in Christmas hack",
       "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-30T10:47:35+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
-      "url": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-30T10:28:38+00:00"
     },
     {
       "cat": "uae",
@@ -219,13 +275,6 @@
       "published": "2026-12-30T09:00:47+00:00"
     },
     {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
-      "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-30T08:25:19+00:00"
-    },
-    {
       "cat": "uae",
       "source": "Gulf News",
       "title": "The technology behind smoke-free - Gulf News",
@@ -254,13 +303,6 @@
       "published": "2026-12-30T02:13:00+00:00"
     },
     {
-      "cat": "uae",
-      "source": "Khaleej Times",
-      "title": "New UAE law: Up to Dh20,000 fine for parents who skip kids' mandatory vaccinations - Khaleej Times",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSHBoaEJSRndtaHRxamI3RGJxOVpncWxCWFc3RlZKVVlQa0FzNkRuNVFqWnMxZklDNURweVpKSTN4dERiVVJJaGJQNlpOWmFSZnRqbzFTa25fZjl5RnI2bDlfaXVIZDZRSXhuLUlsS1JTMDVNOElJSVdnc05Zd04zT2R5Q3IzTHA1NUlxQ2lQWlN1bnpE0gGcAUFVX3lxTE00c1lheVJUQmM0V28wTGFEdG41VTVQcVMtYW9xMEdXS3M2RGlUUG81d0Zrak96MkVqRHBEWXEwQnBhRDVwdU1pS1JEUzJ3d2FWakZVNThWa3ZfekR0VG4zbWNuY19iOFhMQWNsbzNZdUJlWEZPNm9vdGUzbWV4UE5nbW4zY1NweGlmTGRTTEUxRFFrM2JjSlQtRFdraQ?oc=5",
-      "published": "2026-12-30T02:00:00+00:00"
-    },
-    {
       "cat": "business",
       "source": "BBC News",
       "title": "India's biggest corporate feuds that went public in 2026",
@@ -273,13 +315,6 @@
       "title": "The end of the world? Why some experts are worried - and others aren't",
       "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-30T01:03:49+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "Israeli intel alleges Iranian attack drones in Cuba, potential threat to US mainland - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQb1lLc1pJRGc0TEtIT0gyNWdOX2dPYWNyN2xodW1BOXlLMmU5S082Y1BRLUdPWEtlS0RTVW5SVW5hMGRGXzBBQkVVQ0RVeUdrZnFaUHlPaHVoclZPak5NdzNSUlViWVIxWnhQbDU3YmNMR3hoMk9lZFo2REdscVd3RjlhNEJWcWp1Q3JXZFRSZ1VKNG5VRTV2Y2FqS204a0stVDBLWnYybDRlbjg0YXFWd05JdU9qVGtkRi16LV9oTUEweHlkbHfSAdgBQVVfeXFMTTZ3Ry1hZnZvV1J3S1lPNjJWVklrZE5kcVUtMHp6QnBhcVhmQTFiWVMwV1J3V2Z6Vkk4cWUwMFRBQkc2OWViWUVpWUFUMWdsWGFuelI1a1lHYTVBbDVoTm9TQnNva3A2NTdlenhhVGFFUk8tS0d5RDI0dG9HM2dRaXdSX0FvZXl1WlJCQnZrSzdZSDdRVi1lZHREV0NHVk1tSUQ3TVItakFmNWxFS3NXUEg5MGN5eWtETlhCeXp2TTNXYWY0NXFhSEoxdXRSSmR2dTdwN2hnSzkt?oc=5",
-      "published": "2026-12-29T22:58:33+00:00"
     },
     {
       "cat": "business",
@@ -322,34 +357,6 @@
       "title": "Indian courts have more than 50 million pending cases - can AI help?",
       "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-28T00:20:31+00:00"
-    },
-    {
-      "cat": "business",
-      "source": "BBC News",
-      "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-      "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T19:16:26+00:00"
-    },
-    {
-      "cat": "business",
-      "source": "BBC News",
-      "title": "Historic Paris BHV department store closes after 170 years",
-      "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T16:09:39+00:00"
-    },
-    {
-      "cat": "business",
-      "source": "BBC News",
-      "title": "Boxing Day sales footfall down 11% year on year",
-      "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T18:08:04+00:00"
-    },
-    {
-      "cat": "business",
-      "source": "BBC News",
-      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T09:50:53+00:00"
     },
     {
       "cat": "tech",
