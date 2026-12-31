@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-30T19:39:05.351234+00:00",
+  "updated_at": "2026-12-31T00:41:09.161450+00:00",
   "stories": [
+    {
+      "cat": "adx",
+      "source": "Magzter",
+      "title": "EDB lists tradable bond issuance on ADX - Magzter",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNclc2N2hzYW5QV25TLUhCU0ZfRERLTDczUGtjTENiOGcwTF8xX0ptUTFvTV9iazNxRFVoMl9TZGQ4d09aZS1EMUs4Nl91S1JoYnNDSFlremF0aXEzYndpcFNtUlJ4ektFUXdBSGlTZkhZb1lwdFRES0pZYzdsYWptVFY0WTN0X1NlczRMYmFGQ0oyeUFoSnZB?oc=5",
+      "published": "2026-12-31T00:37:16+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T21:03:27+00:00"
+    },
     {
       "cat": "world",
       "source": "BBC News",
@@ -37,11 +51,18 @@
       "published": "2026-12-30T17:50:01+00:00"
     },
     {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-30T17:46:28+00:00"
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "Israel welcomes UAE's decision to advance criminal trial in flydubai terror case - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRzdWT1ROX1p6QzZnZ0hmY3d1eEJaOWdWRFduSWtqSzF3V3ZWMFIwcjB6YjVIU1V2em9EMEF2ZFp4UXZLT3NNUGVOQ3kyOUtPRGdYNGZUUnMwVXF3STlQYzNUbTZjWXBfV243STd4LVN5OXVxX1hVWXM4NXFYQWhJX1RiYWNYLUozU1p3a2hKQXlpSllHdGw2V0NIelFiWEtwdllYemtwcXNMaU1LbEVEcEZXaHptUEnSAccBQVVfeXFMTTJTZnZUdmFlS3JLQ1RzTXp4TVFnb1lVRjN2TEJQMkI5WUpUNW5fRFZ5cHptaTFFclNVeFR6Y3JQNGI2cUlRaGZtSG84dEdBeEdsNWJkTEZTT2hTdnItSjh0U0VWUkVEakFpOEdiOENxTGVRM3ZNNlBDT003UUg5T1FqOXpmdy1WdGFOM0hwd1VHU1ZSdUxKVXRfYWxQcEo0YWpHa2txUk9OMjJlS282TVVpNmhnWHlzZ0VJdFU1a3Rmd1hZeWNGMA?oc=5",
+      "published": "2026-12-30T17:00:56+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Khaleej Times",
+      "title": "Israel welcomes UAE decision to refer Flydubai terrorist attack suspect to trial - Khaleej Times",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc0g1V0duM1N6b0ZNUTVOVXFyVWdIXzR1OU9PcGEzOWJZVW1vMVJ5MWNCaVp5WENqN2ljaTlxOVdXM2pMWkhlU0tVbWhxNzNYa1FqLVRhY0pVSTNENTVKSGZNMFNqY21LajJXRUowTDJTS2hQNmYzS1RycUxFMUk1QlBMLWttVDFjcUtRZzRTckE1TnlBMGFIMDEtcnV3aEY4M21wTVota1lYXzFfRUt3dUw1Z9IBuwFBVV95cUxNNmR0d3V2T3ZrT0NUTUxZT1dIem5ObktoY25JbFpoOElmWjF3Sklva3F2OXdjcEVSNC1oT0JJUVZXell0bzY2TTV1d3hCTjhEQ0x0QVRZTUdnRUMtRl8weGNmSmtnQWRQSEFCSjhmZ3gzVk1SZTB3M1N3Q1JLc2ppVzF3UW1TdW9nbjlJbWRaMzdfNHJfM1BTaElSZjlfaGdwQkIySUM5MjF5N0RpYWZOb042RFRYVUVKNkEw?oc=5",
+      "published": "2026-12-30T16:49:48+00:00"
     },
     {
       "cat": "world",
@@ -121,6 +142,13 @@
       "published": "2026-12-30T10:28:38+00:00"
     },
     {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "15-year-old Indian expat girl falls to death from 10th floor; Sharjah Police probe suicide - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONFFIQU45cFc3ci1UdUxycWxDcVlaUzJsNEt0S3FBZUlfWkw2bnlWN0RiaDQteUdQUHlOVFdVdnFMcGVVUmxNMldTbGpIQWVnVUFPTElvRG5WbnZQN1oyOE8yWjF4NXVDOF9neEw5UVFpSVF2V3JMQVdxV0JiMDNpZWcyd0xmczh2REI3Q0RMeG5VaE9rR0owZG1acWFIQnd5LXVPOVowSkRGdUtrTmJlRkxRb0JPWmxQOGhPTjNzT0k5NGRU0gHUAUFVX3lxTE9PZGpyRzhoV1FFX092eURNdUM3T1YwSDladHp0cjJkcFZORE5YdFp2LUNlN3RWcGx5VDJfUm1zNTZURENjRnZkVlN5eUFuX1pXNzk5T2dhR3M0MmRRYzh6X3lITndJZGNJOG8zOE56czEwTzN5ZlNSV0NzSkh4aWlfR1JDT2MzTGVSZk52Tk52UWxwNVJLUDZrMG5ZSGhkdkQ5cmROTlFsTHJTRUFkRlctemo3NHpTUGpZaUFvS1VGSmFiaUlHbEYzSUdXZW1zUnNlMTB2?oc=5",
+      "published": "2026-12-30T10:07:41+00:00"
+    },
+    {
       "cat": "adx",
       "source": "Trend News Agency",
       "title": "EDB raises $45.7M in first bond listing on Abu Dhabi Securities Exchange - Trend News Agency",
@@ -136,17 +164,17 @@
     },
     {
       "cat": "uae",
-      "source": "Gulf News",
-      "title": "Iran war: US, Israel hold closed-door talks as Trump weighs next move - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQanlIQkxkYzRJLVY1TGtpQVVGNEMwU3Rqa2tnNnF5WVRCSEV4ejNaY1FNb1BvYVhXTWxBRmV1d2hoVjM1QUl2Z0pUSkhIMnBMRk8zZU5LeUtRendlTVRWWUhnMDhCZk4tMWRMZmg4aWJLVUhsVzI5YmQ4Z0tONWZTeVg5SnNuUFN4RmpqWGFvMURRb1M2aUx2aVd0SlFyUktJQS1CdEhuQjFFUnp0ejFOYtIBwwFBVV95cUxOajU5cEpYVnlNMlBwRTRURktHcmI3Y2Q3NGZlUFdfc1pJSHdlaW1JTUU5N1FiZXlFd1JscGtoWXRkQUJTTkRVVUcxNGsyZWNvV2xFWjlUdlZwWjYwbDRoRk8xVVVvQUNOZFlfWFdoRm9OSGszdTRCdDhudkdqYjdmMHRJLTFwc3BRenVwSVgtRWJ3LTFmbzh6MGhlcDNBRmhMcW5helBxRURxVVFVeUFCSWxfa3ZlVmtGZFpwcUZjcDFYWHM?oc=5",
-      "published": "2026-12-30T09:19:20+00:00"
+      "source": "Khaleej Times",
+      "title": "Up to Dh20,000 in fines: List of penalties for Dubai self-driving vehicle violations - Khaleej Times",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOWQ3aGJhWEsyZXF1MVpSS2szaGh5cGUwbGhvMTR6dS1jSnF4WThCQW5UMVFFUVhGc2FNeHpIUUJhNnhPcFlUZjJiRWZnX1BKdHBBM1I0VlBxT0w1QlRvM3FyNGx4cmxwaTY0al81cWQzX3dsRHpXd3hWUFkyQ0FuWTlzNkY0T01RSEHSAZIBQVVfeXFMTUtYXzRwN1IxN0tCWmFva2hRS253ejcwWXJNd1A4YkZQTkt4SUJqWGh6d3VXYVNoa3AyWlZqOGtvRGhrUEp0bTZsQXJ2Ym5wTk0xUm1TUTFjZ3RCbnVkdXd3NzVJRWFqd0RBWEgwcDZoWTFHTjhxZzlhZTladTA1bGxUc1RzRVVIQUJIVEZ3T1RKQlE?oc=5",
+      "published": "2026-12-30T09:39:51+00:00"
     },
     {
       "cat": "uae",
       "source": "Gulf News",
-      "title": "Knee pain in your 30s: Is it normal, and should you stop working out? UAE doctors explain - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeE41elI4d3pDRFdzTWM3UWxkemVlRWNzS1Y3QkJ0bENiMXg5NnhRa1NhbEtadEh0S1o1dWNzRnNCbkVHN2tzdUNtNU5jcTY0VUwwZ19lTWdIUEl2ODFRMlV2bTFIQmFfQk1tZ29MYk5lOGVYRy1zSGhIWDlhWkIzMzM3bWNvclM5SmpGTmd4c3Nuc3VITHJCaHpMVUl4RGc1cE5qX3R3aS1BRnQtTHdyS0owOTgxZ2JxRmxjQkxmc0c3LUZUQ1k0RdIB2AFBVV95cUxOR0p1OVZ1OWJaVk1iblcwOGhQdzQySTZRUUJac01Dbk51Z0RQbXcyaFFGdmtOem5BNUJTZUl2RnVsMEhpZ2dKRXNHdlR4UzN3cm9hTU9aOXVtdG1rQnpKV1M0eERwajVsSmQ1Y01ENUk2dG1MNjgtbjkxblQyZWNHUmxBR0pSOF82aDBIaXk1U19xWHVkREdOLXNSTS1fQ2pqRVFoNTVLX2RIUGRjU0ZLM2U3MW1WMEZ3aTliemlQa1Vuand5WWY1TkhOQkVVOWRVSTFCd19xTEc?oc=5",
-      "published": "2026-12-30T08:34:54+00:00"
+      "title": "Iran war: US, Israel hold closed-door talks as Trump weighs next move - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQanlIQkxkYzRJLVY1TGtpQVVGNEMwU3Rqa2tnNnF5WVRCSEV4ejNaY1FNb1BvYVhXTWxBRmV1d2hoVjM1QUl2Z0pUSkhIMnBMRk8zZU5LeUtRendlTVRWWUhnMDhCZk4tMWRMZmg4aWJLVUhsVzI5YmQ4Z0tONWZTeVg5SnNuUFN4RmpqWGFvMURRb1M2aUx2aVd0SlFyUktJQS1CdEhuQjFFUnp0ejFOYtIBwwFBVV95cUxOajU5cEpYVnlNMlBwRTRURktHcmI3Y2Q3NGZlUFdfc1pJSHdlaW1JTUU5N1FiZXlFd1JscGtoWXRkQUJTTkRVVUcxNGsyZWNvV2xFWjlUdlZwWjYwbDRoRk8xVVVvQUNOZFlfWFdoRm9OSGszdTRCdDhudkdqYjdmMHRJLTFwc3BRenVwSVgtRWJ3LTFmbzh6MGhlcDNBRmhMcW5helBxRURxVVFVeUFCSWxfa3ZlVmtGZFpwcUZjcDFYWHM?oc=5",
+      "published": "2026-12-30T09:19:20+00:00"
     },
     {
       "cat": "world",
@@ -158,9 +186,23 @@
     {
       "cat": "uae",
       "source": "Gulf News",
+      "title": "The technology behind smoke-free - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNem9UQ25yRGZJSk9aS3JlSG9iZ2ZhRVNLVUFuS2xOMU5xM3d3MjI5SUh3akZma3F3WXBrdVhZVlY1d0tOVkVCNXdQX2k5YkhvZE4zWTZfUGFGdmhVMkpFbzNLRTNFVmJKNnU3eEJMSHJmTUthZGREc2JkTFo4Nk52VtIBkAFBVV95cUxNMm53bGNUdUlYazhhWEVMVHpqUU1kdDF5c1pzMVhodmxxcE5CVEJNckdCWmJqcGMyNEtGdHFEQlE2V21KS1lLRjA5MUVSSGM4NW93T3pWQnBqcWFLbXVXb014MlhoUTdtTW02RjVVQnB2OW95b2JVLXMyM19Qb21RS1dGdU0wTDJCWGZ4a2FyWUI?oc=5",
+      "published": "2026-12-30T07:44:18+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Gulf News",
       "title": "Demon Slayer: Sony takes down viral AI fan film made in just five days - Gulf News",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMzFFN1ZSYWNOYXdJekRmZVlYX0xzWjdySDBfejktT29faGdHVEZ6YWphOFRPdUF4SjE4bEd6THRleTBPQ1YtSGdQUkFBc01XNEEwN2tXUkc2MXNuV1cyTGx1QjZmbjNRV1NPLXRVZTNfYkNhVnlqU0x2dDktWVY3STV1Yi1SeTRqWU1PVWJyYm1JTTI5TU1qOGlLaThMQkRqT3p0eGxsaF9KNHNGMlJpc1FLa1loZUnSAccBQVVfeXFMTlhNYm1nUUh2Y1h1TVV1dWFJcnhUR29pU0R1c1oxSFk0S2Nqb3JQV0FxeFdobDJodHNSMl81akJGcFJ1dDZqWUxORWwxSGNubDF3QThaRkQtNnhZdXN6YXB5QTEtSXVrSUx4UEY1SkxMU1A4WDJTaVZmakdjVFkyRUF3MC1ZaWFaeDNvd0E4SnFZLVF3QkRMTUVjMjdvOE9zbF9EYTIyMHA4SWwxdmZaVVRzV01yZ0c0VkhQcExpamVSamNfR2Z0WQ?oc=5",
       "published": "2026-12-30T04:18:21+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "Iran has oil but needs cash: Can its citizens help? - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRktaUmVVRDh3cERERW5RRk5VRVFxLUkxdVdrT3hrYVFGMS1LSzYwRjVITGREdjZobW85UlNWNjRZUGhBWnhfSGFqRENSMXY0d2p1dHRtM2xYb3N6N2JQeWhXNlA1cWJKc1dNYm9SNGxKeklyZlA3dDZPQ3dydUNQM25aUnJTSDJvaHFxcWh6QXhWWGZ3dDhrZtIBqwFBVV95cUxQd0NMUG5JWllqMmlpVXAwVGJOdDEzdS1YQjdxemkxc0djVG9hcnBqaklsS2RjWmJ4Q09vZFBiaDd0QTFGcndwaVR1cFZ5eF9JZXhRSjNtaHNFVzk5UXZPbzItSjZwcE9aaTUzdTJ2TmJyREV3REhuT2d1SnZPMjQ5LXJvUERGQm5Jd0NYdTd3SnpkcHp4cjVhaUNfS01RaTJkNjUxeWd2YjdfSDQ?oc=5",
+      "published": "2026-12-30T02:13:00+00:00"
     },
     {
       "cat": "uae",
@@ -233,39 +275,11 @@
       "published": "2026-12-29T10:33:24+00:00"
     },
     {
-      "cat": "uae",
-      "source": "Khaleej Times",
-      "title": "Sharjah bus crash: Bodies of 13 workers repatriated to India, Pakistan - Khaleej Times",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVVVfYWw2SnRINDdjcndQRE9ndEU4RGlaY0NvZldmTE9mR29PdmVsd3FNaXJIZThfdGNNNkFoUW9CcF9HM2hqUVhVd2ZJV3lKX3VZUW43OURzUXBreUJCY01XWTBaa0FZVUcxa284bTlyUzI2YUdDZXVtRGNYOXdBZHRlVkh2OGk4dmpGREkxS0dLdWdRVlZ5WUZlUG1uOWF2eVRCdlRNYUJKaUnSAbMBQVVfeXFMTV9mQkU4UEUyaTFLTlpYZlFNaU44QldDMW56My1YN2pEdmtRaXdIaEtjWWp0aU1aaVI0VzlPWW1obkRJY1lIOExGZnNUb0xYSjItOHdUejY1akc1VXVnYmVNYTZ0UWxrZ2x2SWtVeV9SVWh3Nkt2bVQ1djZycFRZTXRtV1VEQS1GcFM5czY0WFViQ0R4RUdRUDFQTVA3NmE4bTRiakZBLVlpaVlLVkJlVHFiWEk?oc=5",
-      "published": "2026-12-29T07:53:30+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "The psychology of choice - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5IdWxpR0lzYWVmd1ZwLWplWWg4T0RKZV9lVHRBZmM2bUJ1eEVTRklnamk3X1RxQ1dmWWIxVTRiT0dIeDRtdnlSdU4zdlAybS00SnlKSWZLTVRVcjUxNEZqNkg4MEJiZXNfandyaGRfNmthX3hZVlHSAYYBQVVfeXFMTk56TUlEVTdSN1o3ZWhlRWJJSWFZZTBienE4NzY0dlVCU2VqTnNHZkQwZm8zYUZDQW9rVWNtV0dEaHRXaFJsWDVFNk0tNFJ6LVJJam43MHZpWEJQWEhxbFpYVU1IWE84bXlieTdhNng0N3U5X3l1YXhPS2R5azNuMXBUNXluZHc?oc=5",
-      "published": "2026-12-29T04:43:01+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "Flight disruptions ripple across the Americas after US attack on Cuba - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNmwzV1QwY2F0VkUtZG1DRGd2dV9HbWtxdXJqQl93NjNDcUg2blJwdjhMbVgzd2k0bzdNM1VaZnMwdVNjeE9tX05EaTdfajhXbWo5RXFYRER5d042TnFRR2pHRHhrZ1RoLW0tX0tjSGs0THZuNzlSYUZncmF1R0RjdHBSUTZfTjBhRnhUM3FYTWtBRU90NUZQcndvaFJ3QmNkTDJUcHNyU2ctRklSYWNXVUJKN3dack5Z0gHLAUFVX3lxTE1QWC0xSHQxYXR4SkhDVlBwOHRrb0F2Tzhfdy0tWkY0bmpLVmQzUkFiUDdoQTZGUUNMbXZjMUV3ZTBLcGVTUnp1NWlfRE9aWXZHWGhqbVZ4aUJ3TEV5Yk9CcTlSZEF6d1ZFNHpTR3VqX0dKN3MwaVFaSGQ5N084TXRwTTNhYmVFeElhTXBSRG04Xy1abFl4eVc1ZnlqWFJ6OUdkbnRxVXVOMTduQXlBUXdVYVZsc3FmM1VIM3VUMGwzMHdkRF8tRUp5c3lJ?oc=5",
-      "published": "2026-12-29T01:53:01+00:00"
-    },
-    {
       "cat": "tech",
       "source": "BBC News",
       "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
       "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-29T01:44:59+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "'Secret' Iran oil deal: Reformist leader Marashi denies meeting US envoy in Turkey - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWm9IbTFXUmdPRzgwb2NvUmtUckx5V3NkeE16dUJmOE1BRllON19WZFIwemV3aUlzVUU1anpORXVkenB1clVTQnhjY1A2MGNqY3dDMkxabW1vcERWdmRpREo3dmh2MmpieV9GWDNlMktxYTBCSkRvYTkyRDJRYUIyTnAxT2pzdkdaQUFzaWc3RlZ6YUNRRHA3alBBbk9UNUU1MHMzT183cnlZakZuRldGQm9KMmh2aHY0b0RNTTVneEvSAdMBQVVfeXFMUDFvVHlyMVdkOENTWGhGSEtLMzFOT1VuRWJNbTFDT29JQ0NzOW9iaUJLTGZKQUR0eVlaS3dyd08xVU1CY0xUS19rblc0MWVpRVdYT0swdXp2LUEzT2d3SWNzMUhpMVVsRUtwcHdWeTFFVmZWbjBWWEpTN1FFZ05YUVM3ejVaME1mVnJyZFJRUlRib2VEZGVpcDlJOS1rMHFQYVRTTUhJWGtRYXRXLUp2WkN3MzBYSE1kdks2dlp6a2I5allqR3VNclJuRF8tdTBZLUdWNA?oc=5",
-      "published": "2026-12-28T23:04:39+00:00"
     },
     {
       "cat": "business",
