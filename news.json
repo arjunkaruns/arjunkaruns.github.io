@@ -1,6 +1,48 @@
 {
-  "updated_at": "2026-12-31T15:47:45.011983+00:00",
+  "updated_at": "2026-12-31T21:53:58.407737+00:00",
   "stories": [
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "'The toughest year for Cubans' - BBC reports from Havana",
+      "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T21:09:02+00:00"
+    },
+    {
+      "cat": "adx",
+      "source": "Forbes Middle East",
+      "title": "Eurasian Development Bank Lists Its First Tradable Bond Issuance On ADX - Forbes Middle East",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNN3EyYUZTV0hKY1lOY19NMkVQdnVmdTlGOUNaZmxSR2ZsaGY1NXlPYzY0bDgwN0FmbnR0aHRKczhwby00Ym9ySkVFZmxMNW5OaC1NNklEckpWc1B4Uk5jMl9jQklEZ20xMkJzb1o5QWpUdXVEdjJTcUxxTmZnaXFKMjRfSWxEakxLYXZUc1pRZElMdmx2ZUI0?oc=5",
+      "published": "2026-12-31T21:06:42+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T20:15:31+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Khaleej Times",
+      "title": "UAE petrol and diesel prices for January 2027 announced - Khaleej Times",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQmN3cU91TW45aXJlUEY0MzJLUjVWZkQwUVJkLXpKSXhYaU9YRHllM3J6bVI4QThVNlkwWWVVT1M0X080ZjRSMVJ0bVdCQjVkdUk1YUZxNlhEeWNYNE9iM3NuT0wtLUphS3lWTFpRRUViMG9vTXNJb0ctSzRyN2FnSFRKZU9BZGkxMHpWMmRwQmV3OUktYWdv0gGfAUFVX3lxTE1SQkZfY0Foc1NtV2NCRjFJcWpJTU9hbTJOWmxyaE9lY2xvMWhQdmtMQldCUVBzNk5RdTdzZ1FXNjBCSzQtZzRYdkdVYmkxNVpmU2dSd3lUOENxRWJOb0NGcVFtUlJRcTFNS2xCREp5NmxqQTVqRDdXOGZaVFRzc2FCRnkwNTZ2OGlEWFNuOWR2TkpTbVVNTktTemNWc2hwYw?oc=5",
+      "published": "2026-12-31T19:47:01+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T17:53:40+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T17:09:13+00:00"
+    },
     {
       "cat": "business",
       "source": "BBC News",
@@ -9,25 +51,11 @@
       "published": "2026-12-31T15:16:36+00:00"
     },
     {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-31T14:55:56+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-31T14:48:18+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-31T13:29:33+00:00"
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "Morocco cardinal apologises after five women accuse him of abuse - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbG5pbXVkSy1YVHAyNUF2VzhCZG9HSWdjVVllcjVra0tIcXJ1eFVHbkdLcVJSQWNOb3VkOW5abzNyMEtud1lveFctaFJQalZoZHpOUUtBQlhacFdXQTZWbllzOUtsWm44dURneXY0UVZYcTBlX1ZTNEoxY0lqS2FqYjk4dnJIOHF4V3lFbDJsTkJEdEdjVzRGMjB0YXYwVzR2Yi1meXhIeFpIeEow0gG_AUFVX3lxTFByYmp5d2lvSF9ESUdjV2N4Z1AyUk1NazR1SmV2N010eWM5N0VFUDZpVDg5Z2tTdW40MjdwdzR3em03dnV4clQ4NEszdmRQY3JwUWtzZFI0MnZVcFNVMm0xLV8yd25IWGRwQnZ0YXJGOEI4cUlWa2RXaUwyTlZuQzlQekI3dTZxendpdmRWWlZrZ2pjQ1NNV0ZPc096ZHZJVmZaZzY0cTVKZU9yVDBDZDAxczgyazJ4dHFZWWItLVN3?oc=5",
+      "published": "2026-12-31T12:36:14+00:00"
     },
     {
       "cat": "world",
@@ -91,13 +119,6 @@
       "title": "Household energy bills forecast to fall in spring - but by just 1%",
       "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-31T09:21:59+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-31T08:35:33+00:00"
     },
     {
       "cat": "business",
@@ -177,6 +198,13 @@
       "published": "2026-12-30T16:49:48+00:00"
     },
     {
+      "cat": "uae",
+      "source": "Khaleej Times",
+      "title": "Ajman to welcome New Year 2027 with fireworks at 5 locations across emirate - Khaleej Times",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE55Vmt3azRkX2ZDbHhSNE9IZzVTRWtncGNXSE1LWnlwQ2N4UDZVTWFDNmF0NGZKSXljY2h5MF9BOURFZlZtc1AzZ2FGTHJZU1BUTGMxTjVzUHFac1hLZExMbzBoX1FnTTctaFI3M0d6LUtJSTJxLUFTMkdDUmTSAYQBQVVfeXFMTjdwZlFTVjFxZHQxaWtjbVdabGFVSmQ1WkZkcVdveTMwMlkzdXZKVlItUVRsTGdfWFk3eFZBa1J3OTFOZHhOcHllaXZrZ1RWSVhxb2l1N25pVG44UzhKaG8xd2JsdTluNzZsNzVZTWxoeHg3X0N2Q09pZjcyTm9SbkpuelhB?oc=5",
+      "published": "2026-12-30T16:42:04+00:00"
+    },
+    {
       "cat": "world",
       "source": "BBC News",
       "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
@@ -240,13 +268,6 @@
       "published": "2026-12-30T10:47:35+00:00"
     },
     {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "15-year-old Indian expat girl falls to death from 10th floor; Sharjah Police probe suicide - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONFFIQU45cFc3ci1UdUxycWxDcVlaUzJsNEt0S3FBZUlfWkw2bnlWN0RiaDQteUdQUHlOVFdVdnFMcGVVUmxNMldTbGpIQWVnVUFPTElvRG5WbnZQN1oyOE8yWjF4NXVDOF9neEw5UVFpSVF2V3JMQVdxV0JiMDNpZWcyd0xmczh2REI3Q0RMeG5VaE9rR0owZG1acWFIQnd5LXVPOVowSkRGdUtrTmJlRkxRb0JPWmxQOGhPTjNzT0k5NGRU0gHUAUFVX3lxTE9PZGpyRzhoV1FFX092eURNdUM3T1YwSDladHp0cjJkcFZORE5YdFp2LUNlN3RWcGx5VDJfUm1zNTZURENjRnZkVlN5eUFuX1pXNzk5T2dhR3M0MmRRYzh6X3lITndJZGNJOG8zOE56czEwTzN5ZlNSV0NzSkh4aWlfR1JDT2MzTGVSZk52Tk52UWxwNVJLUDZrMG5ZSGhkdkQ5cmROTlFsTHJTRUFkRlctemo3NHpTUGpZaUFvS1VGSmFiaUlHbEYzSUdXZW1zUnNlMTB2?oc=5",
-      "published": "2026-12-30T10:07:41+00:00"
-    },
-    {
       "cat": "adx",
       "source": "Trend News Agency",
       "title": "EDB raises $45.7M in first bond listing on Abu Dhabi Securities Exchange - Trend News Agency",
@@ -280,20 +301,6 @@
       "title": "The technology behind smoke-free - Gulf News",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNem9UQ25yRGZJSk9aS3JlSG9iZ2ZhRVNLVUFuS2xOMU5xM3d3MjI5SUh3akZma3F3WXBrdVhZVlY1d0tOVkVCNXdQX2k5YkhvZE4zWTZfUGFGdmhVMkpFbzNLRTNFVmJKNnU3eEJMSHJmTUthZGREc2JkTFo4Nk52VtIBkAFBVV95cUxNMm53bGNUdUlYazhhWEVMVHpqUU1kdDF5c1pzMVhodmxxcE5CVEJNckdCWmJqcGMyNEtGdHFEQlE2V21KS1lLRjA5MUVSSGM4NW93T3pWQnBqcWFLbXVXb014MlhoUTdtTW02RjVVQnB2OW95b2JVLXMyM19Qb21RS1dGdU0wTDJCWGZ4a2FyWUI?oc=5",
       "published": "2026-12-30T07:44:18+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "BTS' V lives his birthday dream in Jakarta, joins rap line for Cypher 4; Jimin serenades him - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVWNDZnd6RlZGVUpYMnVraUtjdWlXRElGVU9tUDdaWGEwVElOb0d3cF9rN2ZxUW0wRDJwWDVLUlRWdEFuRlZwY1VSODlhd0NHVnNLbGI5RE1vZXBUcmpUSEc1TndlN1dhQTVlQUNDaTdNR19CbmhUbmYydnJMOEJhamNVWTJ0QkJmTkJObGE1a1NHakZhOEZkQ3Zwa0p0ZHN3d0tMWDlKdm56N3Mtdk5ma0hONWktTGE3bE96blh6MUo0eVJqVVNhaE52eW9mU3lOOVHSAeIBQVVfeXFMUFV1ZzdoSjItN0RwY29wX3hfQXBBZm1BcW1sOHJoVUJEWFhUQThnOFdDSUhjNWJ1elZMQjN0eGZwZ2x3cWRBNnJHUjcxaDVIVENZamRpY05SX0kwYW5iTGQ5YnlOSlg2a3JxZ3luTkRqVDl6Q2RuLU96WlVVSjFhM0JWQzgyT1VzS1h6dlJLOUVaLTdIcG16WDdwMEs3UnNGYUtGYWJzLTRWYklUeEpmS3d3UnFWTDF2OXZNNHZ6b1Y0OHpBdmkyRWZIUUdIOW00LXhkZmlReDFVRklGTTVBQm5ldw?oc=5",
-      "published": "2026-12-30T04:49:33+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "Demon Slayer: Sony takes down viral AI fan film made in just five days - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMzFFN1ZSYWNOYXdJekRmZVlYX0xzWjdySDBfejktT29faGdHVEZ6YWphOFRPdUF4SjE4bEd6THRleTBPQ1YtSGdQUkFBc01XNEEwN2tXUkc2MXNuV1cyTGx1QjZmbjNRV1NPLXRVZTNfYkNhVnlqU0x2dDktWVY3STV1Yi1SeTRqWU1PVWJyYm1JTTI5TU1qOGlLaThMQkRqT3p0eGxsaF9KNHNGMlJpc1FLa1loZUnSAccBQVVfeXFMTlhNYm1nUUh2Y1h1TVV1dWFJcnhUR29pU0R1c1oxSFk0S2Nqb3JQV0FxeFdobDJodHNSMl81akJGcFJ1dDZqWUxORWwxSGNubDF3QThaRkQtNnhZdXN6YXB5QTEtSXVrSUx4UEY1SkxMU1A4WDJTaVZmakdjVFkyRUF3MC1ZaWFaeDNvd0E4SnFZLVF3QkRMTUVjMjdvOE9zbF9EYTIyMHA4SWwxdmZaVVRzV01yZ0c0VkhQcExpamVSamNfR2Z0WQ?oc=5",
-      "published": "2026-12-30T04:18:21+00:00"
     },
     {
       "cat": "uae",
