@@ -1,6 +1,34 @@
 {
-  "updated_at": "2026-12-31T21:53:58.407737+00:00",
+  "updated_at": "2027-01-01T02:47:34.854299+00:00",
   "stories": [
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "At least 60 dead after avalanche buries Kashmir village",
+      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T01:43:18+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T01:08:55+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T23:49:15+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Trump says US working to get stranded Americans out of Cuba",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T21:46:27+00:00"
+    },
     {
       "cat": "world",
       "source": "BBC News",
@@ -28,13 +56,6 @@
       "title": "UAE petrol and diesel prices for January 2027 announced - Khaleej Times",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQmN3cU91TW45aXJlUEY0MzJLUjVWZkQwUVJkLXpKSXhYaU9YRHllM3J6bVI4QThVNlkwWWVVT1M0X080ZjRSMVJ0bVdCQjVkdUk1YUZxNlhEeWNYNE9iM3NuT0wtLUphS3lWTFpRRUViMG9vTXNJb0ctSzRyN2FnSFRKZU9BZGkxMHpWMmRwQmV3OUktYWdv0gGfAUFVX3lxTE1SQkZfY0Foc1NtV2NCRjFJcWpJTU9hbTJOWmxyaE9lY2xvMWhQdmtMQldCUVBzNk5RdTdzZ1FXNjBCSzQtZzRYdkdVYmkxNVpmU2dSd3lUOENxRWJOb0NGcVFtUlJRcTFNS2xCREp5NmxqQTVqRDdXOGZaVFRzc2FCRnkwNTZ2OGlEWFNuOWR2TkpTbVVNTktTemNWc2hwYw?oc=5",
       "published": "2026-12-31T19:47:01+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-31T17:53:40+00:00"
     },
     {
       "cat": "world",
@@ -142,6 +163,13 @@
       "published": "2026-12-31T06:48:52+00:00"
     },
     {
+      "cat": "uae",
+      "source": "Khaleej Times",
+      "title": "Dubai gold prices: Bullion headed for steepest decline since 2013 - Khaleej Times",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTjNVMk1OcHJkLUsxeDd0bk96V1F1SWlYNW93TWJSU0xLbFVJUjI3NWh4MGhnM25Ra19nU1pzQWxqR1VNRkdwMEVRc3lWTV9BdVVieDN0OFdYNEZXMWJneUJ4ZkRCTDNOalZYTndRTWZ1N1UyMk93SUlWNndEVTJHVHZrNEsxRUFQX256UUQtc2pNd1c1SlBGSE1PYWszdHQzT3BNbllnYl81VHplRzJz0gG3AUFVX3lxTE41OFJPZUljZ01tR1dOOFRoOXhOSFRCX0NFTGlzRU9uNTYzczNNUGl2Z2llWlZHTU94ZVFSeEtLTmwySTdleWpZaV9lSmtNeXJXbnB6MndUVEZTTHpjSGV2aDFZTExXeHFTaXAwZXhYLVhxUDV3V3NkZkVCYVBwVjlwWXExZkZZMTRablNtczZFQmpXWW95Q2djQWpkWXVWV2JYQnBUN0hROU52SnZyUWtKYzZUQm5sdw?oc=5",
+      "published": "2026-12-31T05:40:16+00:00"
+    },
+    {
       "cat": "world",
       "source": "BBC News",
       "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
@@ -156,11 +184,11 @@
       "published": "2026-12-31T01:45:08+00:00"
     },
     {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-      "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-31T01:16:09+00:00"
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "Ecuador military plane crashes near Cuenca airport, leaving dead and injured - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWExNWFdCRlBaYkp3RnU5Wk1rRVhYcnVFWDBfS2Y5bUtFVnRGdzVkdm8xaGtncEtDeURPQl9qaHd2My1udmxEcHVtQ0d0dXVWRXdOSm5EUDhfSm9jTl92b1BVMHBhZE53bnkwd3BNTVZBZ2k2RTVLN3UwdmZWdW5CQm92WDllYmU3M3VMRVE3TnlaRlo3Wm9oTkgwMHppNFF4TlAyX0R6b3paczFURi0wNUtPTVZKWkJhUGpVZGlkY0PSAdMBQVVfeXFMTW52VGlZMmVMRGVOS3pVbmYzNHY3cnBCcHNlV2hYazR1QWN1Mm11SS1tY1dUel9IR1NWd0hBbnN3RDZJUDJsUnhZbXhLZzlJLVB0LXhQZTlxdjFhY0IycUV1Y3VHc3FmczYwYmZUTkxKdXZfRjdsX1RRR0lyY3lkall0V1hHRi16eVNmZHB4MDhIeTVuaEJxaTg1LXdkSEJmb29rQXE0VG5Rcl9fbkFyOW1MblhEV3dPVUd2ZlF3MW9Mbll3aG0xaHV3ZVBSU0dNaXhoQQ?oc=5",
+      "published": "2026-12-31T00:54:35+00:00"
     },
     {
       "cat": "adx",
@@ -177,25 +205,11 @@
       "published": "2026-12-31T00:07:05+00:00"
     },
     {
-      "cat": "world",
+      "cat": "tech",
       "source": "BBC News",
       "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
       "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-30T18:02:06+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "Israel welcomes UAE's decision to advance criminal trial in flydubai terror case - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRzdWT1ROX1p6QzZnZ0hmY3d1eEJaOWdWRFduSWtqSzF3V3ZWMFIwcjB6YjVIU1V2em9EMEF2ZFp4UXZLT3NNUGVOQ3kyOUtPRGdYNGZUUnMwVXF3STlQYzNUbTZjWXBfV243STd4LVN5OXVxX1hVWXM4NXFYQWhJX1RiYWNYLUozU1p3a2hKQXlpSllHdGw2V0NIelFiWEtwdllYemtwcXNMaU1LbEVEcEZXaHptUEnSAccBQVVfeXFMTTJTZnZUdmFlS3JLQ1RzTXp4TVFnb1lVRjN2TEJQMkI5WUpUNW5fRFZ5cHptaTFFclNVeFR6Y3JQNGI2cUlRaGZtSG84dEdBeEdsNWJkTEZTT2hTdnItSjh0U0VWUkVEakFpOEdiOENxTGVRM3ZNNlBDT003UUg5T1FqOXpmdy1WdGFOM0hwd1VHU1ZSdUxKVXRfYWxQcEo0YWpHa2txUk9OMjJlS282TVVpNmhnWHlzZ0VJdFU1a3Rmd1hZeWNGMA?oc=5",
-      "published": "2026-12-30T17:00:56+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Khaleej Times",
-      "title": "Israel welcomes UAE decision to refer Flydubai terrorist attack suspect to trial - Khaleej Times",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc0g1V0duM1N6b0ZNUTVOVXFyVWdIXzR1OU9PcGEzOWJZVW1vMVJ5MWNCaVp5WENqN2ljaTlxOVdXM2pMWkhlU0tVbWhxNzNYa1FqLVRhY0pVSTNENTVKSGZNMFNqY21LajJXRUowTDJTS2hQNmYzS1RycUxFMUk1QlBMLWttVDFjcUtRZzRTckE1TnlBMGFIMDEtcnV3aEY4M21wTVota1lYXzFfRUt3dUw1Z9IBuwFBVV95cUxNNmR0d3V2T3ZrT0NUTUxZT1dIem5ObktoY25JbFpoOElmWjF3Sklva3F2OXdjcEVSNC1oT0JJUVZXell0bzY2TTV1d3hCTjhEQ0x0QVRZTUdnRUMtRl8weGNmSmtnQWRQSEFCSjhmZ3gzVk1SZTB3M1N3Q1JLc2ppVzF3UW1TdW9nbjlJbWRaMzdfNHJfM1BTaElSZjlfaGdwQkIySUM5MjF5N0RpYWZOb042RFRYVUVKNkEw?oc=5",
-      "published": "2026-12-30T16:49:48+00:00"
     },
     {
       "cat": "uae",
@@ -219,32 +233,11 @@
       "published": "2026-12-30T16:27:06+00:00"
     },
     {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-      "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-30T16:12:12+00:00"
-    },
-    {
       "cat": "business",
       "source": "BBC News",
       "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
       "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-30T15:32:19+00:00"
-    },
-    {
-      "cat": "adx",
-      "source": "Gulf Daily News (Bahrain)",
-      "title": "UAE Business: Eurasian Development Bank lists first tradable bond issuance on ADX - Gulf Daily News (Bahrain)",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMEt0ZnlKWjY0N29OZXJkWTJZNlAxUnRfNVN4aVVKSklXQ1BvSTBQTlNETnVWb0dlUGtaN0JNU3hCT3Z2VEVfRzM5a1htZ2VtOFptVjlwNkZLemRZS1lwVmJpWE9kRjJZUlpDZ3FNTGhic3hYbUY5X0xWTVNTZVpSdm0wdzJLNjRxSnBxay1XcWtwdzRBbUFPR3owcTZvel93OWVZRnJPNDBRc2dPNFE?oc=5",
-      "published": "2026-12-30T13:35:40+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "Passenger burned as device catches fire on Toronto-bound United flight - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcUhKbjUxM0FQRS1wb0ttdUFqanhKYThpMUdQSm9jWE45OFVHWFVTVlhpMm9aSFVCcnd5bUZlNlZxV0NXTzc4ZVRtRFZsdVhGVHdrSG4wZ1A4OS1LUnVNLS1MNmVZc3ZETmZrV1VpTjQyb1N1Z0M3OGZNRUtWLWFENl8xdjgyRGs5c3lYOXhHYjlsaTA3S216UktBNDhjOTd6RWEtMWxta3JwcjZwQ09yZFZIN2l4Z0hXdEIxYWJB0gHQAUFVX3lxTE5BaWg2TWpUaGdIbXZaeHZ2aThJM1FudEdJcEdGbUU0OC1PM0FpRDNldm5QNU5VUUZOdzRtdnZSSEJBeUJjNWpLbmZuejlFdk1tYU5tMnB1cFFiSFMxRXh4aEhVQ1h2Y3hvcDVxaVhjTlpUVW9ySGJjQW5fQWIwbFlrUF9DQmIwUkEyYlN1YWFqTzRvcVh1cGFYTVc3VHBaX1dwYTd6dnE2bEJQR2xON01OY21QZ0lybTAwbU5USG9wQVk1U09HMzBrNXhuUUxtZ1g?oc=5",
-      "published": "2026-12-30T13:17:20+00:00"
     },
     {
       "cat": "uae",
@@ -273,6 +266,20 @@
       "title": "EDB raises $45.7M in first bond listing on Abu Dhabi Securities Exchange - Trend News Agency",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1PNnFTY2hnaEQ4UlFBaWdSWXdObU40S3hlQUNIdGVIN3dzM1pCMGlkN3F1UDQ0RHllcGZWS2wyMHdZQ2FNYjVOU3hJRWg2cmpI?oc=5",
       "published": "2026-12-30T10:01:16+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Gulf News",
+      "title": "Dar-e-Nijaat writer Umera Ahmed dedicates finale to Indian and Bangladeshi fans of the hit Pakistani serial - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZ0hNLWZJV1A3eXpVN2tZR2hsWGhoeDR3NXA2bUNKLW1oM3dodHp6cFg5NjM5Q1lHZVhXX05pV05kX2YyOHdkTXhHSEVsaUVIYVdLcjUtSkhOd2VXdEZYak5pbUN0M2NSenNPMTA5UHpwLWZsM1NJT2NwUlBQZm1HNU91TmhsdVNiNzd3Rk9mNWlGWXdnNFpQU2ZrMEFPenN1NjBZMV9tRUpjWktubE5mcFlDdEFLdkFhd2tUVHFrMVRhS01mTHhrbkNNMjhRVnd5M2ZqbWJNVTd5N004cVlNaE9wMkU1eEZodXfSAfoBQVVfeXFMTlVfTWNxQnVFLWs3NTZHVE5QVVZzUVQ5WDlhSE05QjgzQ1VWV2RZdmxULW1sbWpPV2I1eXpRVEUxbDM5aTZPd09BNUhlZGVQTmV0QjNhVlRfdDMxVFhsMENyeW84Z2daeVJURW9uanVYWE5vU1k3VVdaVmJZYzloWkJOQkJhaDhiMmppSU9LOENZY3I0dEw5X1hWNWU3UndTZEdZdGI1WUdHSGxhbmhGX3hPanpiVThkLVdYcEUtQkFydHdmQlQzNDkydlRHSjhYclJsQ1k3RHFrYi1IdExxVVVBSndyMkJ5UzVOdTYwdlpCeVVMWXZJd2xnQQ?oc=5",
+      "published": "2026-12-30T09:46:28+00:00"
+    },
+    {
+      "cat": "adx",
+      "source": "Zawya",
+      "title": "EDB lists its first tradable bond issuance on ADX - Zawya",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc0xrSUtCVHliV0pQZnFGUVVIVnlLeWljSWtFM09zbDlhMkpSZTNWMmVNazVHRC1RVFlJaURpS1dJUHpYaUhTSnBBck9sbkFEcTlHa1d1X0UwcVFwWkg2b0FQZVNPWGlFRkZ5ZkJsRTBrY1UzaUVfbWUyclRsT3NCMzlYYVpxOUt0M3VxZzJNMk0xMEQyYVFtRTNvNUtKV3I0Ql9fa0hvWWF6SC14czNaVQ?oc=5",
+      "published": "2026-12-30T09:43:00+00:00"
     },
     {
       "cat": "uae",
@@ -305,9 +312,9 @@
     {
       "cat": "uae",
       "source": "Gulf News",
-      "title": "Iran has oil but needs cash: Can its citizens help? - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRktaUmVVRDh3cERERW5RRk5VRVFxLUkxdVdrT3hrYVFGMS1LSzYwRjVITGREdjZobW85UlNWNjRZUGhBWnhfSGFqRENSMXY0d2p1dHRtM2xYb3N6N2JQeWhXNlA1cWJKc1dNYm9SNGxKeklyZlA3dDZPQ3dydUNQM25aUnJTSDJvaHFxcWh6QXhWWGZ3dDhrZtIBqwFBVV95cUxQd0NMUG5JWllqMmlpVXAwVGJOdDEzdS1YQjdxemkxc0djVG9hcnBqaklsS2RjWmJ4Q09vZFBiaDd0QTFGcndwaVR1cFZ5eF9JZXhRSjNtaHNFVzk5UXZPbzItSjZwcE9aaTUzdTJ2TmJyREV3REhuT2d1SnZPMjQ5LXJvUERGQm5Jd0NYdTd3SnpkcHp4cjVhaUNfS01RaTJkNjUxeWd2YjdfSDQ?oc=5",
-      "published": "2026-12-30T02:13:00+00:00"
+      "title": "Demon Slayer: Sony takes down viral AI fan film made in just five days - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMzFFN1ZSYWNOYXdJekRmZVlYX0xzWjdySDBfejktT29faGdHVEZ6YWphOFRPdUF4SjE4bEd6THRleTBPQ1YtSGdQUkFBc01XNEEwN2tXUkc2MXNuV1cyTGx1QjZmbjNRV1NPLXRVZTNfYkNhVnlqU0x2dDktWVY3STV1Yi1SeTRqWU1PVWJyYm1JTTI5TU1qOGlLaThMQkRqT3p0eGxsaF9KNHNGMlJpc1FLa1loZUnSAccBQVVfeXFMTlhNYm1nUUh2Y1h1TVV1dWFJcnhUR29pU0R1c1oxSFk0S2Nqb3JQV0FxeFdobDJodHNSMl81akJGcFJ1dDZqWUxORWwxSGNubDF3QThaRkQtNnhZdXN6YXB5QTEtSXVrSUx4UEY1SkxMU1A4WDJTaVZmakdjVFkyRUF3MC1ZaWFaeDNvd0E4SnFZLVF3QkRMTUVjMjdvOE9zbF9EYTIyMHA4SWwxdmZaVVRzV01yZ0c0VkhQcExpamVSamNfR2Z0WQ?oc=5",
+      "published": "2026-12-30T04:18:21+00:00"
     },
     {
       "cat": "business",
