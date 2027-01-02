@@ -1,12 +1,89 @@
 {
-  "updated_at": "2027-01-02T00:46:20.916144+00:00",
+  "updated_at": "2027-01-02T07:16:00.247656+00:00",
   "stories": [
     {
       "cat": "world",
       "source": "BBC News",
-      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-      "published": "2027-01-01T23:42:46+00:00"
+      "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+      "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-02T06:53:12+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Khaleej Times",
+      "title": "US-Israel-Iran war: UAE, Indian airlines flights impacted after fresh Iranian attacks against GCC - Khaleej Times",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOT29QOXBGakhORzBMV3RkZEo2cmdHTkRfS29NcDc1S1ZXTXVvdF8wZGJhWWl5eG1QS29JQVREeUREYkFYcklyd1k3Ti1MM1hIMmp3MElnMDQyWUpzQU1aLWZoRUhGUF9nVVhFYl91Nm5WdVFMRjU5eUNZMlhoemZXelYwb0RsSmlmdW4xNW9GaVJtZHpmT29Va3RtNUZJc1BBanVJdjVzaDlodUhDZDBHQmJRNktyNU00MDdyM3owZFZLeU1kdjh6aDlLbURId9IB1gFBVV95cUxPTWgza01wUWVKWm9Wc2d1VkpEZHhWV0hNaklUXzJCYlhVWDFSaEdVWTF0QnktNFA1Q1ZudGdEcUhkTW5qMURtS3JDa1JzS3lHMzBpTXZJc0pRTE5ubG1KYUJiRlh6cmZaRUpqTy1fZkhMVlBCM0M4LU9fU3gxaFhVTVBrTGNwU3JWTG1wQ1RYR1ItOURLQm95TE9TUktyNWs2amNNcUd1cXlRd2hLRnJkYWVYdkE0TkJ6ZDJtV0s5aVN0SDlPNTByYzRWaEt0LVZpUHplNWxB?oc=5",
+      "published": "2027-01-02T06:31:26+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-02T06:21:36+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Khaleej Times",
+      "title": "Indians in UAE advised to exercise caution due to regional situation: Embassy - Khaleej Times",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPblJ0Tm5wMFJDUXA3cngwS0Y5QTA5anJ2MURnLW5raE0zVjhmVGpxUktoemxJQVJ3SlhDbEN3S2l5eW9DUlF3a2pwZkNRWWhiQnNOMkFrQmR5YUNqQ2o1UTJYV2FVV0MxbTM2T1VrdUJRZ1NqQXVDYXkxVFhlbU9FTmtIb21UTlNOLVRsMDlyanpqdjhESklsYUpBUkZFbkRET1YwX3Z30gGuAUFVX3lxTE9HbTZTRmhpeUpGeEw4UXRaRmQ0YXNtam1CRnBmZjFVY1dJeVpmcFU5b2owQjNYSzF2MUc3VGF3dnBOdkZmZWZpcFBFbW5qU0hNNEUtUWJqMkU3SWpUaDFqWkw0SzdlM0ptaDcxNmhhUk84VWdMc0c0c2JRREMtXzJ3MUFXM252aC1sUTU2ZU92TDBxZ1V2TkpfQmVkWUR1MW50ZjdkeGJmY21uV3FQdw?oc=5",
+      "published": "2027-01-02T05:43:38+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Khaleej Times",
+      "title": "Indian national killed, two injured as debris falls on building in Dubai - Khaleej Times",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQkNnX1U4R0FrbG9rY0FZV3RfVC1iZi1WQ0ZBektYTWhXV2dqU2FRMmxfLUl6LUpNeFNyc19fNEdQSW9rSXVXTm1Ld2JtRlA4XzJzOFdnclVyMEw3dHJPeDhEMWkySGV4SGdCVHRiSnNmMTBOb2VaV3FSQmJqVndZMXpLR3VaZ1JqWGI0UU9NT05uREpqRHJhQTB5NlBaNXZ3ZFpjZEZHdUhWVmxf0gG0AUFVX3lxTE80SmkxWHBwOE9pNW4zMG80bllGMkVuVGRaZzBpLVNmYnJWX1Y1TGR1cVpadzUtNzRhQWtnUVNPbUZJYlRpeWwtSm1GODFkVFN6Njh6YVlEVEJUcG5vWlhTT0ZabmdYSGVBYXBfS2lrQmI0akFBRnVZX0hxZTN3ZnE5SmN0Q1d2SVBrSVdvelNQUXkxUVNmTFpoT1ZtZ0tvTWdKdlFUb0xWako4Zzg4YnpFVlJ3aw?oc=5",
+      "published": "2027-01-02T05:08:48+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Khaleej Times",
+      "title": "Operation Epic Fury resumes: Timeline of renewed fighting in the US-Israel-Iran war - Khaleej Times",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSlhRUnJwTGlNVlVVLXlJZG1JeFdDLUROeFJ0NDZ3YzF6VmItT2FhMktNT2dDejEwelpBd0NWZ1hQUExjOFgtWWZkSkZqQW8yUXRGemNSbXhwTkFlUUJzRVItRzJ4c1JwNFF0MUpOQm44WGZDbThoQkg4REx6cUhLRWp6QWsybTJnSVZ4c29DUlJrcjQ5ZkVN0gGfAUFVX3lxTE02cnpVRDRUNFk0a0xtalk2Wk15UlJHTXBQeWgtek9ianVIdHNqd0xJVU54X0lOYVZRQm5Rbms2UjFCd3dTZlMxd0pNdVpLRGVYQnhZMTFEM0lUY1hjcElSZk9LWDY0VkdESnZRZnRSUkdOVENEYU9IX1FPcF9vZ3ZMUkY2UEJWampDTHBIUWx6MWdBU1EySzltcU5YbE5mZw?oc=5",
+      "published": "2027-01-02T04:24:14+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Khaleej Times",
+      "title": "UAE partially, temporarily closes airspace, DXB says as some flights impacted - Khaleej Times",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV25rUUhrQmlLV2NEZWtDemZ0MnZ6QjdNbkk5aGdQMmpwY1BVUjZwcDRVWmFPX1Vub3daWktxS1lncEUzcjhHcEFMalhET2pGRW5oOEcyaE40el92SlJnSmxSMnB2SlVZVGIyOEpTenFSbnNQdFJSSXBZaWZaT1ZrUWZHdHVGQWk0aHQtTWNVRVpIRXc0Z1NqbGF1MlFtcU03aWxTR3BVbDZtdklqem5NWtIBuAFBVV95cUxOWV9nNjZ0Mk1xTmtCQjNITm1ZbFVza1FIMjI5dUpiTjJCOUN5WWlzaWRpdy14WkRHYXN0SjZ2blVzNDh5Q21yZG9fVUVQVFRqRENBN1hjY3F1dUF2Mzh1RHVPalBIakI4UVNlRGtCU2FZa0lRREo0UW41SjV0Z21VR0xXRkIzTlE1YW5DWUNLc1RQU2stcGZfTTR2QTJQTFVYX2ZUQldCNUlQdzFqajBZZ0ZTZ0FEcVls?oc=5",
+      "published": "2027-01-02T04:10:41+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+      "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-02T03:28:53+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Khaleej Times",
+      "title": "Emirates suspends check-in for flights departing Dubai amid renewed US-Iran hostilities - Khaleej Times",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV1lLNlFWMmZKeDZnRGlpU0dYM0JNcXI5S1c2MjhxWEpCdml4T2hFVGxxaXNUanlwbF9CaVpxbHIyX1pubUFYc1E4VGtzVzZPaERJWTBIQ0Y4LTRNcWczd3VwUlVZSTdyNjk3R0d1NF9La2tIa3J5U2U5TXp6MDlfV3Jqc1hYQVpKTUk4Yksyb1Z6U2o5QTZQZnlSaXdSRXBuS01zYXFwdmFoOHfSAbMBQVVfeXFMT2k2RGtvelFENkI5WjMyaGxQTU5CM0ctN1dLNndaZEszbm1uendKcUVjMTMzVkZDdzItcEJuUU5pNXZ2V1FXd0t4MHNnd1pnRkR5ZUkxWUdBemtvRjIyYlZ1Sk5GZ3hKSkJkZ2xaZGVhUFN1RWJsRnRTUHVHaTFnc3ZiOHdsNHpnTVNSQXJZNGU3RG1NVEdjRmZWdndYeTNhNURRM2hHQ2laUHR1amExN2NSU1E?oc=5",
+      "published": "2027-01-02T03:08:57+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-02T02:33:52+00:00"
+    },
+    {
+      "cat": "world",
+      "source": "BBC News",
+      "title": "'Elbows up': How Carney's Canada is pushing back against Trump",
+      "url": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-02T01:47:25+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Khaleej Times",
+      "title": "UAE issues first missile alert in 137 days as US, Israel trade fresh blows with Iran - Khaleej Times",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ3hYOTd5VTQ2dzVBUG0xZ0lBWEpER3lxQnB4VHR1TnFEeVd0dmFlZnUzVTVtYThEa3VuV1phbzlwR1pCWnctQ0pEVjRsRHNpREdGaVRCNzBVOEhJSGJ0Zm9sdjFaNVduS1RKYjVuTndDdnlqVXR2bmFvd0dtX1JVRXJQckdxSUF6T20tT3ZwVWg1SkNuQnRRcXh3N053Y1JFQlYyRGFaWk1kbFFMYTlEODhucVA1QdIBvgFBVV95cUxNY0QtYXl4UDJkR3RfcFhsdjM1OThtenRqOHRSeVZxQU55bU9reVlVOVNEcERoM2R3Vkd5ZnhGdXFKaXVNVGZVVlhnLWNIVE52c0VyM2QtRUMwN2JlRXJuVG81LUxRLWtjR0tWQmhDRHVNd3hSN3UtMFc5QzlidHNLVFNuSVZ2SENyN21DdDc5dWxHWEpjNXNxQnZxRzdlMXREY1Y0QlNwZ3FJejhvZ0VFaXM0VnpkV0N4X3NlV1N3?oc=5",
+      "published": "2027-01-02T01:06:39+00:00"
     },
     {
       "cat": "world",
@@ -25,30 +102,16 @@
     {
       "cat": "world",
       "source": "BBC News",
-      "title": "Truck explosion in New York City injures eight people",
-      "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
-      "published": "2027-01-01T20:38:39+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "UAE rain alert: Flash flood warnings as heavy showers leave roads waterlogged in Ras Al Khaimah - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTms1dDhuamo0WVVRMWJMV2JwQ3UxU01TUjlIbzNaNHY5UTJRaW5EMS1fa2Z3bkNBYWhKdkdOXzFyU0Q1bHpWS3F2ZUFoTDVyc1J5a2JDWExDZ0NGZ2llcmJsVGlnWjVQMmptc0ZwQ045V1Z4YWZUMmU3REc4eElDejNJRFpDb3J0RG85VUFBcEJubnpXTV9EMGZRV1pqRDZhZWpmcTBmbjl5d1h6MUJjQ2dnU2FSRnUzTEYtajZEOXlJcHPSAdYBQVVfeXFMUGdDbzl2bVVmZGR4ZXVCcmJ1T0NQUmtRV25oRGdxVjBVR1Q1Qk5IQlVzMHdOeVpOQ1BrQW9aZHVzMnN0U0J0aFRUREhWNXRXUGdsX1lOdmM4cWpfSGlvM3NMc2NIUnE3SEhHR1NLamJpeHBBektOWUFBMl9nalRMM3lPY3JUQUZuTEg5NUJSSFFKUS1zcElSQmpoZmhKWFlzWkNxZ01NZU5RM2oxdTlhSGYyb1U5am4zdXVWUnY5UWZ6bjhRZWlMa25GZVNmaGpGSEtPTGV5QQ?oc=5",
-      "published": "2027-01-01T20:03:39+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
       "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
       "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
       "published": "2027-01-01T19:52:32+00:00"
     },
     {
       "cat": "uae",
-      "source": "Gulf News",
-      "title": "Truck explosion in New York injures at least 8 - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOEhFLVVlM0xQbmZUSUpvQ09pN0U5ZElrWGdnTzU3ZFRyWk1MZGtGZjVrWnluV0FGd1Y2bzM0Mm4xLUNJZDc1SE16cVVsMmlSX0NoQVBsR2F4M3JNaVctS1lVZHRrVHV3dGcxSWVLTDRDamhmZTdpQXVjbGJpTENBa1JMVXM0bERwNU0xaS1xcVdTdnFKVkt4Sjln0gGsAUFVX3lxTE01ZVFvWUUwcW9Qb1l4Sk9lc0JHTkZPdl9rcm5XZ1NtSngyUHBRLVF2QVFiVnJqWFFkQ0gycXhaMTFmMEtVblYwTnpzTE9abzF5dzcwWUNEN21uNXBScnktV0F1Z2prd0hkVWZWdnhqU3BQbkdndFhfTXNjengyNm5QSFZWTldLODlBRUl4c3U0LU1QWHRxWFlBVWM2YTR4ekxRUks2RUQ1eUlVOXE?oc=5",
-      "published": "2027-01-01T19:42:29+00:00"
+      "source": "Khaleej Times",
+      "title": "Abu Dhabi ranks first, Dubai 6th among cities worldwide in 2027 safety index - Khaleej Times",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQc0hfSzJ6alNGZlZQUjdENzdFNjJBTlZTR1hXbndNY1RLV25teHU3aGZUckVqRHkzTTluTHNWTTlkcFdZX0JSME90R2YxM3ZiZ3BPUnZVb29BRS1wLTlhUWtiakZGcUZneEdnVHRPNmlNR2l0MkRzNVQ3QmxzQ2MycG16bkxlVW82R0N4YzZPdVZhQTTSAZsBQVVfeXFMUGdwaVJIZXBRQlJMOUJSSnF5Qi14b1RtX3NvSktFQTNvanFvLVY5N0RRMllicHdZMUFpNjA4VUlEYzJsYUZwMmtCTGRCc29ham56X2RtS1lIUDVBU3FKNm5PZlNvNy1PRVp3YXJ4a05MdHFMNUVreFo4cXZ4blJfdmpPbEE1c28tYS1ndGpGVHNWQ3ExbFR0OTBibjQ?oc=5",
+      "published": "2027-01-01T18:29:49+00:00"
     },
     {
       "cat": "world",
@@ -65,13 +128,6 @@
       "published": "2027-01-01T17:37:50+00:00"
     },
     {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "Inside Havana shipyard targeted by US strikes",
-      "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
-      "published": "2027-01-01T17:12:38+00:00"
-    },
-    {
       "cat": "uae",
       "source": "Khaleej Times",
       "title": "70-minute fireworks: UAE's Sheikh Zayed Festival welcomes 2027 with 7 world records - Khaleej Times",
@@ -84,34 +140,6 @@
       "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
       "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
       "published": "2027-01-01T15:21:46+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "Suhana Khan’s intense action training for King: Inside her two-year kickboxing journey - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQXlrcEV5Z3E4clBuV1RtRXItZEN3TkFOOVJQN2FkUGp5SnlKVno3MF9aMl81RzZtZ2VhNFl4WWh6R2hic19hVFIyYzhqN05Sai1vLVUtTERCY29HRzc5ZnFyb3MxeGIzbF95cWhhLWM0UzBFdzRQQWllVnBMNkFTNHlXdWhOM2Y1SFJuZ1FxSVlEM0VKbzBEanYtM01HckFOZUpQMVFpczdjVjE4NDdBeDZLcmJMSWRWX2VwNkc3RGo5QjQwMDVscl9abHdSZTI5WWpVc2QzTTTSAesBQVVfeXFMTUVGYzdRZlpjX0RzclkxMUxSUmdBWkZoRmFTbFdVV0VUdUY0ZU4wUm4zZzBXSnliSEZvTTdmemVTYm1uN2JRUXBIS1I3SkJLRDYzdWRqSWtkakRVRWFMVDctMFJUWG5KaldEU2ZGR2JUNUxFRHVaMkVReV93eUQ2Ti1OSkhvTmE4VDlXUl93dHZnNVFmLUdpeXRjZUVBbkdyR08zU2pNQnJPLU5Rc25aMWFoNGpLMkp0MFFzM0p3bFNmNEV0VlBkd2l1S3N4UE5rempMOU9yT1k5N3RkbW1GV0d3MDN1RHB3T3dTUQ?oc=5",
-      "published": "2027-01-01T14:50:20+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "Strait of Hormuz shipping traffic remains 75% below pre-conflict levels - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS19yUFJGZVdmY2xnUEFSTXZhbWdURVo0UzluWU5mS2MzVTZfWmFhX2Nud014RWZpcmVMa0ZMWjhOZmRHMDl4NzQ5dlVHTTlUQ1kxN29GX3NLUkx3WXc2VUV5cFZaN0o3ci1hMm9TX21JcTEtX2NtenVlT0xabE5zLWhyZWtSUVBMMHIteld0SEdXblFKMjNfMG1hb1VhTHdQQ2ItT01SQkhuZ3c2anlFMDg5OEjSAccBQVVfeXFMTTFwQnczNmx4LXNlTFBOVXdrb0kwT2pwVVJXeVBqRE5QdHp4UkNUMkwweGlTWXdVMko1NmZ3MVAzaFViRUM0eFd3YlRSSTh2cXdld212ODJqdENqdk1vUFZpMDVjV3U1RVA4WkNGWmphU2dZZ2pEbkwzQUlvZXhwNXlQdjRzMUdyWTE3aHVjamJEYzZtRGFYUC1yWl9oYUdRMERQX3o5Ym5KM3NzQUFwRVM5SnlZZmljOGRjNlctS284SmR4R2lDMA?oc=5",
-      "published": "2027-01-01T13:17:16+00:00"
-    },
-    {
-      "cat": "world",
-      "source": "BBC News",
-      "title": "In pictures: World rings in new year with spectacular celebrations",
-      "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
-      "published": "2027-01-01T11:47:07+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "Michael Jordan, wife Yvette Prieto end 2026 on his luxurious $115 million yacht - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMHB5NG56YXZkdi1qVTdldE05ZVhBSmZtc25mNmJvZ0hNQlM1QVAyWEVXeVVUa2x3NElLVExfU3lyekxNanh1anlibXVhUGZvejhKNlJlYW1qNFF2LVUxd2YzZlJtWGV3MWkwQ3lTY3FEZzFJQ1Q3ZWpQTE5JT3dPeUc5cjZfSG5ncUJtUlJWM1gteTJxbW1pYmR0TTV1RmZBemVzZEhyRVlMV20xY1UyT1M4N2xsVUXSAccBQVVfeXFMUEFwOUowQnhWdUpfNmNBb1dkclB1ajVMRkRjMnM2U0YtLWw2dDNnR3RmVFhqN2F3eDZiNEc5cmJRQllHYUJZN2oyTFN0ZTN1djlmMG4tblRaRl8zR0lWcElGTGI4eWV5NGVmOXQtb0IzcW9lT0k4cFBhcThzckpsdmR1dE5xUS0zcHE1aFE2eDM3eTJYc19FVGlNR2JDNS1MTThQZGFuSmplTUVzZmczM0duQzI3MFBieTdkWlU3TEV1Z1ZFbjBzaw?oc=5",
-      "published": "2027-01-01T11:18:00+00:00"
     },
     {
       "cat": "business",
@@ -129,13 +157,6 @@
     },
     {
       "cat": "uae",
-      "source": "Gulf News",
-      "title": "Watch: Tesla's humanoid robots take on soccer without humans - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRmtxb2x1UWVYNzI5S2JZUEFxUzIxMU81d3RDaDZYd2FVa0I0d3BSbWlkOGFlbUhjelhOdWRJeHR6OHJIT1hiSmgzd0d1QzVDbUw0ZjA4clBLNmt0Nm1pRGVUYUlFVXQ3YXczVnVkUk1Kamd3MUYwRExKUFNZZmlFVmlXWkVnNjB4S3U1NEpEVUU5QnBfUjlpTC1NU1J2NnZKWTl6dXhOQ3J3d9IBvAFBVV95cUxNRV8tNDdoTkpibEFyb2VkaWlENG9nRl9Oam1Ua3BqU01OZ001RG9ON25BOWxIMHZrOE9ZREJDbnNHM1ZtSXM3NWg5ZVF0QlVRTWo5N2hvUGNKSS1pZi11U25paU5ib1R6QWNBVk05bDdBc1N6VTRwaVRPVS1RbXhuZ2NmNVdnSnhETXpJRDNLVzJVTGtmbzl2Y2VGd0JkalRseGc2Y05ONXdnQTJabFdIXzdEMVdCcHpCLWdXcA?oc=5",
-      "published": "2027-01-01T10:11:40+00:00"
-    },
-    {
-      "cat": "uae",
       "source": "Khaleej Times",
       "title": "UAE confirms local markets free of canned tuna recalled in US over suspected contamination - Khaleej Times",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcTNIdTdlYmxDQkJYeUFsU0hTNWRnN2xIRUdhVDFpWTBhLVZPOFBMQ1gtWWlIRUZwS3hPMXlkVUcwTTlTTUtKVXZmM2t6alpiYkdRU2JMdzBNdXoxRVRmT3RmQy0tVExzODJ3SEIya016a29QUGdWM1R2RTNCamJvcF80NjQwRldFeHF6S1FrVk9HVERNYU5PUEZPd3RBa0lXcnBPRGNR0gGuAUFVX3lxTFA0U1RULW9EMmlWNEF6N3pqUUVucWptclJwVDdFUVpPX1ZjbURLbldRaVdJaTZSakM1Y1A4c1d0dnJ5QjAzUGRoTTFRRFZQZFZQOXVQQTNXeVk4Q3ZLTEJyMTFZUEliR0dJUTBoWFppZTQzMGEtMmpIakFvNjBPRWxtV25ZRUQwRmNQZ01TRGxNd2NWVWdsVW5NVzJka1V5b1pORjNTYmY2YVI2U2JOQQ?oc=5",
@@ -149,11 +170,18 @@
       "published": "2027-01-01T05:09:13+00:00"
     },
     {
-      "cat": "world",
+      "cat": "business",
       "source": "BBC News",
       "title": "Trump raises US auto tariffs on Canada in trade war escalation",
       "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
       "published": "2027-01-01T04:10:27+00:00"
+    },
+    {
+      "cat": "uae",
+      "source": "Khaleej Times",
+      "title": "'Blessed moment': UAE families welcome 2027 with New Year babies born at midnight - Khaleej Times",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9aU0RqODZsbGZxeEFyWU9FWGthYklXM1hvY2h3VUVvWUQwelFTZVJkQV9XaUhEZ0o5NlZMa1YxdWZXRFdwTm1ybUE0WVprSU9uTEtadGFwU19CTHNsUVZnbUlsY9IBa0FVX3lxTE9BUkQxWVYtem5KQmF3dXV3cnFpbmQ3UEJGYloxdGZPTmxxNGZLUWRTVnlSaUN3SmJHOHEyanFjU0pJb0lJVjJyUzRyTldBLThUNFlQc2pvaUNDT3hfM2lOdEhTRVpDX3B0a05Z?oc=5",
+      "published": "2027-01-01T04:05:56+00:00"
     },
     {
       "cat": "uae",
@@ -164,17 +192,10 @@
     },
     {
       "cat": "uae",
-      "source": "Gulf News",
-      "title": "$475 million in Iran-linked cryptocurrency seized, funds used to compensate attack victims: US - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdFRFcWJGUDlmd1JYWlJSRm1ySHdfVjI0eW1QOVEtOEZpenUwMGV2VmVmS0k2RjJGSHhvaGJjMmVzMnlwaDN2Vm5Pd3F0TThydnhPU0NvS3pNbHhCaG1nem1SRjE1S0Vmd2pjMS1ESUFMWDZYWktXdmJ5cWpXUG5WUnYzNjBUNC1Id25JTnNqYURNNmRvY3NWUi1UVTN0N0tXV25aMmZaYlVCczlrVWc5U0NoVHZTTWlncVRHZmFrbkgwcnQwM1BlVUl1ckZOZXdr0gHjAUFVX3lxTE1KTlc3ZVE4c05oNXpNMVRnTDUwa0d5QS1tX3ZGUjhRaVN0dnBGeE5MMWdoN1ZJQzh3aTVONi1xd3k0TVlOLVFxaHdrVzVVZnM4R09SV2prbzJmUXlTMUZnOV9icWtTNkJaMXRVRXVxWG9yTVRITzR1SzVyUWhHeGQtcHRRQ3ZneWxONnlrbEt2YXR2UFBJcUZfWmwycmd4azlpeVM0cjBjT0RtWU93VVljRGsyQU9TZ2VIVlM4SnBMRFhHcUZTd09wRGY2bmJ2ZDFpbmFlWGF5MjB5cWJDMHlYeVQ0?oc=5",
-      "published": "2027-01-01T03:06:14+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "Trump accuses Iran of ‘misbehaving’ as Tehran copies his ‘locked and loaded’ warning - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSXVSenFSbEcxVzlJWnVLUE1BMnNZR2c2VWhfUHhuc3ROWDVOLWVxalcxWmNfaG04Z1BTOHVKcHhXa3c2ZkZLb29mQnoydFU2VV9zOU81MGFYOTRwQ0FlMThRcHRVUzhfcFMtT2VTRUdGVS1nWE9XWkh1ZFlIc25PbHY0YUVWYkxyNWthdzRMcVBadG1rQ29DVGRTcHRSLTlUZWhqNmR6QzhNSHRYZlRiN28tYXVSaW9vU1NldTN4RG8wZ9IB1AFBVV95cUxQWms5RkZYNWJIcDNzbGl4WmdYQkp4MWdxaDlvbkZUMElLd3BzcmkxLTVYUUxKYzZHbzFGSDBkd0R2cGxLbXhwdVJpRllJUWoxdFdZSXhZTVNrakpTS0diclZuamlqVm9GZ2Q0b0UweklyTmFJVGdrMTRxaDJRUHItN1p6bDdIbVBOMF95MjAtaDMtSmlHMFFVM2FmWDZqeURTTEpZdm9kMUxjUnhBY01MSmxEc3p5U043RWNleXBJMHhKZFdtRUZfV1RBamQwSVZNTllPTA?oc=5",
-      "published": "2027-01-01T02:49:49+00:00"
+      "source": "Khaleej Times",
+      "title": "UAE traffic rules 2027 take effect: Driving hours, licence validity and 13 key changes - Khaleej Times",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zeW1sbTVVaE8xOG5RTjdBbWpJbG5GVlBYcnlWNmJOcmR1NmVoeHVrN1MtV3NQS2hIQk41VkRkOEpkbmNLeExMdjl4X3hla0xIVUFvOTEyQmtlOFhjcTVnaWVuXzJzOU90cFBVRWtJTjF4LXo5cWfSAX5BVV95cUxOYTBZczBVcVYzR05XOWpPX2ZZMVBxd3A0SzBDTTV6SWVNOVRNOC1nTkZ6d2ZwRWU2dC1kcmR3VGxlQ2FrNzlxUWlKeVRrbS0tRl9GTUs0a0VUMkpIOFU2WTA5VnExQmVCZ29NcnQ0Y0Z2Z2JLTVhYcmpZTDFDaEE?oc=5",
+      "published": "2027-01-01T02:00:00+00:00"
     },
     {
       "cat": "world",
@@ -196,13 +217,6 @@
       "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
       "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-31T20:15:31+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "UAE petrol, diesel prices for January 2027 announced - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYWMtdUVwc3U3anByVFZ1UG9RaGNLcUtmaEt3UmdGVENrUllURHRCSTFPeXRGY2FzVGdZcHNrQkoxcHMxcl9DSm9UUEdoamtrTEJ4bVNjZEFEV1p6d2plajRocDhJX2l5ZFV4YW01T3FicS1VZkxnY1NfcFc1TnJOMVhxeDNhZ0dzYVRWcVkxNkJudVNNVzdIemswWEJMRi1RN1HSAbQBQVVfeXFMTWFnTnR0WGVmQnlQQ0JmRm1NZkNhVWRSTzR4OGtiSkJ5QzhVaGpycmYzQzY3R1NXZVoyemdDUHNxWWxwUkpBNkl3QXpybWhDSHlQOEExTEpmb0YtRi1lMTBMRDZOc0QtWkJqU3dKNzY2bFZ1VnhBZUFlMnA5bDNWWllHdERpMXlUQUlFQndnYloyTUFPOHpBSGtDOFJRRWRJSXVINjBFdnRUb2l4ejZZVjB3bEZq?oc=5",
-      "published": "2026-12-31T19:48:13+00:00"
     },
     {
       "cat": "uae",
@@ -238,13 +252,6 @@
       "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
       "url": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-31T12:06:55+00:00"
-    },
-    {
-      "cat": "uae",
-      "source": "Gulf News",
-      "title": "Dar-e-Nijaat film gets worldwide release dates as hit Pakistani drama ends - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNX2Z6b0dFMGVvMTJqRkFVdVZtTmJiZzV5Rm13QUlCSFZoUl9uanp6YUlSeXRDenR3V2lQNmJkc1owM0ZDNmtiamlRczYtUnlLTWZWcmJLODN2eURuYndEUHNVc2Q3bXdHcml0bjBSckZUeWVsbEFDUW02TklCVDQyVGFfSTVLQzhvZTV6TjdReWN0bmFjU3Z3NUVWeVJVNnRPSnczTWZuNDdmbUdoLVRSdUt1VS1uNkdLUTg1bXRn0gHOAUFVX3lxTE5BM3FybmI1cjFTMVJidkJlUjBONGYyRGFnMHF0QUxjeG5CVGtYT2pvS2N3M0ZBa1E1TWNfR3RJMkkyUXAtUHRSUEVkREFNT1JJVVdwV1F0RmV4OU1EUUxlZXUtMXZyOHdvNVM2ZU4wWFJWUlBGcjVqdFRJWHRnTjdnMVM1UTNmRHBOc1hqZVNMaWRuMHNtRHdCWDdtZzl4aTlEc2xwQktMZm9tZG1Jbm5kcXJma2xzZTl5ZVZ6dVRNRXZHMDhkNnUweElGQXZ3?oc=5",
-      "published": "2026-12-31T09:55:56+00:00"
     },
     {
       "cat": "business",
